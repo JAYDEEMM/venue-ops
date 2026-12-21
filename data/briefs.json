@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:13:25.518Z",
+ "updated": "2026-12-21T21:07:48.634Z",
  "hasPrices": false,
  "venues": [
   {
@@ -28,9 +28,9 @@
     "draw": 0.32,
     "price": null,
     "weather": {
-     "tempF": 56.1,
+     "tempF": 54.5,
      "precipMm": 0,
-     "windMph": 21.9
+     "windMph": 21.5
     },
     "competing": 0
    },
@@ -56,7 +56,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "56°F, 0 mm rain or snow"
+      "detail": "55°F, 0 mm rain or snow"
      },
      {
       "label": "Competing events",
