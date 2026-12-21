@@ -24,3 +24,11 @@ test('whatIfInput turns form values into a score input', () => {
     { date: '2027-09-12', time: '12:00', draw: 0.75, price: null, weather: { tempF: 20, precipMm: 2, windMph: 0 }, competing: 1 });
   assert.equal(whatIfInput({ date: '2027-09-12', time: '12:00', draw: 'low', tempF: '70', precip: 'no', competing: '0' }, levels).weather.precipMm, 0);
 });
+
+test('pickVenue falls back to the first venue for an unknown or missing ?venue=', async () => {
+  const { pickVenue } = await import('./app.mjs');
+  const venues = [{ slug: 'arrowhead' }, { slug: 'tmobile' }];
+  assert.equal(pickVenue('tmobile', venues), 'tmobile');
+  assert.equal(pickVenue('nope', venues), 'arrowhead');
+  assert.equal(pickVenue(null, venues), 'arrowhead');
+});

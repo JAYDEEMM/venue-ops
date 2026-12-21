@@ -22,6 +22,8 @@ export function rowView(e, hasPrices) {
   return { label: `${day(e.date)} · ${clock(e.time)} · ${e.title}`, tier: e.result.tier, score: e.result.score, priceText };
 }
 
+export const pickVenue = (param, venues) => venues.some((v) => v.slug === param) ? param : venues[0].slug;
+
 export const whatIfInput = (f, levels) => ({
   date: f.date, time: f.time, draw: levels[f.draw], price: null,
   weather: { tempF: Number(f.tempF), precipMm: f.precip === 'yes' ? 2 : 0, windMph: 0 },
@@ -57,7 +59,7 @@ const partsTable = (r) => h('table', { class: 'parts' },
 
 async function start() {
   const [data, venues, drawCfg] = await Promise.all(['data/briefs.json', 'venues.json', 'draw.json'].map((u) => fetch(u).then((r) => r.json())));
-  let slug = new URLSearchParams(location.search).get('venue') ?? venues[0].slug;
+  let slug = pickVenue(new URLSearchParams(location.search).get('venue'), venues);
   const $ = (id) => document.getElementById(id);
 
   $('updated').textContent = `Updated ${new Date(data.updated).toLocaleString('en-US', { timeZone: 'America/Chicago', dateStyle: 'medium', timeStyle: 'short' })} (Central)`;

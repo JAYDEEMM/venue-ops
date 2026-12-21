@@ -41,6 +41,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
+      - name: Warn if the build failed
+        if: steps.build.outcome == 'failure'
+        run: echo "::warning::build.mjs failed; yesterday's briefs stay live. Check the 'Score and write briefs' step."
+
       - name: Save new data
         run: |
           git config user.name "github-actions[bot]"
@@ -50,7 +54,9 @@ jobs:
 
       # Pages lets browsers cache files for 10 minutes; versioned module URLs stop a new page loading an old cached module.
       - name: Version module imports
-        run: sed -i "s/\.mjs'/.mjs?v=${GITHUB_SHA::7}'/g" index.html *.mjs
+        run: |
+          sed -i "s/\.mjs'/.mjs?v=${GITHUB_SHA::7}'/g" *.mjs
+          sed -i "s/app\.mjs\"/app.mjs?v=${GITHUB_SHA::7}\"/" index.html
 
       - uses: actions/configure-pages@v6
       # Publish only the site files, not the build scripts, Worker or tests.

@@ -58,3 +58,8 @@ test('priceInput with only today has no "then"; with no row today it is null', (
   assert.equal(priceInput(snaps, 'tmobile|2027-01-09', '2027-01-09'), null);
   assert.equal(priceInput([], 'tmobile|2027-01-09', '2027-01-08'), null);
 });
+
+test('weatherAt is null when the forecast hour has null values (end of the forecast window)', () => {
+  const f = { hourly: { time: ['2027-01-05T19:00'], temperature_2m: [null], precipitation: [null], wind_speed_10m: [null] } };
+  assert.equal(weatherAt(f, '2027-01-05', '19:00'), null);
+});

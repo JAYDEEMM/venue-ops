@@ -27,8 +27,8 @@ export function parseStandings(espn) {
 export function weatherAt(forecast, date, time) {
   if (!forecast || !time) return null;
   const i = forecast.hourly.time.indexOf(`${date}T${time.slice(0, 2)}:00`);
-  if (i < 0) return null;
   const h = forecast.hourly;
+  if (i < 0 || h.temperature_2m[i] == null) return null; // Open-Meteo pads the window's last hours with nulls
   return { tempF: h.temperature_2m[i], precipMm: h.precipitation[i], windMph: h.wind_speed_10m[i] };
 }
 
