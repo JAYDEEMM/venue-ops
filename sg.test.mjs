@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { toTourDate, sgClient, BudgetSpent, venueEvents, venueId, artistTour } from './sg.mjs';
+import { toTourDate, sgClient, BudgetSpent, venueEvents, venueId, artistTour, sgError } from './sg.mjs';
 
 const sgEvent = { datetime_local: '2027-03-06T19:30:00', date_tbd: false, url: 'https://seatgeek.com/x',
   venue: { name: 'Enterprise Center', city: 'St. Louis', state: 'MO', location: { lat: 38.6268, lon: -90.2026 } },
@@ -84,4 +84,17 @@ test('venueId prefers an exact name match', async () => {
   const s = stub([200, { venues: [{ id: 1, name: 'Enterprise Center Garage' }, { id: 2, name: 'Enterprise Center' }] }]);
   assert.equal(await venueId(sgClient({ clientId: 'c', fetchFn: s.fetchFn, pause: 0 }), { name: 'Enterprise Center', state: 'MO' }), 2);
   assert.equal(new URL(s.seen[0]).searchParams.get('state'), 'MO');
+});
+
+test("errors carry SeatGeek's message but never the client id, even if the body echoes it", async () => {
+  const s = stub([403, { status: 403, message: 'Invalid client credentials', errors: [{ code: 40302 }] }]);
+  await assert.rejects(sgClient({ clientId: 'SECRET', fetchFn: s.fetchFn, pause: 0 }).get('/2/events', {}),
+    (err) => err.message === 'SeatGeek 403: Invalid client credentials (40302)');
+  const echo = stub([403, { message: 'Bad client_id SECRET' }]);
+  await assert.rejects(sgClient({ clientId: 'SECRET', fetchFn: echo.fetchFn, pause: 0 }).get('/2/events', {}),
+    (err) => !err.message.includes('SECRET') && err.message.startsWith('SeatGeek 403: '));
+});
+
+test('sgError falls back to the bare status when the body is not JSON', async () => {
+  assert.equal(await sgError(new Response('<html>', { status: 502 }), 'k'), 'SeatGeek 502');
 });
