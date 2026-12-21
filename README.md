@@ -1,6 +1,6 @@
 # venue-ops: a venue toolkit for show-night operations and booking
 
-**Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html) · [after the show](https://jaydeemm.github.io/venue-ops/after.html)
+**Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html) · [after the show](https://jaydeemm.github.io/venue-ops/after.html) · [run of show](https://jaydeemm.github.io/venue-ops/run-of-show.html)
 
 > Unofficial demo built on public data. Not affiliated with the Kansas City Chiefs, GEHA Field at Arrowhead Stadium, T-Mobile Center or any team or venue.
 
@@ -49,6 +49,18 @@ The job runs once a day (not on every push) and stops at 2,000 Ticketmaster call
 
 Each show is refreshed for 3 days as posts come in, then frozen. The page keeps 30 days.
 
+## Run of show: the show-day sheet
+
+[`run-of-show.html`](https://jaydeemm.github.io/venue-ops/run-of-show.html) is the sheet a head of events prints on show day and hands to each department lead. It's built from that show's plan, so the times on it always match the planner.
+
+- **Five departments:** Parking, Gates and security, Concessions, Guest services, Production and PA. Print the whole sheet, or one page per department.
+- **From the plan:** lots open, gates open and the start time come straight from the plan and are locked. Cues around them follow a template for the event type: NFL game, stadium concert, arena concert, arena sports, or other events like awards nights. The template timings, such as the anthem at 7 minutes before kickoff, live in [`run-of-show.json`](run-of-show.json) and are marked as assumptions.
+- **What the plan changes:** a cold night adds a hot-drinks restock at halftime, rain adds a concourse crowding watch, high demand adds an overflow lot, and closed premium areas get a Guest services cue. Each says why.
+- **Two shows in one day:** if the second show's lots would open while the first is still on, its sheet says the lots stay open and adds a re-sweep and a doors-reopen cue.
+- **No start time yet:** times show as offsets ("start − 90 min") until the start is announced.
+- **PA scripts:** Gemini drafts the gate-opening, safety and weather announcements for the next 14 days of shows, from the facts only. Each script must use no number that isn't in the facts and must not state a venue policy, such as bags or re-entry, since the data has none. Any script that fails gets a template instead.
+- **Edits:** move a cue, change its text, add a note, delete it, or add your own. Plan times can't be moved. Edits are saved only in your browser, and "Reset to plan" clears them.
+
 ## How it works
 
 Every morning a GitHub Action:
@@ -92,9 +104,9 @@ Staffing levels, lot and gate opening times, F&B levels and premium-area rules a
 Needs Node 22 or later. There are no dependencies.
 
 ```bash
-node --test                 # 118 tests
+node --test                 # 144 tests
 node snapshot.mjs           # price snapshot (needs SEATGEEK_CLIENT_ID; skips cleanly without it)
-node build.mjs              # writes data/briefs.json (GEMINI_API_KEY optional: template briefs without it)
+node build.mjs              # writes data/briefs.json and data/runofshow.json (GEMINI_API_KEY optional: template briefs without it)
 node booking.mjs            # writes data/booking.json (needs TICKETMASTER_KEY, free at developer.ticketmaster.com)
 node after.mjs              # writes data/after.json (needs Bluesky or Reddit credentials; skips cleanly without them)
 python3 -m http.server 8766 # then open http://localhost:8766
