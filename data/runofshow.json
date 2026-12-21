@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:04:27.994Z",
+ "updated": "2026-12-21T22:39:53.410Z",
  "shows": [
   {
    "id": "espn-401873139",
@@ -71,6 +71,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "17:45",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -90,
      "cue": "Concession stands open",
@@ -92,6 +104,18 @@
      "locked": false,
      "script": "safety",
      "time": "18:45",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-bank-pa",
+     "cue": "PA read: Sample Bank (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:55",
      "offset": null
     },
     {
@@ -255,6 +279,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "13:55",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -90,
      "cue": "Concession stands open",
@@ -276,6 +312,18 @@
      "locked": false,
      "script": "safety",
      "time": "14:55",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-bank-pa",
+     "cue": "PA read: Sample Bank (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "15:05",
      "offset": null
     },
     {
@@ -435,6 +483,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "14:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "14:00",
      "offset": null
     },
@@ -656,6 +716,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "18:30",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:30",
      "offset": null
     },
@@ -893,6 +965,18 @@
      "offset": "start − 90 min"
     },
     {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
      "key": "stands",
      "rel": -90,
      "cue": "Concession stands open",
@@ -915,6 +999,18 @@
      "script": "safety",
      "time": null,
      "offset": "start − 30 min"
+    },
+    {
+     "key": "sponsor-sample-bank-pa",
+     "cue": "PA read: Sample Bank (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
     },
     {
      "key": "anthem",
@@ -1073,6 +1169,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "17:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "17:00",
      "offset": null
     },
@@ -1273,6 +1381,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "10:30",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -1445,6 +1565,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "16:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -1477,6 +1609,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "16:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "16:40",
      "offset": null
     },
@@ -1637,6 +1781,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "18:30",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:30",
      "offset": null
     },
@@ -1837,6 +1993,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "10:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -1869,6 +2037,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "10:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "10:40",
      "offset": null
     },
@@ -2033,6 +2213,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "16:30",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -2077,6 +2269,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "17:10",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "17:10",
      "offset": null
     },
@@ -2241,6 +2445,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "10:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -2273,6 +2489,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "10:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "10:40",
      "offset": null
     },
@@ -2437,6 +2665,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "16:30",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -2481,6 +2721,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "17:10",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "17:10",
      "offset": null
     },
@@ -2645,6 +2897,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "10:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -2677,6 +2941,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "10:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "10:40",
      "offset": null
     },
@@ -2841,6 +3117,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "16:30",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -2885,6 +3173,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "17:10",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "17:10",
      "offset": null
     },
@@ -3049,6 +3349,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "14:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -3081,6 +3393,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "14:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "14:40",
      "offset": null
     },
@@ -3245,6 +3569,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "15:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -3277,6 +3613,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "15:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "15:40",
      "offset": null
     },
@@ -3441,6 +3789,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -3473,6 +3833,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "18:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:40",
      "offset": null
     },
@@ -3637,6 +4009,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -3669,6 +4053,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "18:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:40",
      "offset": null
     },
@@ -3833,6 +4229,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -3865,6 +4273,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "18:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:40",
      "offset": null
     },
@@ -4029,6 +4449,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -4061,6 +4493,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "18:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:40",
      "offset": null
     },
@@ -4225,6 +4669,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -4257,6 +4713,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "18:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:40",
      "offset": null
     },
@@ -4417,6 +4885,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "18:30",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:30",
      "offset": null
     },
@@ -4617,6 +5097,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:30",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -4813,6 +5305,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -4845,6 +5349,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "18:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:40",
      "offset": null
     },
@@ -5009,6 +5525,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -5041,6 +5569,18 @@
      "reason": null,
      "locked": false,
      "script": "safety",
+     "time": "18:40",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:40",
      "offset": null
     },
@@ -5201,6 +5741,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "17:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "17:00",
      "offset": null
     },
@@ -5401,6 +5953,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:30",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -5593,6 +6157,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "18:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:00",
      "offset": null
     },
@@ -5793,6 +6369,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -5989,6 +6577,18 @@
      "offset": null
     },
     {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
      "key": "stands",
      "rel": -60,
      "cue": "Concession stands open",
@@ -6181,6 +6781,18 @@
      "reason": null,
      "locked": true,
      "script": "gates",
+     "time": "18:30",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
      "time": "18:30",
      "offset": null
     },
