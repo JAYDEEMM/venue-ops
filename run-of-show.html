@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>venue-ops · Run of show</title>
+<meta name="description" content="A printable show-day run of show for Kansas City venues, built from each show's plan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Run of show <small>The show-day sheet, by department</small></h1>
+    <p id="updated"></p>
+    <a class="crosslink" href="index.html">← Show-night planner</a> <a class="crosslink" href="booking.html">Booking</a> <a class="crosslink" href="after.html">After the show</a>
+  </div>
+  <nav id="venues" aria-label="Venue"></nav>
+</header>
+<main>
+  <section aria-label="Run of show">
+    <div id="rows"></div>
+  </section>
+</main>
+<footer>
+  <p>Unofficial demo built on public data. Not affiliated with any artist, agent, team or venue. Cue timings are assumptions;
+    times marked • come from the show's plan. Edits are saved only in this browser.</p>
+</footer>
+<script type="module" src="run-of-show-page.mjs"></script>
+</body>
+</html>
