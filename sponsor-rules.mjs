@@ -41,7 +41,10 @@ export function sponsorCard(sponsor, shows, config, venue) {
     coverage: `based on ${counted} of a typical ${typical} shows` };
 }
 
-export const money = (n) => `$${(Math.round(n / 1e4) * 1e4).toLocaleString('en-US')}`;
+// Stadium-scale values to the nearest $10,000; small arena values to 2 significant figures, so they never read $0.
+export const money = (n) => `$${(n >= 1e5 ? Math.round(n / 1e4) * 1e4 : Number(n.toPrecision(2))).toLocaleString('en-US')}`;
+const shows = (n) => `${n} show${n === 1 ? '' : 's'}`;
+const whose = (name) => name.endsWith('s') ? `${name}'` : `${name}'s`;
 export const count = (n) => n >= 1e6 ? `${Number((n / 1e6).toPrecision(3))}M` : Number(n.toPrecision(3)).toLocaleString('en-US');
 export const ratioText = (r) => `${Number(r.toPrecision(2))}×`;
 
@@ -49,9 +52,9 @@ export function noteFacts(card, venueName) {
   return [
     `Sponsor: ${card.name} (sample sponsor) at ${venueName}`,
     `Fee: ${money(card.fee)} (assumed)`,
-    `Media value: ${money(card.value)} across ${card.counted} shows`,
+    `Media value: ${money(card.value)} across ${shows(card.counted)}`,
     `In-venue impressions: ${count(card.inVenue)}; broadcast impressions: ${count(card.broadcast)}`,
-    `Delivered so far: ${card.delivered.shows} shows; projected: ${card.projected.shows} more`,
+    `Delivered so far: ${shows(card.delivered.shows)}; projected: ${card.projected.shows} more`,
     ...card.assets.map((x) => `${x.label}: ${money(x.value)}`),
     ...(card.ratio === null ? [] : [`Value per show is ${ratioText(card.ratio)} the fee per show (${card.coverage})`]),
   ].join('\n');
@@ -60,9 +63,9 @@ export function noteFacts(card, venueName) {
 export function templateNote(card, venueName) {
   const top = [...card.assets].sort((x, y) => y.value - x.value)[0];
   return [
-    `${card.name}'s partnership at ${venueName} is on track for an estimated ${money(card.value)} in media value across ${card.counted} shows,`,
+    `${whose(card.name)} partnership at ${venueName} is on track for an estimated ${money(card.value)} in media value across ${shows(card.counted)},`,
     `from ${count(card.inVenue)} in-venue and ${count(card.broadcast)} broadcast impressions.`,
-    top && top.value > 0 ? `The strongest asset is the ${top.label.toLowerCase()} (${money(top.value)}).` : '',
+    top && top.value > 0 ? `${top.label} was the strongest asset (${money(top.value)}).` : '',
     card.ratio === null ? 'There are not yet enough shows for a value-to-fee comparison.'
       : `Value per show runs ${ratioText(card.ratio)} the fee per show, ${card.coverage}.`,
   ].filter(Boolean).join(' ');

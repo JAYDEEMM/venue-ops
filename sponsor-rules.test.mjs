@@ -73,6 +73,8 @@ test('sponsorCard shows no ratio under 3 counted shows and never NaN with no sho
 
 test('money, count and ratioText round as the page shows', () => {
   assert.equal(money(1_634_567), '$1,630,000');
+  assert.equal(money(943.2), '$940');
+  assert.equal(money(0), '$0');
   assert.equal(count(341_234), '341,000');
   assert.equal(count(31_234_567), '31.2M');
   assert.equal(count(0), '0');
@@ -89,6 +91,10 @@ test('noteFacts leaves out the ratio when there is none; templateNote passes num
     const note = templateNote(c, 'GEHA Field');
     assert.ok(numbersOk(note, noteFacts(c, 'GEHA Field')), note);
     assert.match(note, /Sample Bank/);
+  }
+  {
+    const motors = templateNote({ ...none, name: 'Sample Motors' }, 'GEHA Field');
+    assert.match(motors, /^Sample Motors' partnership/);
   }
   assert.doesNotMatch(templateNote(none, 'GEHA Field'), /×/);
 });
