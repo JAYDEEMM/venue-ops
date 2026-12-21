@@ -1,7 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { seasonShows, buildSponsorship, safeSponsorship, sponsorCues } from './sponsorship.mjs';
+import { seasonShows, buildSponsorship, sponsorCues, noteOk, runSponsorship, readOr } from './sponsorship.mjs';
+import { mkdtempSync, mkdirSync, writeFileSync, existsSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { sponsorCard } from './sponsor-rules.mjs';
 import { noteFacts } from './sponsor-rules.mjs';
 import { numbersOk } from './brief.mjs';
 
@@ -60,14 +65,6 @@ test('buildSponsorship keeps a good AI note and never puts a ratio in a note whe
   assert.ok(ah.some((s) => s.ratio !== null && s.noteSource === 'ai'));
 });
 
-test('safeSponsorship returns null instead of throwing', async () => {
-  const warn = console.warn; let warned = '';
-  console.warn = (m) => { warned = m; };
-  try {
-    assert.equal(await safeSponsorship({ plans, upcoming, venues: null, config, rosConfig, broadcasts, today: '2026-12-21' }), null);
-  } finally { console.warn = warn; }
-  assert.match(warned, /^Sponsorship skipped:/);
-});
 
 test('sponsorCues adds a kickoff PA read to NFL sheets only', () => {
   const nfl = sponsorCues('arrowhead', 'nfl', config);
@@ -75,4 +72,49 @@ test('sponsorCues adds a kickoff PA read to NFL sheets only', () => {
   assert.ok(nfl.some((c) => c.owner === 'Guest services' && /Sample Motors/.test(c.cue) && c.at === 'gates'));
   assert.ok(!sponsorCues('arrowhead', 'stadium-concert', config).some((c) => /PA read/.test(c.cue)));
   assert.deepEqual(sponsorCues('nowhere', 'nfl', config), []);
+});
+
+test('noteOk rejects a raw value-against-fee comparison and any ratio wording when the card has none', () => {
+  const venue = venues.find((v) => v.slug === 'arrowhead');
+  const shows = seasonShows('arrowhead', plans, upcoming, broadcasts, rosConfig, '2026-12-21');
+  const withRatio = sponsorCard(config.sponsors.arrowhead[0], shows, config, venue);
+  const facts = noteFacts(withRatio, venue.name);
+  const value = facts.match(/Media value: (\$[\d,]+)/)[1], fee = facts.match(/Fee: (\$[\d,]+)/)[1];
+  assert.ok(noteOk(`Sample Bank delivered ${value} in media value.`, facts, withRatio));
+  assert.ok(!noteOk(`Sample Bank delivered ${value} in media value against a ${fee} fee.`, facts, withRatio));
+  const none = sponsorCard(config.sponsors.arrowhead[0], shows.slice(0, 2), config, venue);
+  const f2 = noteFacts(none, venue.name);
+  for (const t of ['Value ran 2x the fee.', 'Value doubled the fee.', 'Value exceeds the fee.', 'Value is more than the fee.']) assert.ok(!noteOk(t, f2, none), t);
+  assert.ok(noteOk('Sample Bank had a strong start.', f2, none));
+});
+
+test('readOr falls back instead of throwing on a bad file', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sp-'));
+  writeFileSync(join(dir, 'bad.json'), '{ nope');
+  const warn = console.warn; let warned = '';
+  console.warn = (m) => { warned = m; };
+  try { assert.equal(readOr(pathToFileURL(join(dir, 'bad.json')), null), null); } finally { console.warn = warn; }
+  assert.match(warned, /bad\.json/);
+  assert.equal(readOr(pathToFileURL(join(dir, 'missing.json')), 'x'), 'x');
+});
+
+test('runSponsorship returns null on a broken plan file and writes nothing; writes both files otherwise', async () => {
+  const opts = { config, upcoming, venues, rosConfig, today: '2026-12-21', key: '', model: 'm', pause: 0,
+    fetchFn: async () => ({ ok: false, status: 503 }) };
+  const broken = mkdtempSync(join(tmpdir(), 'sp-'));
+  mkdirSync(join(broken, 'plans'));
+  writeFileSync(join(broken, 'plans', 'x.json'), '{ truncated');
+  const warn = console.warn; const warned = [];
+  console.warn = (m) => warned.push(m);
+  try {
+    assert.equal(await runSponsorship({ ...opts, dataDir: pathToFileURL(`${broken}/`) }), null);
+    assert.ok(!existsSync(join(broken, 'sponsorship.json')));
+    assert.ok(warned.some((m) => /^Sponsorship skipped:/.test(m)));
+    const good = mkdtempSync(join(tmpdir(), 'sp-'));
+    mkdirSync(join(good, 'plans'));
+    writeFileSync(join(good, 'plans', 'p.json'), JSON.stringify(plans[0]));
+    const sp = await runSponsorship({ ...opts, dataDir: pathToFileURL(`${good}/`) });
+    assert.ok(sp && existsSync(join(good, 'sponsorship.json')) && existsSync(join(good, 'broadcasts.json')));
+    assert.equal(await runSponsorship({ ...opts, config: null, dataDir: pathToFileURL(`${good}/`) }), null);
+  } finally { console.warn = warn; }
 });

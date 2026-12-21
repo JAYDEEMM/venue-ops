@@ -48,6 +48,10 @@ const whose = (name) => name.endsWith('s') ? `${name}'` : `${name}'s`;
 export const count = (n) => n >= 1e6 ? `${Number((n / 1e6).toPrecision(3))}M` : Number(n.toPrecision(3)).toLocaleString('en-US');
 export const ratioText = (r) => `${Number(r.toPrecision(2))}×`;
 
+// Why a card has no ratio; null when it has one. The card and its note say the same thing.
+export const ratioReason = (c) => c.ratio !== null ? null : c.fee <= 0 ? 'the fee is $0'
+  : c.counted === 0 ? "none of these assets count at this season's shows yet" : `not enough shows yet (${c.counted} of a typical ${c.typical})`;
+
 export function noteFacts(card, venueName) {
   return [
     `Sponsor: ${card.name} (sample sponsor) at ${venueName}`,
@@ -56,7 +60,7 @@ export function noteFacts(card, venueName) {
     `In-venue impressions: ${count(card.inVenue)}; broadcast impressions: ${count(card.broadcast)}`,
     `Delivered so far: ${shows(card.delivered.shows)}; projected: ${card.projected.shows} more`,
     ...card.assets.map((x) => `${x.label}: ${money(x.value)}`),
-    ...(card.ratio === null ? [] : [`Value per show is ${ratioText(card.ratio)} the fee per show (${card.coverage})`]),
+    card.ratio === null ? `Value-to-fee comparison: none, ${ratioReason(card)}` : `Value per show is ${ratioText(card.ratio)} the fee per show (${card.coverage})`,
   ].join('\n');
 }
 
@@ -66,7 +70,7 @@ export function templateNote(card, venueName) {
     `${whose(card.name)} partnership at ${venueName} is on track for an estimated ${money(card.value)} in media value across ${shows(card.counted)},`,
     `from ${count(card.inVenue)} in-venue and ${count(card.broadcast)} broadcast impressions.`,
     top && top.value > 0 ? `${top.label} was the strongest asset (${money(top.value)}).` : '',
-    card.ratio === null ? 'There are not yet enough shows for a value-to-fee comparison.'
+    card.ratio === null ? `No value-to-fee comparison yet: ${ratioReason(card)}.`
       : `Value per show runs ${ratioText(card.ratio)} the fee per show, ${card.coverage}.`,
   ].filter(Boolean).join(' ');
 }

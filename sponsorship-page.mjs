@@ -1,5 +1,5 @@
 // The sponsorship page: a season value recap per sample sponsor, with edits kept in this browser to model a renewal offer.
-import { sponsorCard, money, count, ratioText, templateNote } from './sponsor-rules.mjs';
+import { sponsorCard, money, count, ratioText, templateNote, ratioReason } from './sponsor-rules.mjs';
 
 // edits = { fee?, perShow: { type: n }, removed: [type], added: [{ type, perShow }] }; the config itself is never changed.
 export function applySponsorEdits(sponsor, edits = {}, config) {
@@ -66,10 +66,10 @@ async function start() {
       focusAfter = `[data-card="${sp.id}"] summary`;
       render();
     } },
-    h('label', {}, 'Fee $ ', h('input', { type: 'number', name: 'fee', min: '0', step: '1000', value: applied.fee.value, 'aria-label': `${sp.name} fee` })),
+    h('label', {}, 'Fee $ ', h('input', { type: 'number', name: 'fee', min: '0', step: '1', value: applied.fee.value, 'aria-label': `${sp.name} fee` })),
     ...applied.assets.map((x) => h('span', { class: 'sp-asset' }, `${config.assets[x.type].label}: `,
       h('input', { type: 'number', name: `n:${x.type}`, min: '0', step: '1', value: x.perShow, 'aria-label': `${config.assets[x.type].label} per show` }),
-      ' per show ', h('label', {}, h('input', { type: 'checkbox', name: `rm:${x.type}` }), ' remove'))),
+      ' per show ', h('label', {}, h('input', { type: 'checkbox', name: `rm:${x.type}`, 'aria-label': `Remove ${config.assets[x.type].label}` }), ' remove'))),
     h('label', {}, 'Add ', h('select', { name: 'add', 'aria-label': 'Add an asset' }, h('option', { value: '' }, '(none)'),
       ...Object.entries(config.assets).filter(([t]) => !present.has(t)).map(([t, a]) => h('option', { value: t }, a.label)))),
     h('input', { type: 'number', name: 'addN', min: '1', step: '1', value: '1', 'aria-label': 'New asset per show' }),
@@ -79,19 +79,19 @@ async function start() {
   function card(sp, block, venue) {
     const key = `${slug}|${sp.id}`, edits = store.get(key);
     const built = block.sponsors.find((x) => x.id === sp.id);
-    const c = edits ? sponsorCard(applySponsorEdits(sp, edits, config), block.shows, config, venue) : built;
-    const note = edits ? templateNote(c, venue.name) : built.note;
-    const noteBadge = edits ? 'Template (edited)' : built.noteSource === 'ai' ? 'AI-written' : 'Template';
+    // sponsors.json ships fresh each deploy; if today's build skipped sponsorship, a new sponsor has no built card yet
+    const fresh = edits || !built;
+    const c = fresh ? sponsorCard(applySponsorEdits(sp, edits ?? {}, config), block.shows, config, venue) : built;
+    const note = fresh ? templateNote(c, venue.name) : built.note;
+    const noteBadge = edits ? 'Template (edited)' : fresh || built.noteSource !== 'ai' ? 'Template' : 'AI-written';
     const part = (t, label) => `${label}: ${t.shows} show${t.shows === 1 ? '' : 's'} · ${count(t.inVenue)} in venue · ${count(t.broadcast)} broadcast · ${money(t.value)}`;
     return h('article', { class: 'card sponsor', 'data-card': sp.id },
       h('h2', {}, c.name, ' ', edits ? h('span', { class: 'badge' }, 'Edited in this browser') : null),
       h('p', { class: 'kpis' },
         h('span', {}, h('strong', {}, money(c.fee)), ' fee (assumed)'),
-        h('span', {}, h('strong', {}, money(c.value)), ' media value'),
-        c.counted === 0
-          ? h('span', {}, 'No ratio: none of these assets count at this season\'s shows yet')
-          : c.ratio === null
-          ? h('span', {}, `Not enough shows yet for a ratio (${c.counted} of a typical ${c.typical})`)
+        h('span', {}, h('strong', {}, money(c.value)), ' media value (delivered + projected)'),
+        c.ratio === null
+          ? h('span', {}, `No ratio: ${ratioReason(c)}`)
           : h('span', {}, 'Value to fee, per show: ', h('strong', {}, ratioText(c.ratio)), ` (${c.coverage})`)),
       h('p', { class: 'meta' }, part(c.delivered, 'Delivered'), h('br'), part(c.projected, 'Projected')),
       h('table', { class: 'heard sp' },

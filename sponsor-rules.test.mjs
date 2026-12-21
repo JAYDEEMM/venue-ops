@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { seasonWindow, assetLine, sponsorCard, money, count, ratioText, noteFacts, templateNote } from './sponsor-rules.mjs';
+import { seasonWindow, assetLine, sponsorCard, money, count, ratioText, noteFacts, templateNote, ratioReason } from './sponsor-rules.mjs';
 import { numbersOk } from './brief.mjs';
 
 const a = (value) => ({ value, source: 'assumption', note: 't' });
@@ -116,4 +116,20 @@ test('sponsors.json names are samples and every rate and fee is an assumption', 
   }
   assert.ok(s.sponsors.arrowhead.some((sp) => sp.assets.some((x) => s.assets[x.type].onBroadcast)));
   assert.ok(s.sponsors.arrowhead.some((sp) => sp.assets.some((x) => s.assets[x.type].appliesTo.join() === 'nfl')));
+});
+
+test('ratioReason names why there is no ratio, and the note says the same', () => {
+  const three = [show('1', 'nfl', null), show('2', 'nfl', null), show('3', 'nfl', null)];
+  const cases = [
+    [{ fee: a(0), assets: [{ type: 'ribbon', perShow: 1 }] }, three, /fee is \$0/],
+    [{ fee: a(100_000), assets: [] }, three, /none of these assets count/],
+    [{ fee: a(100_000), assets: [{ type: 'ribbon', perShow: 1 }] }, three.slice(0, 2), /not enough shows yet \(2 of a typical 10\)/i],
+  ];
+  for (const [sp, shows, re] of cases) {
+    const c = sponsorCard({ id: 's', name: 'Sample Bank', ...sp }, shows, config, venue);
+    assert.match(ratioReason(c), re);
+    const note = templateNote(c, 'GEHA Field');
+    assert.match(note, re);
+    assert.ok(numbersOk(note, noteFacts(c, 'GEHA Field')), note);
+  }
 });

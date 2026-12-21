@@ -1,8 +1,10 @@
 // Builds data/sponsorship.json: a season value recap for each sample sponsor at each venue.
 // Delivered shows come from plans archived on show day; projected shows from upcoming plans. Gemini writes a short
 // renewal note from the card's facts only; a note with an invented number, or a ratio the card doesn't show, is replaced by the template.
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { eventType } from './ros-rules.mjs';
-import { seasonWindow, sponsorCard, noteFacts, templateNote } from './sponsor-rules.mjs';
+import { seasonWindow, sponsorCard, noteFacts, templateNote, money } from './sponsor-rules.mjs';
+import { lookupBroadcasts } from './broadcasts.mjs';
 import { geminiText, numbersOk } from './brief.mjs';
 
 export const TRACKING_SINCE = '2026-12-21'; // first plan archived on show day
@@ -19,7 +21,8 @@ export function seasonShows(slug, plans, upcoming, broadcasts, rosConfig, today)
 }
 
 export const notePrompt = (facts) => `Write a 2-3 sentence renewal note from a venue partnerships team to a sponsor, from ONLY these facts.
-Use no number that is not in the facts. Say these are estimates. If the facts give no value-to-fee comparison, make none.
+Use no number that is not in the facts. Say these are estimates. Do not compare media value with the fee except by quoting the
+value-per-show line; if the facts give no value-to-fee comparison, make none.
 
 ${facts}`;
 
@@ -36,7 +39,7 @@ export async function buildSponsorship({ plans, upcoming, venues, config, rosCon
       if (key) {
         if (pause) await sleep(pause); // stay inside the free-tier rate limit, also after the run-of-show calls
         ai = await geminiText(notePrompt(facts), { key, model, fetchFn });
-        if (ai && (!numbersOk(ai, facts) || (card.ratio === null && /×|times the fee/i.test(ai)))) ai = null;
+        if (ai && !noteOk(ai, facts, card)) ai = null;
       }
       sponsors.push({ ...card, note: ai ?? templateNote(card, v.name), noteSource: ai ? 'ai' : 'template' });
     }
@@ -45,9 +48,37 @@ export async function buildSponsorship({ plans, upcoming, venues, config, rosCon
   return out;
 }
 
-// The build must not lose briefs, plans or the run of show to a sponsorship bug: log it and keep yesterday's file.
-export async function safeSponsorship(opts) {
-  try { return await buildSponsorship(opts); } catch (err) { console.warn(`Sponsorship skipped: ${err.message}`); return null; }
+// Season value and fee side by side read as a return on the whole fee, which early in a season badly understates it:
+// the only allowed comparison is the per-show line, and none at all when the card has no ratio.
+const RATIO_WORDS = /×|\d\s*x\b|\btimes\b|doubl|tripl|exceed|outpac|return on|(more|less|greater|lower|higher) than the fee/i;
+export const noteOk = (text, facts, card) => numbersOk(text, facts)
+  && !(text.includes(money(card.fee)) && text.includes(money(card.value)))
+  && (card.ratio !== null || !RATIO_WORDS.test(text));
+
+// JSON file or the fallback; a missing file is normal, a broken one is worth a warning.
+export function readOr(url, fallback) {
+  try { return JSON.parse(readFileSync(url)); } catch (err) {
+    if (err.code !== 'ENOENT') console.warn(`Could not read ${url.pathname}: ${err.message}`);
+    return fallback;
+  }
+}
+
+// The whole sponsorship step, file reads included: the build must not lose briefs, plans or the run of show to it.
+// On any error it logs, writes nothing and leaves yesterday's sponsorship.json live.
+export async function runSponsorship({ dataDir, config, upcoming, venues, rosConfig, today, key, model, fetchFn = fetch, pause = 4000 }) {
+  try {
+    if (!config) throw new Error('sponsors.json missing or unreadable');
+    const plansDir = new URL('plans/', dataDir), castFile = new URL('broadcasts.json', dataDir);
+    const plans = existsSync(plansDir) ? readdirSync(plansDir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(new URL(f, plansDir)))) : [];
+    const broadcasts = await lookupBroadcasts([...plans, ...upcoming], readOr(castFile, {}), { fetchFn, pause: pause ? 250 : 0 });
+    writeFileSync(castFile, JSON.stringify(broadcasts, null, 1));
+    const sp = await buildSponsorship({ plans, upcoming, venues, config, rosConfig, broadcasts, today, key, model, fetchFn, pause });
+    writeFileSync(new URL('sponsorship.json', dataDir), JSON.stringify(sp, null, 1));
+    return sp;
+  } catch (err) {
+    console.warn(`Sponsorship skipped: ${err.message}`);
+    return null;
+  }
 }
 
 // Run-of-show cues for sample sponsors whose PA read or welcome mention fits this event type.

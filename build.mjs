@@ -8,8 +8,7 @@ import { score } from './score.mjs';
 import { recommend } from './recommend.mjs';
 import { facts, geminiBrief, templateBrief } from './brief.mjs';
 import { safeRunOfShow } from './ros.mjs';
-import { lookupBroadcasts } from './broadcasts.mjs';
-import { safeSponsorship } from './sponsorship.mjs';
+import { runSponsorship, readOr } from './sponsorship.mjs';
 
 const EVENTS_URL = 'https://jaydeemm.github.io/kc-live-intel/events.json';
 const STANDINGS_URL = 'https://site.api.espn.com/apis/v2/sports/football/nfl/standings';
@@ -81,19 +80,14 @@ async function main() {
     venues: venues.map(({ slug, name, mode }) => ({ slug, name, mode })), events: out,
   }, null, 1));
   console.log(`Archived ${archivePlans(out, today, new URL('./data/plans/', import.meta.url)).length} show-day plans`);
-  const rosConfig = read('./run-of-show.json'), sponsors = read('./sponsors.json');
+  const rosConfig = read('./run-of-show.json'), sponsors = readOr(new URL('./sponsors.json', import.meta.url), null);
   const ros = await safeRunOfShow(out, { venues, config: rosConfig, today, key, model, sponsors });
   if (ros) {
     writeFileSync(new URL('./data/runofshow.json', import.meta.url), JSON.stringify(ros, null, 1));
     console.log(`Wrote ${ros.shows.length} runs of show (${ros.shows.filter((s) => s.scriptSource === 'ai').length} AI scripts)`);
   }
-  const plansDir = new URL('./data/plans/', import.meta.url), castFile = new URL('./data/broadcasts.json', import.meta.url);
-  const plans = existsSync(plansDir) ? readdirSync(plansDir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(new URL(f, plansDir)))) : [];
-  const broadcasts = await lookupBroadcasts([...plans, ...out], existsSync(castFile) ? JSON.parse(readFileSync(castFile)) : {});
-  writeFileSync(castFile, JSON.stringify(broadcasts, null, 1));
-  const sp = await safeSponsorship({ plans, upcoming: out, venues, config: sponsors, rosConfig, broadcasts, today, key, model });
+  const sp = await runSponsorship({ dataDir: new URL('./data/', import.meta.url), config: sponsors, upcoming: out, venues, rosConfig, today, key, model });
   if (sp) {
-    writeFileSync(new URL('./data/sponsorship.json', import.meta.url), JSON.stringify(sp, null, 1));
     const cards = Object.values(sp.venues).flatMap((x) => x.sponsors);
     console.log(`Wrote sponsorship for ${cards.length} sponsors (${cards.filter((c) => c.noteSource === 'ai').length} AI notes)`);
   }
