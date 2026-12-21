@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:39:53.391Z",
+ "updated": "2026-12-21T22:43:43.271Z",
  "hasPrices": false,
  "venues": [
   {
@@ -28,7 +28,7 @@
     "draw": 0.32,
     "price": null,
     "weather": {
-     "tempF": 54.3,
+     "tempF": 54.4,
      "precipMm": 0,
      "windMph": 21.7
     },
