@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>venue-ops · Booking</title>
+<meta name="description" content="Touring acts Kansas City venues could pitch: arena routing gaps and stadium tours that skip KC, from public tour dates.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Booking <small>Tours we could land, and the dates to offer</small></h1>
+    <p id="updated"></p>
+    <a class="crosslink" href="index.html">← Show-night planner</a>
+  </div>
+  <nav id="venues" aria-label="Venue"></nav>
+</header>
+<main>
+  <section aria-labelledby="view-h">
+    <h2 id="view-h">Loading…</h2>
+    <div id="rows"></div>
+  </section>
+</main>
+<footer>
+  <p>Unofficial demo built on public data. Not affiliated with any artist, agent, team or venue. Tour dates from Ticketmaster;
+    KC venue calendars from <a href="https://jaydeemm.github.io/kc-live-intel/">KC Live Intel</a>. Tours not sold on Ticketmaster don't appear.</p>
+</footer>
+<script type="module" src="booking-page.mjs"></script>
+</body>
+</html>

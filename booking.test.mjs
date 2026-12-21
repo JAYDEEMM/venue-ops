@@ -57,3 +57,10 @@ test('collect keeps what it fetched when the call budget runs out', async () => 
   assert.equal(r.tours.length, 1);
   assert.equal(r.tours[0].dates.length, 1);
 });
+
+test('a gap pitch says Kansas City is on the way when the detour is under 10 miles', () => {
+  const { rows } = assembleBooking(tours, venues, ctx);
+  const text = templatePitch({ ...rows[0], detourMi: 0 }, tmobile);
+  assert.match(text, /Kansas City is on the way/);
+  assert.doesNotMatch(text, /0 miles/);
+});

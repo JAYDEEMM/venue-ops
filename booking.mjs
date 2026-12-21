@@ -39,7 +39,7 @@ export function templatePitch(row, venue) {
   const offers = row.offer.length ? `${venue.name} can offer ${row.offer.map(offerText).join(', ')}.` : `${row.note}.`;
   if (row.kind === 'gap') {
     return `${row.artist} has ${row.daysOff} day${row.daysOff === 1 ? '' : 's'} off between ${stop(row.from)} and ${stop(row.to)}. `
-      + `Routing through Kansas City adds about ${row.detourMi} miles. ${offers}`;
+      + `${row.detourMi < 10 ? 'Kansas City is on the way.' : `Routing through Kansas City adds about ${row.detourMi} miles.`} ${offers}`;
   }
   return `${row.artist} plays ${row.regional.map(stop).join('; ')} with no Kansas City date. ${offers}`;
 }
