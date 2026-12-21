@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:43:43.271Z",
+ "updated": "2026-12-21T22:53:03.979Z",
  "hasPrices": false,
  "venues": [
   {
@@ -30,7 +30,7 @@
     "weather": {
      "tempF": 54.4,
      "precipMm": 0,
-     "windMph": 21.7
+     "windMph": 21.3
     },
     "competing": 0
    },
@@ -560,6 +560,72 @@
     ]
    },
    "brief": "LOVB All-Star Match: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 3:00 PM and gates at 4:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "web-dancing-with-the-stars-live-2027-tour-2027-02-24",
+   "slug": "tmobile",
+   "title": "Dancing with the Stars: Live! - 2027 Tour",
+   "venue": "T-Mobile Center",
+   "date": "2027-02-24",
+   "time": null,
+   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ",
+   "input": {
+    "date": "2027-02-24",
+    "time": null,
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Dancing with the Stars: Live! - 2027 Tour: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
@@ -2015,6 +2081,138 @@
    "briefSource": "template"
   },
   {
+   "id": "web-luke-combs-2027-05-15",
+   "slug": "arrowhead",
+   "title": "Luke Combs",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-05-15",
+   "time": null,
+   "url": "https://www.kctv5.com/2026/08/13/luke-combs-set-bring-my-kinda-saturday-night-tour-arrowhead-stadium-2027",
+   "input": {
+    "date": "2027-05-15",
+    "time": null,
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Luke Combs: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "web-metallica-m72-world-tour-2027-05-29",
+   "slug": "arrowhead",
+   "title": "Metallica M72 World Tour",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-05-29",
+   "time": "18:00",
+   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ",
+   "input": {
+    "date": "2027-05-29",
+    "time": "18:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": "16:30",
+    "lotsOpen": "14:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Metallica M72 World Tour: Normal demand (50/100), with no strong signal either way. Open lots at 2:00 PM and gates at 4:30 PM; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
    "id": "tmc-2162-2027-07-13-1900",
    "slug": "tmobile",
    "title": "Greta Van Fleet",
@@ -2078,6 +2276,72 @@
     ]
    },
    "brief": "Greta Van Fleet: Normal demand (50/100), with no strong signal either way. Open lots at 5:00 PM and gates at 6:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "web-kenny-chesney-2027-07-24",
+   "slug": "arrowhead",
+   "title": "Kenny Chesney",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-07-24",
+   "time": null,
+   "url": "https://www.kshb.com/news/local-news/kenny-chesney-to-take-over-kansas-citys-arrowhead-stadium-in-summer-2027",
+   "input": {
+    "date": "2027-07-24",
+    "time": null,
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Kenny Chesney: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 2,800 staff and standard food and beverage. Premium areas open.",
    "briefSource": "template"
   },
   {
