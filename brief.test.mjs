@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { facts, numbersOk, templateBrief, geminiBrief } from './brief.mjs';
+import { facts, numbersOk, templateBrief, geminiBrief, geminiText } from './brief.mjs';
 
 const event = { title: 'New England Patriots at Kansas City Chiefs', date: '2026-12-27', time: '12:00', venue: 'GEHA Field at Arrowhead Stadium' };
 const result = { score: 82, tier: 'Peak', parts: [{ label: 'Draw', points: 20, detail: 'draw 90/100' }, { label: 'Weather', points: -5, detail: '15°F, 0 mm rain or snow' }] };
@@ -48,4 +48,11 @@ test('geminiBrief sends a custom prompt when given one', async () => {
   const fetchFn = async (url, init) => { sent = init.body; return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: 'ok' }] } }] })); };
   await geminiBrief('FACTS', { key: 'k', model: 'm', fetchFn, prompt: (f) => `P:${f}` });
   assert.match(sent, /P:FACTS/);
+});
+
+test('geminiText asks for JSON when told', async () => {
+  let body;
+  const fetchFn = async (url, opts) => { body = JSON.parse(opts.body); return reply('[]')(); };
+  assert.equal(await geminiText('p', { key: 'k', model: 'm', fetchFn, json: true }), '[]');
+  assert.equal(body.generationConfig.responseMimeType, 'application/json');
 });
