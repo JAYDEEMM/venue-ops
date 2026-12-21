@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:09:43.849Z",
+ "updated": "2026-12-21T23:14:56.391Z",
  "hasPrices": true,
  "venues": [
   {
@@ -26,7 +26,12 @@
     "date": "2026-12-21",
     "time": "19:15",
     "draw": 0.32,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": {
      "tempF": 54.4,
      "precipMm": 0,
@@ -96,7 +101,12 @@
     "date": "2026-12-27",
     "time": "15:25",
     "draw": 0.56,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": {
      "tempF": 48.2,
      "precipMm": 0,
@@ -166,7 +176,12 @@
     "date": "2026-12-29",
     "time": "15:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": {
      "tempF": 36.2,
      "precipMm": 0,
@@ -238,7 +253,12 @@
     "date": "2026-12-29",
     "time": "19:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": {
      "tempF": 29.6,
      "precipMm": 0,
@@ -508,7 +528,12 @@
     "date": "2027-02-13",
     "time": "17:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 2
    },
@@ -574,7 +599,12 @@
     "date": "2027-02-24",
     "time": null,
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -640,7 +670,12 @@
     "date": "2027-02-26",
     "time": "19:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -706,7 +741,12 @@
     "date": "2027-03-03",
     "time": "11:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -772,7 +812,12 @@
     "date": "2027-03-03",
     "time": "17:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 1
    },
@@ -838,7 +883,12 @@
     "date": "2027-03-04",
     "time": "11:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -904,7 +954,12 @@
     "date": "2027-03-04",
     "time": "17:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 1
    },
@@ -970,7 +1025,12 @@
     "date": "2027-03-05",
     "time": "11:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -1036,7 +1096,12 @@
     "date": "2027-03-05",
     "time": "17:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 5
    },
@@ -1102,7 +1167,12 @@
     "date": "2027-03-06",
     "time": "15:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -1168,7 +1238,12 @@
     "date": "2027-03-07",
     "time": "16:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 3
    },
@@ -1234,7 +1309,12 @@
     "date": "2027-03-09",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 1
    },
@@ -1300,7 +1380,12 @@
     "date": "2027-03-10",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 1
    },
@@ -1366,7 +1451,12 @@
     "date": "2027-03-11",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -1432,7 +1522,12 @@
     "date": "2027-03-12",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 4
    },
@@ -1498,7 +1593,12 @@
     "date": "2027-03-13",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 3
    },
@@ -1564,7 +1664,12 @@
     "date": "2027-03-15",
     "time": "19:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -1630,9 +1735,14 @@
     "date": "2027-03-19",
     "time": "19:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
-    "competing": 2
+    "competing": 3
    },
    "result": {
     "score": 45,
@@ -1661,7 +1771,7 @@
      {
       "label": "Competing events",
       "points": -10,
-      "detail": "2 big events nearby within 3 hours"
+      "detail": "3 big events nearby within 3 hours"
      },
      {
       "label": "Day",
@@ -1681,7 +1791,7 @@
      "assumption"
     ]
    },
-   "brief": "Hans Zimmer: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "brief": "Hans Zimmer: Normal demand (45/100), driven mostly by competing events (3 big events nearby within 3 hours). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
@@ -1696,7 +1806,12 @@
     "date": "2027-03-26",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -1762,7 +1877,12 @@
     "date": "2027-03-28",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -1828,7 +1948,12 @@
     "date": "2027-04-10",
     "time": "18:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 2
    },
@@ -1894,7 +2019,12 @@
     "date": "2027-04-17",
     "time": "19:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 2
    },
@@ -1960,7 +2090,12 @@
     "date": "2027-04-25",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -2026,7 +2161,12 @@
     "date": "2027-04-26",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 1
    },
@@ -2092,7 +2232,12 @@
     "date": "2027-05-15",
     "time": null,
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -2158,7 +2303,12 @@
     "date": "2027-05-29",
     "time": "18:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -2224,7 +2374,12 @@
     "date": "2027-07-13",
     "time": "19:00",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -2290,7 +2445,12 @@
     "date": "2027-07-24",
     "time": null,
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
@@ -2356,7 +2516,12 @@
     "date": "2027-11-15",
     "time": "19:30",
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
     "competing": 0
    },
