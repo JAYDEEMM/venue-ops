@@ -47,11 +47,11 @@ jobs:
 
       - name: Find booking opportunities
         id: booking
-        if: github.event_name != 'push' # pushes would spend the Ticketmaster key's daily limit that kc-live-intel shares
+        if: github.event_name != 'push' # one run a day is plenty; pushes would spend up to 2,000 SeatGeek calls each
         continue-on-error: true # a failed run keeps yesterday's booking data live
         run: node booking.mjs
         env:
-          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Warn if booking failed

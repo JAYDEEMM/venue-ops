@@ -2,6 +2,8 @@
 
 Date: 2026-12-21. Status: draft for approval. Builds on `2026-12-18-venue-ops-design.md` (the show-night planner, live at jaydeemm.github.io/venue-ops). This is the "booking advisor" that design listed as phase 2.
 
+> **Update, 2026-12-21:** the data source is now the SeatGeek Platform API (`sg.mjs`, secret `SEATGEEK_CLIENT_ID`), not Ticketmaster. Ticketmaster's developer sign-up needs a business email account, which the owner doesn't have. Same rules, same page; "Ticketmaster" below reads as "SeatGeek".
+
 ## Intent
 
 The portfolio owner is aiming at live-entertainment venue jobs, Arrowhead Stadium in particular. The show-night planner covers operations. This page covers **booking**: the user is a **venue booker** at GEHA Field at Arrowhead Stadium or T-Mobile Center, and the decision is *which touring acts could we land, and which of our open dates should we offer them?*

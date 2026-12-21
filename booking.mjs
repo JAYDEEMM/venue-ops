@@ -1,12 +1,12 @@
 // Daily booking job: finds touring acts a KC venue could pitch and writes data/booking.json for booking.html.
 // Arena tours with a routing gap near KC go to venues that book arena shows (T-Mobile Center); stadium tours that
 // pass the region without a KC date go to venues that book stadium shows (Arrowhead).
-// Usage: [TICKETMASTER_KEY=...] [GEMINI_API_KEY=...] node booking.mjs
+// Usage: [SEATGEEK_CLIENT_ID=...] [GEMINI_API_KEY=...] node booking.mjs
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { centralToday } from './snapshot.mjs';
 import { takenDates, playsKC, arenaGaps, stadiumRow } from './routing.mjs';
-import { tmClient, BudgetSpent, venueId, venueEvents, artistTour } from './tm.mjs';
+import { sgClient, BudgetSpent, venueId, venueEvents, artistTour } from './sg.mjs';
 import { geminiBrief } from './brief.mjs';
 
 const EVENTS_URL = 'https://jaydeemm.github.io/kc-live-intel/events.json';
@@ -88,25 +88,25 @@ export async function collect({ client, regional, ids, window }) {
 }
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url)));
-const isoZ = (d) => `${d}T00:00:00Z`;
+const iso = (d) => `${d}T00:00:00`; // SeatGeek's datetime_utc filters take no zone suffix
 
 async function main() {
-  const key = process.env.TICKETMASTER_KEY;
-  if (!key) return console.log('No TICKETMASTER_KEY, skipping booking data');
+  const clientId = process.env.SEATGEEK_CLIENT_ID;
+  if (!clientId) return console.log('No SEATGEEK_CLIENT_ID, skipping booking data');
   const venues = read('./venues.json');
   const regional = read('./regional-venues.json');
   const today = centralToday();
-  const end = new Date(Date.parse(isoZ(today))); end.setUTCMonth(end.getUTCMonth() + 18);
-  const window = { start: isoZ(today), end: end.toISOString().slice(0, 19) + 'Z' };
+  const end = new Date(Date.parse(`${iso(today)}Z`)); end.setUTCMonth(end.getUTCMonth() + 18);
+  const window = { start: iso(today), end: end.toISOString().slice(0, 19) };
 
   const r = await fetch(EVENTS_URL);
   if (!r.ok) throw new Error(`${r.status} from the KC calendar`); // no calendar, no data: yesterday's file stays live
   const { events } = await r.json();
   const calendarEnd = events.reduce((m, e) => (e.date > m ? e.date : m), today);
 
-  const client = tmClient({ key });
+  const client = sgClient({ clientId });
   mkdirSync(new URL('./data/', import.meta.url), { recursive: true });
-  const idsPath = new URL('./data/tm-venue-ids.json', import.meta.url);
+  const idsPath = new URL('./data/sg-venue-ids.json', import.meta.url);
   const ids = existsSync(idsPath) ? JSON.parse(readFileSync(idsPath)) : {};
   let partial = false;
   try {
@@ -129,7 +129,7 @@ async function main() {
     updated: new Date().toISOString(), partial: got.partial, calls: client.calls(), excludedKC, calendarEnd,
     venues: venues.map(({ slug, name, books }) => ({ slug, name, books })), rows,
   }, null, 1));
-  console.log(`Booking: ${rows.length} rows, ${excludedKC} tours already playing KC, ${client.calls()} Ticketmaster calls${got.partial ? ' (budget reached)' : ''}`);
+  console.log(`Booking: ${rows.length} rows, ${excludedKC} tours already playing KC, ${client.calls()} SeatGeek calls${got.partial ? ' (budget reached)' : ''}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();

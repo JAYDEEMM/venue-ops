@@ -39,10 +39,10 @@ async function start() {
     document.querySelectorAll('#venues button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.slug === slug)));
     const v = venues.find((x) => x.slug === slug);
     $('view-h').textContent = v.books === 'stadium' ? 'Stadium tours passing the region with no KC date (next 18 months)' : 'Routing gaps near KC (next 12 months)';
-    if (!data) return $('rows').replaceChildren(h('p', { class: 'banner' }, 'Waiting for tour data: add the TICKETMASTER_KEY secret.'));
+    if (!data) return $('rows').replaceChildren(h('p', { class: 'banner' }, 'Waiting for tour data: add the SEATGEEK_CLIENT_ID secret.'));
     const mine = data.rows.filter((r) => r.slug === slug);
     $('rows').replaceChildren(...[
-      data.partial && h('p', { class: 'banner' }, "Ticketmaster limit reached; some tours weren't checked today."),
+      data.partial && h('p', { class: 'banner' }, "SeatGeek call limit reached; some tours weren't checked today."),
       h('p', { class: 'meta' }, `${data.excludedKC} tour${data.excludedKC === 1 ? '' : 's'} already playing KC were left out.`),
       ...(mine.length ? mine.map((r) => {
         const t = rowText(r);
