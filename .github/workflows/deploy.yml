@@ -45,6 +45,19 @@ jobs:
         if: steps.build.outcome == 'failure'
         run: echo "::warning::build.mjs failed; yesterday's briefs stay live. Check the 'Score and write briefs' step."
 
+      - name: Find booking opportunities
+        id: booking
+        if: github.event_name != 'push' # pushes would spend the Ticketmaster key's daily limit that kc-live-intel shares
+        continue-on-error: true # a failed run keeps yesterday's booking data live
+        run: node booking.mjs
+        env:
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Warn if booking failed
+        if: steps.booking.outcome == 'failure'
+        run: echo "::warning::booking.mjs failed; yesterday's booking data stays live. Check the 'Find booking opportunities' step."
+
       - name: Save new data
         run: |
           git config user.name "github-actions[bot]"
@@ -57,11 +70,13 @@ jobs:
         run: |
           sed -i "s/\.mjs'/.mjs?v=${GITHUB_SHA::7}'/g" *.mjs
           sed -i "s/app\.mjs\"/app.mjs?v=${GITHUB_SHA::7}\"/" index.html
+          sed -i "s/booking-page\.mjs\"/booking-page.mjs?v=${GITHUB_SHA::7}\"/" booking.html
+          sed -i "s/style\.css\"/style.css?v=${GITHUB_SHA::7}\"/" index.html booking.html
 
       - uses: actions/configure-pages@v6
       # Publish only the site files, not the build scripts, Worker or tests.
       - name: Collect site files
-        run: mkdir -p _site/data && cp index.html app.mjs score.mjs recommend.mjs venues.json draw.json _site/ && cp data/briefs.json _site/data/
+        run: mkdir -p _site/data && cp index.html booking.html style.css app.mjs booking-page.mjs score.mjs recommend.mjs venues.json draw.json _site/ && cp data/briefs.json _site/data/ && { cp data/booking.json _site/data/ 2>/dev/null || true; }
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

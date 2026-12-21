@@ -1,0 +1,69 @@
+  :root {
+    --ink: #15191f; --muted: #556070; --line: #d5dbe3; --paper: #eef1f5; --card: #ffffff;
+    --low: #6b7a8f; --normal: #8a8f6a; --high: #c27c1e; --peak: #b5401f; --focus: #2457c5;
+    font: 16px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--paper);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  header, main, footer { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 28px; padding-bottom: 12px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
+  h1 { font-size: 1.6rem; margin: 0; letter-spacing: -0.01em; }
+  h1 small { display: block; font-size: 0.85rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+  #updated { color: var(--muted); font-size: 0.85rem; margin: 0; }
+  #venues { display: flex; gap: 6px; flex-wrap: wrap; }
+  button, select, input { font: inherit; }
+  #venues button { border: 1px solid var(--line); background: var(--card); padding: 8px 14px; border-radius: 999px; cursor: pointer; }
+  #venues button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; margin-top: 12px; }
+  @media (max-width: 760px) { .board { grid-template-columns: 1fr; } #detail { position: static; } }
+  h2 { font-size: 1.2rem; margin: 0 0 4px; }
+  h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 18px 0 6px; }
+  #list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  #list li { border-bottom: 1px solid var(--line); }
+  .show { width: 100%; text-align: left; background: none; border: 0; padding: 12px 8px; cursor: pointer;
+    display: grid; grid-template-columns: 1fr 110px auto; grid-template-areas: "label label label" "gauge tier price"; gap: 6px 12px; align-items: center; }
+  .show:hover, .show[aria-current] { background: var(--card); }
+  .show[aria-current] { box-shadow: inset 3px 0 0 var(--ink); }
+  .label { grid-area: label; font-weight: 600; }
+  .show .gauge { grid-area: gauge; }
+  .tier { grid-area: tier; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.9rem; }
+  .price { grid-area: price; color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; text-align: right; }
+  .gauge { display: inline-block; width: 110px; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; vertical-align: middle; }
+  .gauge-fill { display: block; height: 100%; background: currentColor; }
+  .tier-low { color: var(--low); } .tier-normal { color: var(--normal); } .tier-high { color: var(--high); } .tier-peak { color: var(--peak); }
+  .tier.tier-normal { color: #5f6447; }
+  #detail, .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; align-self: start; }
+  #detail { position: sticky; top: 12px; }
+  #detail:focus { outline: none; }
+  .meta { color: var(--muted); margin: 0; font-size: 0.9rem; }
+  .meta a { color: var(--focus); }
+  .big { font-size: 1.1rem; margin: 12px 0 0; }
+  .badge { font-size: 0.7rem; border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; text-transform: none; letter-spacing: 0; }
+  .recs { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0; }
+  .recs dt { color: var(--muted); } .recs dd { margin: 0; font-variant-numeric: tabular-nums; }
+  .note { display: block; font-size: 0.9rem; }
+  .foot { grid-column: 1 / -1; font-size: 0.8rem; color: var(--muted); margin: 8px 0 0; }
+  .parts { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin-top: 12px; }
+  .parts caption { text-align: left; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding-bottom: 6px; }
+  .parts th, .parts td { text-align: left; padding: 4px 8px 4px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  .parts td:nth-child(2) { font-variant-numeric: tabular-nums; width: 3.5em; font-weight: 600; }
+  .up { color: #2f6b3a; } .down { color: var(--peak); } .flat { color: var(--muted); }
+  .hint, .empty { color: var(--muted); padding: 12px 8px; }
+  #whatif-section { margin-top: 36px; }
+  #whatif { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  #whatif label { display: grid; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+  #whatif select, #whatif input { padding: 7px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); }
+  #wi-ai button { margin-top: 12px; padding: 8px 14px; border-radius: 6px; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); cursor: pointer; }
+  footer { color: var(--muted); font-size: 0.85rem; padding-top: 32px; padding-bottom: 32px; }
+  /* shared header link between the planner and the booking page */
+  .crosslink { font-size: 0.9rem; color: var(--focus); }
+  /* booking page */
+  .gap-row { padding: 14px 8px; border-bottom: 1px solid var(--line); }
+  .gap-row h3 { font-size: 1rem; text-transform: none; letter-spacing: 0; color: var(--ink); margin: 0 0 4px; }
+  .route { margin: 0; }
+  .offers { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .offers li { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 2px 8px; font-size: 0.9rem; }
+  .offers li.unknown { border-style: dashed; color: var(--muted); }
+  details { margin-top: 6px; } summary { cursor: pointer; color: var(--focus); }
+  .banner { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; color: var(--muted); }
