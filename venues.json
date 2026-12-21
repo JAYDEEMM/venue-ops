@@ -7,7 +7,14 @@
     "mode": "intensity",
     "lat": 39.0489,
     "lon": -94.4839,
-    "capacity": { "value": 76416, "source": "https://en.wikipedia.org/wiki/Arrowhead_Stadium" }
+    "capacity": { "value": 76416, "source": "https://en.wikipedia.org/wiki/Arrowhead_Stadium" },
+    "premium": { "openAt": { "value": "Normal", "source": "assumption" } },
+    "tiers": {
+      "Low": { "staff": { "value": 2400, "source": "assumption" }, "gatesOpenMin": { "value": 90, "source": "assumption" }, "lotsOpenHrs": { "value": 4, "source": "assumption" }, "fnbLevel": { "value": "reduced", "source": "assumption" } },
+      "Normal": { "staff": { "value": 2800, "source": "assumption" }, "gatesOpenMin": { "value": 90, "source": "assumption" }, "lotsOpenHrs": { "value": 4, "source": "assumption" }, "fnbLevel": { "value": "standard", "source": "assumption" } },
+      "High": { "staff": { "value": 3200, "source": "assumption" }, "gatesOpenMin": { "value": 120, "source": "assumption" }, "lotsOpenHrs": { "value": 5, "source": "assumption" }, "fnbLevel": { "value": "heavy", "source": "assumption" } },
+      "Peak": { "staff": { "value": 3600, "source": "assumption" }, "gatesOpenMin": { "value": 120, "source": "assumption" }, "lotsOpenHrs": { "value": 5, "source": "assumption" }, "fnbLevel": { "value": "maximum", "source": "assumption" } }
+    }
   },
   {
     "slug": "tmobile",
@@ -17,6 +24,13 @@
     "mode": "crowd",
     "lat": 39.0975,
     "lon": -94.58,
-    "capacity": { "value": 18972, "source": "https://en.wikipedia.org/wiki/T-Mobile_Center" }
+    "capacity": { "value": 18972, "source": "https://en.wikipedia.org/wiki/T-Mobile_Center" },
+    "premium": { "openAt": { "value": "High", "source": "assumption" } },
+    "tiers": {
+      "Low": { "staff": { "value": 350, "source": "assumption" }, "gatesOpenMin": { "value": 60, "source": "assumption" }, "lotsOpenHrs": { "value": 2, "source": "assumption" }, "fnbLevel": { "value": "reduced", "source": "assumption" } },
+      "Normal": { "staff": { "value": 500, "source": "assumption" }, "gatesOpenMin": { "value": 60, "source": "assumption" }, "lotsOpenHrs": { "value": 2, "source": "assumption" }, "fnbLevel": { "value": "standard", "source": "assumption" } },
+      "High": { "staff": { "value": 650, "source": "assumption" }, "gatesOpenMin": { "value": 75, "source": "assumption" }, "lotsOpenHrs": { "value": 2.5, "source": "assumption" }, "fnbLevel": { "value": "heavy", "source": "assumption" } },
+      "Peak": { "staff": { "value": 800, "source": "assumption" }, "gatesOpenMin": { "value": 90, "source": "assumption" }, "lotsOpenHrs": { "value": 3, "source": "assumption" }, "fnbLevel": { "value": "maximum", "source": "assumption" } }
+    }
   }
 ]
