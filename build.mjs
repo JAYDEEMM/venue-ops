@@ -1,7 +1,7 @@
 // Daily build: scores every upcoming event at the configured venues and writes data/briefs.json for the page.
 // Usage: [GEMINI_API_KEY=...] [GEMINI_MODEL=...] node build.mjs   (run snapshot.mjs first to add today's prices)
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { venueOf, centralToday } from './snapshot.mjs';
 import { drawFor, parseStandings, weatherAt, competingCount, priceInput } from './inputs.mjs';
 import { score } from './score.mjs';
@@ -24,6 +24,19 @@ export function assemble(events, venues, { standings, forecasts, snapshots, draw
       return { id: e.id, slug: v.slug, title: e.title, venue: v.name, date: e.date, time: e.time, url: e.url,
         input, result, recs: recommend(result, v, e, weather) };
     });
+}
+
+// Saves the first plan published on show day; later builds never overwrite it, so after.mjs compares fans' posts with the morning plan.
+export function archivePlans(out, today, dirUrl) {
+  mkdirSync(dirUrl, { recursive: true });
+  const written = [];
+  for (const { id, slug, title, venue, date, time, url, result, recs } of out) {
+    const file = new URL(`${id}.json`, dirUrl);
+    if (date !== today || existsSync(file)) continue;
+    writeFileSync(file, JSON.stringify({ id, slug, title, venue, date, time, url, result: { score: result.score, tier: result.tier }, recs }, null, 1));
+    written.push(id);
+  }
+  return written;
 }
 
 const getJSON = async (url) => {
@@ -64,6 +77,7 @@ async function main() {
     updated: new Date().toISOString(), hasPrices: snapshots.length > 0,
     venues: venues.map(({ slug, name, mode }) => ({ slug, name, mode })), events: out,
   }, null, 1));
+  console.log(`Archived ${archivePlans(out, today, new URL('./data/plans/', import.meta.url)).length} show-day plans`);
   console.log(`Wrote ${out.length} events (${out.filter((e) => e.briefSource === 'ai').length} AI briefs), ${snapshots.length} price snapshots`);
 }
 

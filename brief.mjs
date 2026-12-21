@@ -42,23 +42,29 @@ export function templateBrief(event, result, recs) {
   return `${event.title}: ${result.tier} demand (${result.score}/100), ${driver}. ${times}; plan for ${recs.staff.toLocaleString('en-US')} staff and ${recs.fnbLevel} food and beverage.${notes} Premium areas ${recs.premiumOpen ? 'open' : 'closed'}.`;
 }
 
-export async function geminiBrief(factsText, { key, model, fetchFn = fetch, prompt = briefPrompt }) {
+// Raw Gemini text, or null on any failure. json asks for a JSON reply.
+export async function geminiText(promptText, { key, model, fetchFn = fetch, json = false }) {
   if (!key) return null;
   try {
     const res = await fetchFn(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
       body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: prompt(factsText) }] }],
+        contents: [{ role: 'user', parts: [{ text: promptText }] }],
         // The output limit counts thinking too, so leave room.
-        generationConfig: { temperature: 0.2, maxOutputTokens: 2048, thinkingConfig: { thinkingLevel: 'low' } },
+        generationConfig: { temperature: 0.2, maxOutputTokens: json ? 8192 : 2048, thinkingConfig: { thinkingLevel: 'low' },
+          ...(json ? { responseMimeType: 'application/json' } : {}) },
       }),
     });
     if (!res.ok) return null;
     const out = await res.json();
-    const text = out.candidates?.[0]?.content?.parts?.filter((p) => !p.thought).map((p) => p.text ?? '').join('').trim();
-    return text && numbersOk(text, factsText) ? text : null;
+    return out.candidates?.[0]?.content?.parts?.filter((p) => !p.thought).map((p) => p.text ?? '').join('').trim() || null;
   } catch {
-    return null; // network failure: the template brief takes over
+    return null; // network failure: the caller's fallback takes over
   }
+}
+
+export async function geminiBrief(factsText, { key, model, fetchFn = fetch, prompt = briefPrompt }) {
+  const text = await geminiText(prompt(factsText), { key, model, fetchFn });
+  return text && numbersOk(text, factsText) ? text : null;
 }

@@ -1,6 +1,6 @@
 # venue-ops: a venue toolkit for show-night operations and booking
 
-**Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html)
+**Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html) · [after the show](https://jaydeemm.github.io/venue-ops/after.html)
 
 > Unofficial demo built on public data. Not affiliated with the Kansas City Chiefs, GEHA Field at Arrowhead Stadium, T-Mobile Center or any team or venue.
 
@@ -36,6 +36,18 @@ Every row shows the room sizes the tour plays, so you can judge fit, plus a pitc
 2. It pulls each act's full tour from the Ticketmaster Discovery API.
 
 The job runs once a day (not on every push) and stops at 2,000 Ticketmaster calls, leaving room in the free 5,000-a-day limit for other projects. One limit: tours not sold on Ticketmaster don't appear.
+
+## After the show: what fans said
+
+[`after.html`](https://jaydeemm.github.io/venue-ops/after.html) closes the loop. A day or two after each show, it lists what fans posted about how the venue ran, sorted by topic: parking and traffic, entry and lines, concessions, restrooms, staff and security, seats and sound. Next to each topic it shows what the planner recommended that morning. For example, "Entry and lines: 14 posts, 11 complaints. Planned: gates 1:55 PM, 2,800 staff." The game or the performance itself isn't counted.
+
+- **Saved plans.** The first planner build on show day saves that show's plan to `data/plans/`. Later builds never overwrite it, so fans' posts are always compared with the plan that was actually used.
+- **Sources.** Reddit (r/kansascity, plus the Chiefs game-day and post-game threads for Arrowhead) and Bluesky. Each is searched by venue name for the show day and the next day, Central time. Either source alone is enough.
+- **Labels.** A keyword pass keeps only posts about running the venue, up to 150 per show. One Gemini call (free tier) per show then labels each post's topic and tone, complaint, neutral or praise. Post text goes to Gemini without usernames. If Gemini fails, the keyword labels stand, and the page says so.
+- **Counts are code, not AI.** The totals come from the labels. The short summary is written by Gemini from the counts and the plan only, behind the same number check as the briefs, with a template fallback.
+- **Privacy.** No post text or usernames are stored or published. Reddit links are cut down to post and comment ids. Bluesky posts are counted but not linked, because their links contain the poster's handle.
+
+Each show is refreshed for 3 days as posts come in, then frozen. The page keeps 30 days.
 
 ## How it works
 
@@ -80,14 +92,15 @@ Staffing levels, lot and gate opening times, F&B levels and premium-area rules a
 Needs Node 22 or later. There are no dependencies.
 
 ```bash
-node --test                 # 79 tests
+node --test                 # 118 tests
 node snapshot.mjs           # price snapshot (needs SEATGEEK_CLIENT_ID; skips cleanly without it)
 node build.mjs              # writes data/briefs.json (GEMINI_API_KEY optional: template briefs without it)
 node booking.mjs            # writes data/booking.json (needs TICKETMASTER_KEY, free at developer.ticketmaster.com)
+node after.mjs              # writes data/after.json (needs Bluesky or Reddit credentials; skips cleanly without them)
 python3 -m http.server 8766 # then open http://localhost:8766
 ```
 
-GitHub secrets: `SEATGEEK_CLIENT_ID`, `TICKETMASTER_KEY` and `GEMINI_API_KEY`. The what-if "Ask AI" button needs the Worker in [`worker/`](worker/README.md).
+GitHub secrets: `SEATGEEK_CLIENT_ID`, `TICKETMASTER_KEY`, `GEMINI_API_KEY`, `BLUESKY_HANDLE`, `BLUESKY_APP_PASSWORD` (an app password, not the account password), and `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET`, `REDDIT_USERNAME`, `REDDIT_PASSWORD` (a "script" app; the password grant needs a dedicated account without two-factor login). The what-if "Ask AI" button needs the Worker in [`worker/`](worker/README.md).
 
 ## What I'd do next
 

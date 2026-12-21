@@ -67,3 +67,9 @@
   .offers li.unknown { border-style: dashed; color: var(--muted); }
   details { margin-top: 6px; } summary { cursor: pointer; color: var(--focus); }
   .banner { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; color: var(--muted); }
+
+/* After-show table */
+.heard { border-collapse: collapse; width: 100%; margin: .5rem 0; font-size: .95rem; }
+.heard th, .heard td { text-align: left; padding: .3rem .5rem .3rem 0; border-bottom: 1px solid var(--line, #d5dbe3); vertical-align: top; }
+.heard td:nth-child(2), .heard td:nth-child(3) { text-align: right; padding-right: 1rem; }
+.heard thead th { font-weight: 600; font-size: .85rem; }
