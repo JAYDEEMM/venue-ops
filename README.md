@@ -1,4 +1,4 @@
-# venue-ops: a venue toolkit for show-night operations and booking
+# venue-ops: a five-page toolkit for running a venue
 
 **Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html) · [after the show](https://jaydeemm.github.io/venue-ops/after.html) · [run of show](https://jaydeemm.github.io/venue-ops/run-of-show.html) · [sponsorship](https://jaydeemm.github.io/venue-ops/sponsorship.html)
 
@@ -6,7 +6,19 @@
 
 ![Upcoming Chiefs home games with demand gauges, and the ops plan for one game](assets/screenshot.jpg)
 
-## The problem
+## The five pages
+
+Each page answers one question a venue team asks, for GEHA Field at Arrowhead Stadium and T-Mobile Center. They share one daily build, one set of venue figures and one plan per show, so their numbers never disagree.
+
+| Page | For | It answers |
+| --- | --- | --- |
+| [Show-night planner](https://jaydeemm.github.io/venue-ops/) | Head of events | How big is this show night, and how should we staff, open and stock for it? |
+| [Booking](https://jaydeemm.github.io/venue-ops/booking.html) | Venue booker | Which touring acts pass near Kansas City with an open date we could fill? |
+| [After the show](https://jaydeemm.github.io/venue-ops/after.html) | Head of events | What did fans say about parking, entry, concessions and the show? |
+| [Run of show](https://jaydeemm.github.io/venue-ops/run-of-show.html) | Head of events and department leads | What happens when on show day, and who owns each cue? |
+| [Sponsorship](https://jaydeemm.github.io/venue-ops/sponsorship.html) | Partnerships team | What did each sponsor's season deliver, and how does it compare with the fee? |
+
+## Show-night planner: demand and the plan
 
 A venue's head of events doesn't set ticket prices, but they live with what those prices say. A show reselling well above face value means a full house, early arrivals and long concession lines. A soft one means you can run lighter. This page turns public signals into a plan for each show night: how many staff, when to open lots and gates, how much food and beverage to stock, and whether to open premium areas.
 
@@ -15,7 +27,7 @@ It covers two venues that need different questions answered:
 - **T-Mobile Center** (crowd mode): turnout really varies, so the score estimates **how many** people come.
 - **GEHA Field at Arrowhead Stadium** (intensity mode): Chiefs games are always near capacity, so a crowd score would say "full" every time. The score instead rates **game-day intensity** against Arrowhead's own normal: how early fans arrive, tailgate size and per-head spend.
 
-## What you can do
+### What you can do
 
 - Pick a venue and see every upcoming show with a demand gauge, tier (Low, Normal, High, Peak) and price trend.
 - Open a show for its plan, a short brief, and a table showing exactly which inputs moved the score and by how much.
@@ -82,8 +94,10 @@ Every morning a GitHub Action:
 1. Takes a SeatGeek price snapshot (lowest price, average price, listing count) for each upcoming event, when a SeatGeek key is set. Snapshots are committed to `data/snapshots/`, so price history builds up day by day.
 2. Reads the Kansas City event calendar published by my [KC Live Intel](https://github.com/JAYDEEMM/kc-live-intel) project.
 3. Pulls NFL standings from ESPN and an hourly forecast from Open-Meteo.
-4. Scores each event, builds its plan, and asks Gemini for a 3–4 sentence brief.
-5. Publishes the page to GitHub Pages.
+4. Scores each event, builds its plan, and asks Gemini for a 3–4 sentence brief. Show-day plans are saved to `data/plans/`, so the after-show and sponsorship pages can look back at them.
+5. Builds each show's run of show, looks up Chiefs broadcast networks on ESPN, and writes the sponsorship recap.
+6. On the daily run only, not on pushes, finds booking gaps from Ticketmaster tour dates and reads fan posts from Bluesky and Reddit for shows that just happened. Each step is skipped cleanly when its key isn't set, and a failure in one never stops the others.
+7. Publishes all five pages to GitHub Pages.
 
 The score and plan come from one module, `score.mjs` and `recommend.mjs`. The daily build, the page's what-if mode and the Worker all use it, so they never disagree.
 
@@ -131,6 +145,9 @@ GitHub secrets: `SEATGEEK_CLIENT_ID`, `TICKETMASTER_KEY`, `GEMINI_API_KEY`, `BLU
 ## What I'd do next
 
 - **Booking:** add each venue's holds and offers, so the page can say which open dates are really open, not just free on the public calendar.
+- **After the show:** compare what fans said with the plan, e.g. long entry lines on a night the plan opened gates late.
+- **Run of show:** share edits across a team instead of keeping them in one browser.
+- **Sponsorship:** keep last season's recap visible through the spring renewal window, and use a venue's real deal terms in place of the samples.
 - More venues (Kauffman Stadium, Children's Mercy Park, Starlight). Adding one is a single entry in `venues.json`.
 - Replace the assumed venue figures with real staffing and scan-rate data, and fit the weights to it.
 
@@ -138,6 +155,6 @@ GitHub secrets: `SEATGEEK_CLIENT_ID`, `TICKETMASTER_KEY`, `GEMINI_API_KEY`, `BLU
 
 - **Design:** I scoped the project in a design conversation with Claude Code. That's where the decisions in this README came from: who the user is, no parking prices, and intensity versus crowd mode. A separate AI reviewer read the design as a builder would and flagged open questions before any code was written.
 - **Build:** Claude Code wrote the implementation plan and the code, test first. I reviewed the decisions and the result.
-- **In the product:** Gemini writes the briefs, behind the number check described above.
+- **In the product:** Gemini writes the show-night briefs, sorts fan posts into topics, drafts PA scripts and writes sponsor renewal notes. Every one is checked before it's shown: it may use no number that isn't in its facts, PA scripts may not state a venue policy, and renewal notes may not compare season value with the full fee. Anything that fails gets a template instead, and each is labeled "AI-written" or "Template".
 
-The design doc and plan are in [`docs/superpowers/`](docs/superpowers/).
+Each page's design doc and plan are in [`docs/superpowers/`](docs/superpowers/).
