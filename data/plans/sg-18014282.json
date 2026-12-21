@@ -1,0 +1,24 @@
+{
+ "id": "sg-18014282",
+ "slug": "arrowhead",
+ "title": "New England Patriots at Kansas City Chiefs",
+ "venue": "GEHA Field at Arrowhead Stadium",
+ "date": "2026-12-21",
+ "time": "19:15",
+ "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-21-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014282",
+ "result": {
+  "score": 41,
+  "tier": "Normal"
+ },
+ "recs": {
+  "staff": 2800,
+  "gatesOpen": "17:45",
+  "lotsOpen": "15:15",
+  "fnbLevel": "standard",
+  "fnbNotes": [],
+  "premiumOpen": true,
+  "sources": [
+   "assumption"
+  ]
+ }
+}

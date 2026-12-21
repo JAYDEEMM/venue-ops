@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T23:24:01.993Z",
+ "updated": "2026-12-21T23:29:04.740Z",
  "shows": [
   {
-   "id": "espn-401873139",
+   "id": "sg-18014282",
    "key": "arrowhead|2026-12-21|New England Patriots at Kansas City Chiefs|1",
    "slug": "arrowhead",
    "title": "New England Patriots at Kansas City Chiefs",
@@ -210,12 +210,12 @@
    "scriptSource": "template"
   },
   {
-   "id": "espn-401873153",
-   "key": "arrowhead|2026-12-27|San Francisco 49ers at Kansas City Chiefs|1",
+   "id": "sg-18266836",
+   "key": "arrowhead|2026-12-27|VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs|1",
    "slug": "arrowhead",
-   "title": "San Francisco 49ers at Kansas City Chiefs",
+   "title": "VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs",
    "date": "2026-12-27",
-   "time": "15:25",
+   "time": "11:25",
    "type": "nfl",
    "rows": [
     {
@@ -227,7 +227,7 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "10:55",
+     "time": "06:55",
      "offset": null
     },
     {
@@ -239,7 +239,7 @@
      "reason": null,
      "locked": true,
      "script": null,
-     "time": "11:25",
+     "time": "07:25",
      "offset": null
     },
     {
@@ -251,7 +251,7 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "13:10",
+     "time": "09:10",
      "offset": null
     },
     {
@@ -263,7 +263,7 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "13:40",
+     "time": "09:40",
      "offset": null
     },
     {
@@ -275,7 +275,7 @@
      "reason": null,
      "locked": true,
      "script": "gates",
-     "time": "13:55",
+     "time": "09:55",
      "offset": null
     },
     {
@@ -287,7 +287,7 @@
      "reason": "sample sponsor",
      "locked": false,
      "script": null,
-     "time": "13:55",
+     "time": "09:55",
      "offset": null
     },
     {
@@ -299,7 +299,239 @@
      "reason": null,
      "locked": false,
      "script": null,
+     "time": "09:55",
+     "offset": null
+    },
+    {
+     "key": "safety",
+     "rel": -30,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": "10:55",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-bank-pa",
+     "cue": "PA read: Sample Bank (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "11:05",
+     "offset": null
+    },
+    {
+     "key": "anthem",
+     "rel": -7,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "11:18",
+     "offset": null
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Kickoff",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "11:25",
+     "offset": null
+    },
+    {
+     "key": "break",
+     "rel": 100,
+     "cue": "Halftime",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "13:05",
+     "offset": null
+    },
+    {
+     "key": "last-call",
+     "rel": 150,
+     "cue": "Last call for alcohol (end of 3rd quarter)",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
      "time": "13:55",
+     "offset": null
+    },
+    {
+     "key": "close",
+     "rel": 195,
+     "cue": "Clear and re-sweep for the next show",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": "two shows today",
+     "locked": false,
+     "script": null,
+     "time": "14:40",
+     "offset": null
+    },
+    {
+     "key": "egress",
+     "rel": 195,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "14:40",
+     "offset": null
+    },
+    {
+     "key": "guest",
+     "rel": 210,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "14:55",
+     "offset": null
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs. Gates are now open. The show starts at 11:25 AM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18014286",
+   "key": "arrowhead|2026-12-27|San Francisco 49ers at Kansas City Chiefs|1",
+   "slug": "arrowhead",
+   "title": "San Francisco 49ers at Kansas City Chiefs",
+   "date": "2026-12-27",
+   "time": "15:25",
+   "type": "nfl",
+   "rows": [
+    {
+     "key": "lots",
+     "rel": -300,
+     "cue": "Lots stay open from the earlier show",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "10:25",
+     "offset": null
+    },
+    {
+     "key": "plan-overflow",
+     "rel": -300,
+     "cue": "Open overflow lot",
+     "owner": "Parking",
+     "source": "plan-added",
+     "reason": "High demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": "10:25",
+     "offset": null
+    },
+    {
+     "key": "briefing",
+     "rel": -165,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "12:40",
+     "offset": null
+    },
+    {
+     "key": "screening",
+     "rel": -135,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "13:10",
+     "offset": null
+    },
+    {
+     "key": "gates",
+     "rel": -120,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": "13:25",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -120,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "13:25",
+     "offset": null
+    },
+    {
+     "key": "stands",
+     "rel": -120,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "13:25",
+     "offset": null
+    },
+    {
+     "key": "changeover-doors",
+     "rel": -120,
+     "cue": "Doors reopen",
+     "owner": "Gates and security",
+     "source": "plan-added",
+     "reason": "two shows today",
+     "locked": false,
+     "script": null,
+     "time": "13:25",
+     "offset": null
+    },
+    {
+     "key": "changeover-sweep",
+     "rel": -45,
+     "cue": "Clear and re-sweep",
+     "owner": "Gates and security",
+     "source": "plan-added",
+     "reason": "two shows today",
+     "locked": false,
+     "script": null,
+     "time": "14:40",
      "offset": null
     },
     {
@@ -418,7 +650,7 @@
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2153-2026-12-29-1500",
+   "id": "sg-18573521",
    "key": "tmobile|2026-12-29|Trans-Siberian Orchestra|1",
    "slug": "tmobile",
    "title": "Trans-Siberian Orchestra",
@@ -523,18 +755,6 @@
      "offset": null
     },
     {
-     "key": "weather",
-     "rel": -30,
-     "cue": "PA: weather update",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": "weather",
-     "time": "14:30",
-     "offset": null
-    },
-    {
      "key": "safety",
      "rel": -15,
      "cue": "PA: safety announcement",
@@ -565,18 +785,6 @@
      "owner": "Production and PA",
      "source": "template",
      "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "15:45",
-     "offset": null
-    },
-    {
-     "key": "plan-hot-drinks",
-     "rel": 45,
-     "cue": "Restock hot drinks",
-     "owner": "Concessions",
-     "source": "plan-added",
-     "reason": "cold night (plan)",
      "locked": false,
      "script": null,
      "time": "15:45",
@@ -645,13 +853,12 @@
    ],
    "scripts": {
     "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra. Gates are now open. The show starts at 3:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra.",
-    "weather": "A note on today's weather: 36°F. Hot drinks are available at concession stands across the concourse."
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2153-2026-12-29-1930",
+   "id": "sg-18573526",
    "key": "tmobile|2026-12-29|Trans-Siberian Orchestra|2",
    "slug": "tmobile",
    "title": "Trans-Siberian Orchestra",
@@ -768,18 +975,6 @@
      "offset": null
     },
     {
-     "key": "weather",
-     "rel": -30,
-     "cue": "PA: weather update",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": "weather",
-     "time": "19:00",
-     "offset": null
-    },
-    {
      "key": "safety",
      "rel": -15,
      "cue": "PA: safety announcement",
@@ -810,18 +1005,6 @@
      "owner": "Production and PA",
      "source": "template",
      "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "20:15",
-     "offset": null
-    },
-    {
-     "key": "plan-hot-drinks",
-     "rel": 45,
-     "cue": "Restock hot drinks",
-     "owner": "Concessions",
-     "source": "plan-added",
-     "reason": "cold night (plan)",
      "locked": false,
      "script": null,
      "time": "20:15",
@@ -890,8 +1073,7 @@
    ],
    "scripts": {
     "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra. Gates are now open. The show starts at 7:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra.",
-    "weather": "A note on today's weather: 30°F. Hot drinks are available at concession stands across the concourse."
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra."
    },
    "scriptSource": "template"
   },
@@ -1104,6 +1286,1450 @@
    "scriptSource": "template"
   },
   {
+   "id": "sg-18280591",
+   "key": "arrowhead|2027-01-10|VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs|1",
+   "slug": "arrowhead",
+   "title": "VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs",
+   "date": "2027-01-10",
+   "time": null,
+   "type": "nfl",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -270,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 270 min"
+    },
+    {
+     "key": "lots",
+     "rel": -240,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 240 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -135,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 135 min"
+    },
+    {
+     "key": "screening",
+     "rel": -105,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "gates",
+     "rel": -90,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "stands",
+     "rel": -90,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "safety",
+     "rel": -30,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 30 min"
+    },
+    {
+     "key": "sponsor-sample-bank-pa",
+     "cue": "PA read: Sample Bank (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "anthem",
+     "rel": -7,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 7 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Kickoff",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 100,
+     "cue": "Halftime",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 100 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 150,
+     "cue": "Last call for alcohol (end of 3rd quarter)",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 150 min"
+    },
+    {
+     "key": "egress",
+     "rel": 195,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 195 min"
+    },
+    {
+     "key": "guest",
+     "rel": 210,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 210 min"
+    },
+    {
+     "key": "close",
+     "rel": 240,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 240 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18014272",
+   "key": "arrowhead|2027-01-10|Las Vegas Raiders at Kansas City Chiefs|1",
+   "slug": "arrowhead",
+   "title": "Las Vegas Raiders at Kansas City Chiefs",
+   "date": "2027-01-10",
+   "time": null,
+   "type": "nfl",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -270,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 270 min"
+    },
+    {
+     "key": "lots",
+     "rel": -240,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 240 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -135,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 135 min"
+    },
+    {
+     "key": "screening",
+     "rel": -105,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "gates",
+     "rel": -90,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "stands",
+     "rel": -90,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "safety",
+     "rel": -30,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 30 min"
+    },
+    {
+     "key": "sponsor-sample-bank-pa",
+     "cue": "PA read: Sample Bank (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "anthem",
+     "rel": -7,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 7 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Kickoff",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 100,
+     "cue": "Halftime",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 100 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 150,
+     "cue": "Last call for alcohol (end of 3rd quarter)",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 150 min"
+    },
+    {
+     "key": "egress",
+     "rel": 195,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 195 min"
+    },
+    {
+     "key": "guest",
+     "rel": 210,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 210 min"
+    },
+    {
+     "key": "close",
+     "rel": 240,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 240 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for Las Vegas Raiders at Kansas City Chiefs. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Las Vegas Raiders at Kansas City Chiefs."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18581852",
+   "key": "tmobile|2027-01-15|Monster Jam|1",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "type": "concert",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "16:30",
+     "offset": null
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "17:00",
+     "offset": null
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "17:15",
+     "offset": null
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "17:45",
+     "offset": null
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": "18:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
+     "key": "safety",
+     "rel": -15,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": "18:45",
+     "offset": null
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Show starts (opening act)",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "19:00",
+     "offset": null
+    },
+    {
+     "key": "break",
+     "rel": 45,
+     "cue": "Changeover between sets",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "19:45",
+     "offset": null
+    },
+    {
+     "key": "headliner",
+     "rel": 75,
+     "cue": "Headliner on stage",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "20:15",
+     "offset": null
+    },
+    {
+     "key": "last-call",
+     "rel": 150,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "21:30",
+     "offset": null
+    },
+    {
+     "key": "egress",
+     "rel": 195,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "22:15",
+     "offset": null
+    },
+    {
+     "key": "guest",
+     "rel": 210,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "22:30",
+     "offset": null
+    },
+    {
+     "key": "close",
+     "rel": 240,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "23:00",
+     "offset": null
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Monster Jam. Gates are now open. The show starts at 7:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Monster Jam."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18581854",
+   "key": "tmobile|2027-01-16|Monster Jam|1",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "date": "2027-01-16",
+   "time": "12:00",
+   "type": "concert",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "09:30",
+     "offset": null
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "10:00",
+     "offset": null
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "10:15",
+     "offset": null
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "10:45",
+     "offset": null
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "safety",
+     "rel": -15,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": "11:45",
+     "offset": null
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Show starts (opening act)",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "12:00",
+     "offset": null
+    },
+    {
+     "key": "break",
+     "rel": 45,
+     "cue": "Changeover between sets",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "12:45",
+     "offset": null
+    },
+    {
+     "key": "headliner",
+     "rel": 75,
+     "cue": "Headliner on stage",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "13:15",
+     "offset": null
+    },
+    {
+     "key": "last-call",
+     "rel": 150,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "14:30",
+     "offset": null
+    },
+    {
+     "key": "egress",
+     "rel": 195,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "15:15",
+     "offset": null
+    },
+    {
+     "key": "guest",
+     "rel": 210,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "15:30",
+     "offset": null
+    },
+    {
+     "key": "close",
+     "rel": 240,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "16:00",
+     "offset": null
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Monster Jam. Gates are now open. The show starts at 12:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Monster Jam."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18581856",
+   "key": "tmobile|2027-01-16|Monster Jam|2",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "type": "concert",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "15:30",
+     "offset": null
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "16:00",
+     "offset": null
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "16:15",
+     "offset": null
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "16:45",
+     "offset": null
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": "17:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "17:00",
+     "offset": null
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "17:00",
+     "offset": null
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": "17:00",
+     "offset": null
+    },
+    {
+     "key": "safety",
+     "rel": -15,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": "17:45",
+     "offset": null
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Show starts (opening act)",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
+     "key": "break",
+     "rel": 45,
+     "cue": "Changeover between sets",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "18:45",
+     "offset": null
+    },
+    {
+     "key": "headliner",
+     "rel": 75,
+     "cue": "Headliner on stage",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "19:15",
+     "offset": null
+    },
+    {
+     "key": "last-call",
+     "rel": 150,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "20:30",
+     "offset": null
+    },
+    {
+     "key": "egress",
+     "rel": 195,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "21:15",
+     "offset": null
+    },
+    {
+     "key": "guest",
+     "rel": 210,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "21:30",
+     "offset": null
+    },
+    {
+     "key": "close",
+     "rel": 240,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "22:00",
+     "offset": null
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Monster Jam. Gates are now open. The show starts at 6:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Monster Jam."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18581857",
+   "key": "tmobile|2027-01-17|Monster Jam|1",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "date": "2027-01-17",
+   "time": "12:00",
+   "type": "concert",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "09:30",
+     "offset": null
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "10:00",
+     "offset": null
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "10:15",
+     "offset": null
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "10:45",
+     "offset": null
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": "11:00",
+     "offset": null
+    },
+    {
+     "key": "safety",
+     "rel": -15,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": "11:45",
+     "offset": null
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Show starts (opening act)",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": "12:00",
+     "offset": null
+    },
+    {
+     "key": "break",
+     "rel": 45,
+     "cue": "Changeover between sets",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "12:45",
+     "offset": null
+    },
+    {
+     "key": "headliner",
+     "rel": 75,
+     "cue": "Headliner on stage",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "13:15",
+     "offset": null
+    },
+    {
+     "key": "last-call",
+     "rel": 150,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "14:30",
+     "offset": null
+    },
+    {
+     "key": "egress",
+     "rel": 195,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "15:15",
+     "offset": null
+    },
+    {
+     "key": "guest",
+     "rel": 210,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "15:30",
+     "offset": null
+    },
+    {
+     "key": "close",
+     "rel": 240,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "16:00",
+     "offset": null
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Monster Jam. Gates are now open. The show starts at 12:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Monster Jam."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18727100",
+   "key": "arrowhead|2027-01-17|TBD at Kansas City Chiefs - AFC Wild Card|1",
+   "slug": "arrowhead",
+   "title": "TBD at Kansas City Chiefs - AFC Wild Card",
+   "date": "2027-01-17",
+   "time": null,
+   "type": "stadium-concert",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -270,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 270 min"
+    },
+    {
+     "key": "lots",
+     "rel": -240,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 240 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -135,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 135 min"
+    },
+    {
+     "key": "screening",
+     "rel": -105,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "gates",
+     "rel": -90,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "stands",
+     "rel": -90,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "safety",
+     "rel": -30,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 30 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Show starts (opening act)",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 50,
+     "cue": "Changeover between sets",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 50 min"
+    },
+    {
+     "key": "headliner",
+     "rel": 80,
+     "cue": "Headliner on stage",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 80 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 160,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 160 min"
+    },
+    {
+     "key": "egress",
+     "rel": 210,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 210 min"
+    },
+    {
+     "key": "guest",
+     "rel": 230,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 230 min"
+    },
+    {
+     "key": "close",
+     "rel": 270,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for TBD at Kansas City Chiefs - AFC Wild Card. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy TBD at Kansas City Chiefs - AFC Wild Card."
+   },
+   "scriptSource": "template"
+  },
+  {
    "id": "tmc-2172-2027-01-23-1800",
    "key": "tmobile|2027-01-23|Winter Jam|1",
    "slug": "tmobile",
@@ -1312,6 +2938,398 @@
    "scriptSource": "template"
   },
   {
+   "id": "sg-18727098",
+   "key": "arrowhead|2027-01-24|TBD at Kansas City Chiefs - AFC Divisional Round|1",
+   "slug": "arrowhead",
+   "title": "TBD at Kansas City Chiefs - AFC Divisional Round",
+   "date": "2027-01-24",
+   "time": null,
+   "type": "stadium-concert",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -270,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 270 min"
+    },
+    {
+     "key": "lots",
+     "rel": -240,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 240 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -135,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 135 min"
+    },
+    {
+     "key": "screening",
+     "rel": -105,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "gates",
+     "rel": -90,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "stands",
+     "rel": -90,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "safety",
+     "rel": -30,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 30 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Show starts (opening act)",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 50,
+     "cue": "Changeover between sets",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 50 min"
+    },
+    {
+     "key": "headliner",
+     "rel": 80,
+     "cue": "Headliner on stage",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 80 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 160,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 160 min"
+    },
+    {
+     "key": "egress",
+     "rel": 210,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 210 min"
+    },
+    {
+     "key": "guest",
+     "rel": 230,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 230 min"
+    },
+    {
+     "key": "close",
+     "rel": 270,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for TBD at Kansas City Chiefs - AFC Divisional Round. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy TBD at Kansas City Chiefs - AFC Divisional Round."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18727097",
+   "key": "arrowhead|2027-01-31|TBD at Kansas City Chiefs - AFC Championship|1",
+   "slug": "arrowhead",
+   "title": "TBD at Kansas City Chiefs - AFC Championship",
+   "date": "2027-01-31",
+   "time": null,
+   "type": "stadium-concert",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -270,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 270 min"
+    },
+    {
+     "key": "lots",
+     "rel": -240,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 240 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -135,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 135 min"
+    },
+    {
+     "key": "screening",
+     "rel": -105,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "gates",
+     "rel": -90,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "sponsor-sample-motors-welcome",
+     "cue": "Welcome mention: Sample Motors (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -90,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "stands",
+     "rel": -90,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 90 min"
+    },
+    {
+     "key": "safety",
+     "rel": -30,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 30 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Show starts (opening act)",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 50,
+     "cue": "Changeover between sets",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 50 min"
+    },
+    {
+     "key": "headliner",
+     "rel": 80,
+     "cue": "Headliner on stage",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 80 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 160,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 160 min"
+    },
+    {
+     "key": "egress",
+     "rel": 210,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 210 min"
+    },
+    {
+     "key": "guest",
+     "rel": 230,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 230 min"
+    },
+    {
+     "key": "close",
+     "rel": 270,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for TBD at Kansas City Chiefs - AFC Championship. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy TBD at Kansas City Chiefs - AFC Championship."
+   },
+   "scriptSource": "template"
+  },
+  {
    "id": "tmc-2164-2027-02-03-1130",
    "key": "tmobile|2027-02-03|WIN for KC - Women’s Sports Awards|1",
    "slug": "tmobile",
@@ -1496,7 +3514,7 @@
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2174-2027-02-13-1700",
+   "id": "sg-19037654",
    "key": "tmobile|2027-02-13|LOVB All-Star Match|1",
    "slug": "tmobile",
    "title": "LOVB All-Star Match",
@@ -1924,10 +3942,10 @@
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2169-2027-02-26-1930",
-   "key": "tmobile|2027-02-26|Phoebe Bridgers|1",
+   "id": "sg-18760622",
+   "key": "tmobile|2027-02-26|Phoebe Bridgers with Paper Wings|1",
    "slug": "tmobile",
-   "title": "Phoebe Bridgers",
+   "title": "Phoebe Bridgers with Paper Wings",
    "date": "2027-02-26",
    "time": "19:30",
    "type": "concert",
@@ -2126,16 +4144,16 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Phoebe Bridgers. Gates are now open. The show starts at 7:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Phoebe Bridgers."
+    "gates": "Welcome to T-Mobile Center for Phoebe Bridgers with Paper Wings. Gates are now open. The show starts at 7:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Phoebe Bridgers with Paper Wings."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-03-1100",
-   "key": "tmobile|2027-03-03|2027 Big 12 Women’s Basketball Tournament|1",
+   "id": "sg-18738105",
+   "key": "tmobile|2027-03-03|Big 12 Womens Basketball Tournament - Session 1|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 1",
    "date": "2027-03-03",
    "time": "11:00",
    "type": "arena-sports",
@@ -2346,16 +4364,16 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 11:00 AM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 1. Gates are now open. The show starts at 11:00 AM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 1."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-03-1730",
-   "key": "tmobile|2027-03-03|2027 Big 12 Women’s Basketball Tournament|2",
+   "id": "sg-18738107",
+   "key": "tmobile|2027-03-03|Big 12 Womens Basketball Tournament - Session 2|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 2",
    "date": "2027-03-03",
    "time": "17:30",
    "type": "arena-sports",
@@ -2578,16 +4596,236 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 5:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 2. Gates are now open. The show starts at 5:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 2."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-04-1100",
-   "key": "tmobile|2027-03-04|2027 Big 12 Women’s Basketball Tournament|1",
+   "id": "sg-18738103",
+   "key": "tmobile|2027-03-03|Big 12 Womens Basketball Tournament - All Sessions|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - All Sessions",
+   "date": "2027-03-03",
+   "time": null,
+   "type": "arena-sports",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 150 min"
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 120 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 75 min"
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "safety",
+     "rel": -20,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "anthem",
+     "rel": -5,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 5 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Tip-off / first serve",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 60,
+     "cue": "Halftime / break",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 60 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 270,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    },
+    {
+     "key": "egress",
+     "rel": 300,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 300 min"
+    },
+    {
+     "key": "guest",
+     "rel": 315,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 315 min"
+    },
+    {
+     "key": "close",
+     "rel": 345,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 345 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - All Sessions. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - All Sessions."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18738109",
+   "key": "tmobile|2027-03-04|Big 12 Womens Basketball Tournament - Session 3|1",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - Session 3",
    "date": "2027-03-04",
    "time": "11:00",
    "type": "arena-sports",
@@ -2798,16 +5036,16 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 11:00 AM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 3. Gates are now open. The show starts at 11:00 AM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 3."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-04-1730",
-   "key": "tmobile|2027-03-04|2027 Big 12 Women’s Basketball Tournament|2",
+   "id": "sg-18738111",
+   "key": "tmobile|2027-03-04|Big 12 Womens Basketball Tournament - Session 4|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 4",
    "date": "2027-03-04",
    "time": "17:30",
    "type": "arena-sports",
@@ -3030,16 +5268,16 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 5:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 4. Gates are now open. The show starts at 5:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 4."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-05-1100",
-   "key": "tmobile|2027-03-05|2027 Big 12 Women’s Basketball Tournament|1",
+   "id": "sg-18738113",
+   "key": "tmobile|2027-03-05|Big 12 Womens Basketball Tournament - Session 5|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 5",
    "date": "2027-03-05",
    "time": "11:00",
    "type": "arena-sports",
@@ -3250,16 +5488,16 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 11:00 AM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 5. Gates are now open. The show starts at 11:00 AM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 5."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-05-1730",
-   "key": "tmobile|2027-03-05|2027 Big 12 Women’s Basketball Tournament|2",
+   "id": "sg-18738115",
+   "key": "tmobile|2027-03-05|Big 12 Womens Basketball Tournament - Session 6|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 6",
    "date": "2027-03-05",
    "time": "17:30",
    "type": "arena-sports",
@@ -3482,16 +5720,16 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 5:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 6. Gates are now open. The show starts at 5:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 6."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-06-1500",
-   "key": "tmobile|2027-03-06|2027 Big 12 Women’s Basketball Tournament|1",
+   "id": "sg-18738117",
+   "key": "tmobile|2027-03-06|Big 12 Womens Basketball Tournament - Session 7|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 7",
    "date": "2027-03-06",
    "time": "15:00",
    "type": "arena-sports",
@@ -3702,16 +5940,16 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 3:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 7. Gates are now open. The show starts at 3:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 7."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-07-1600",
-   "key": "tmobile|2027-03-07|2027 Big 12 Women’s Basketball Tournament|1",
+   "id": "sg-18738119",
+   "key": "tmobile|2027-03-07|Big 12 Womens Basketball Tournament - Session 8|1",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 8",
    "date": "2027-03-07",
    "time": "16:00",
    "type": "arena-sports",
@@ -3922,18 +6160,18 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for 2027 Big 12 Women’s Basketball Tournament. Gates are now open. The show starts at 4:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy 2027 Big 12 Women’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Womens Basketball Tournament - Session 8. Gates are now open. The show starts at 4:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Womens Basketball Tournament - Session 8."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2173-2027-03-09-1900",
-   "key": "tmobile|2027-03-09|Big 12 Men’s Basketball Tournament|1",
+   "id": "sg-18744749",
+   "key": "tmobile|2027-03-09|Big 12 Mens Basketball Tournament  - Session 2|1",
    "slug": "tmobile",
-   "title": "Big 12 Men’s Basketball Tournament",
+   "title": "Big 12 Mens Basketball Tournament  - Session 2",
    "date": "2027-03-09",
-   "time": "19:00",
+   "time": null,
    "type": "arena-sports",
    "rows": [
     {
@@ -3945,8 +6183,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "16:30",
-     "offset": null
+     "time": null,
+     "offset": "start − 150 min"
     },
     {
      "key": "lots",
@@ -3957,8 +6195,8 @@
      "reason": null,
      "locked": true,
      "script": null,
-     "time": "17:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 120 min"
     },
     {
      "key": "briefing",
@@ -3969,8 +6207,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "17:15",
-     "offset": null
+     "time": null,
+     "offset": "start − 105 min"
     },
     {
      "key": "screening",
@@ -3981,8 +6219,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "17:45",
-     "offset": null
+     "time": null,
+     "offset": "start − 75 min"
     },
     {
      "key": "gates",
@@ -3993,8 +6231,8 @@
      "reason": null,
      "locked": true,
      "script": "gates",
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "sponsor-sample-insurance-welcome",
@@ -4005,8 +6243,8 @@
      "reason": "sample sponsor",
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "stands",
@@ -4017,8 +6255,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "plan-premium",
@@ -4029,8 +6267,8 @@
      "reason": "Normal demand (plan)",
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "safety",
@@ -4041,8 +6279,8 @@
      "reason": null,
      "locked": false,
      "script": "safety",
-     "time": "18:40",
-     "offset": null
+     "time": null,
+     "offset": "start − 20 min"
     },
     {
      "key": "sponsor-sample-health-pa",
@@ -4053,8 +6291,8 @@
      "reason": "sample sponsor",
      "locked": false,
      "script": null,
-     "time": "18:40",
-     "offset": null
+     "time": null,
+     "offset": "start − 20 min"
     },
     {
      "key": "anthem",
@@ -4065,8 +6303,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "18:55",
-     "offset": null
+     "time": null,
+     "offset": "start − 5 min"
     },
     {
      "key": "start",
@@ -4077,8 +6315,8 @@
      "reason": null,
      "locked": true,
      "script": null,
-     "time": "19:00",
-     "offset": null
+     "time": null,
+     "offset": "at start"
     },
     {
      "key": "break",
@@ -4089,8 +6327,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "20:00",
-     "offset": null
+     "time": null,
+     "offset": "start + 60 min"
     },
     {
      "key": "last-call",
@@ -4101,8 +6339,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "23:30",
-     "offset": null
+     "time": null,
+     "offset": "start + 270 min"
     },
     {
      "key": "egress",
@@ -4113,8 +6351,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:00",
-     "offset": null
+     "time": null,
+     "offset": "start + 300 min"
     },
     {
      "key": "guest",
@@ -4125,8 +6363,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:15",
-     "offset": null
+     "time": null,
+     "offset": "start + 315 min"
     },
     {
      "key": "close",
@@ -4137,23 +6375,463 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:45",
-     "offset": null
+     "time": null,
+     "offset": "start + 345 min"
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Big 12 Men’s Basketball Tournament. Gates are now open. The show starts at 7:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Men’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Mens Basketball Tournament  - Session 2. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Mens Basketball Tournament  - Session 2."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2173-2027-03-10-1900",
-   "key": "tmobile|2027-03-10|Big 12 Men’s Basketball Tournament|1",
+   "id": "sg-18744747",
+   "key": "tmobile|2027-03-09|Big 12 Mens Basketball Tournament  - Session 1|1",
    "slug": "tmobile",
-   "title": "Big 12 Men’s Basketball Tournament",
+   "title": "Big 12 Mens Basketball Tournament  - Session 1",
+   "date": "2027-03-09",
+   "time": null,
+   "type": "arena-sports",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 150 min"
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 120 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 75 min"
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "safety",
+     "rel": -20,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "anthem",
+     "rel": -5,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 5 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Tip-off / first serve",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 60,
+     "cue": "Halftime / break",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 60 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 270,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    },
+    {
+     "key": "egress",
+     "rel": 300,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 300 min"
+    },
+    {
+     "key": "guest",
+     "rel": 315,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 315 min"
+    },
+    {
+     "key": "close",
+     "rel": 345,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 345 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Big 12 Mens Basketball Tournament  - Session 1. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Mens Basketball Tournament  - Session 1."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18323947",
+   "key": "tmobile|2027-03-09|Big 12 Mens Basketball Tournament - All Sessions|1",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament - All Sessions",
+   "date": "2027-03-09",
+   "time": null,
+   "type": "arena-sports",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 150 min"
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 120 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 75 min"
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "safety",
+     "rel": -20,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "anthem",
+     "rel": -5,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 5 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Tip-off / first serve",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 60,
+     "cue": "Halftime / break",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 60 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 270,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    },
+    {
+     "key": "egress",
+     "rel": 300,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 300 min"
+    },
+    {
+     "key": "guest",
+     "rel": 315,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 315 min"
+    },
+    {
+     "key": "close",
+     "rel": 345,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 345 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Big 12 Mens Basketball Tournament - All Sessions. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Mens Basketball Tournament - All Sessions."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18744751",
+   "key": "tmobile|2027-03-10|Big 12 Mens Basketball Tournament  - Session 3|1",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 3",
    "date": "2027-03-10",
-   "time": "19:00",
+   "time": null,
    "type": "arena-sports",
    "rows": [
     {
@@ -4165,8 +6843,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "16:30",
-     "offset": null
+     "time": null,
+     "offset": "start − 150 min"
     },
     {
      "key": "lots",
@@ -4177,8 +6855,8 @@
      "reason": null,
      "locked": true,
      "script": null,
-     "time": "17:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 120 min"
     },
     {
      "key": "briefing",
@@ -4189,8 +6867,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "17:15",
-     "offset": null
+     "time": null,
+     "offset": "start − 105 min"
     },
     {
      "key": "screening",
@@ -4201,8 +6879,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "17:45",
-     "offset": null
+     "time": null,
+     "offset": "start − 75 min"
     },
     {
      "key": "gates",
@@ -4213,8 +6891,8 @@
      "reason": null,
      "locked": true,
      "script": "gates",
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "sponsor-sample-insurance-welcome",
@@ -4225,8 +6903,8 @@
      "reason": "sample sponsor",
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "stands",
@@ -4237,8 +6915,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "plan-premium",
@@ -4249,8 +6927,8 @@
      "reason": "Normal demand (plan)",
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "safety",
@@ -4261,8 +6939,8 @@
      "reason": null,
      "locked": false,
      "script": "safety",
-     "time": "18:40",
-     "offset": null
+     "time": null,
+     "offset": "start − 20 min"
     },
     {
      "key": "sponsor-sample-health-pa",
@@ -4273,8 +6951,8 @@
      "reason": "sample sponsor",
      "locked": false,
      "script": null,
-     "time": "18:40",
-     "offset": null
+     "time": null,
+     "offset": "start − 20 min"
     },
     {
      "key": "anthem",
@@ -4285,8 +6963,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "18:55",
-     "offset": null
+     "time": null,
+     "offset": "start − 5 min"
     },
     {
      "key": "start",
@@ -4297,8 +6975,8 @@
      "reason": null,
      "locked": true,
      "script": null,
-     "time": "19:00",
-     "offset": null
+     "time": null,
+     "offset": "at start"
     },
     {
      "key": "break",
@@ -4309,8 +6987,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "20:00",
-     "offset": null
+     "time": null,
+     "offset": "start + 60 min"
     },
     {
      "key": "last-call",
@@ -4321,8 +6999,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "23:30",
-     "offset": null
+     "time": null,
+     "offset": "start + 270 min"
     },
     {
      "key": "egress",
@@ -4333,8 +7011,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:00",
-     "offset": null
+     "time": null,
+     "offset": "start + 300 min"
     },
     {
      "key": "guest",
@@ -4345,8 +7023,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:15",
-     "offset": null
+     "time": null,
+     "offset": "start + 315 min"
     },
     {
      "key": "close",
@@ -4357,23 +7035,23 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:45",
-     "offset": null
+     "time": null,
+     "offset": "start + 345 min"
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Big 12 Men’s Basketball Tournament. Gates are now open. The show starts at 7:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Men’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Mens Basketball Tournament  - Session 3. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Mens Basketball Tournament  - Session 3."
    },
    "scriptSource": "template"
   },
   {
-   "id": "tmc-2173-2027-03-11-1900",
-   "key": "tmobile|2027-03-11|Big 12 Men’s Basketball Tournament|1",
+   "id": "sg-18744753",
+   "key": "tmobile|2027-03-10|Big 12 Mens Basketball Tournament  - Session 4|1",
    "slug": "tmobile",
-   "title": "Big 12 Men’s Basketball Tournament",
-   "date": "2027-03-11",
-   "time": "19:00",
+   "title": "Big 12 Mens Basketball Tournament  - Session 4",
+   "date": "2027-03-10",
+   "time": null,
    "type": "arena-sports",
    "rows": [
     {
@@ -4385,8 +7063,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "16:30",
-     "offset": null
+     "time": null,
+     "offset": "start − 150 min"
     },
     {
      "key": "lots",
@@ -4397,8 +7075,8 @@
      "reason": null,
      "locked": true,
      "script": null,
-     "time": "17:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 120 min"
     },
     {
      "key": "briefing",
@@ -4409,8 +7087,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "17:15",
-     "offset": null
+     "time": null,
+     "offset": "start − 105 min"
     },
     {
      "key": "screening",
@@ -4421,8 +7099,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "17:45",
-     "offset": null
+     "time": null,
+     "offset": "start − 75 min"
     },
     {
      "key": "gates",
@@ -4433,8 +7111,8 @@
      "reason": null,
      "locked": true,
      "script": "gates",
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "sponsor-sample-insurance-welcome",
@@ -4445,8 +7123,8 @@
      "reason": "sample sponsor",
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "stands",
@@ -4457,8 +7135,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "plan-premium",
@@ -4469,8 +7147,8 @@
      "reason": "Normal demand (plan)",
      "locked": false,
      "script": null,
-     "time": "18:00",
-     "offset": null
+     "time": null,
+     "offset": "start − 60 min"
     },
     {
      "key": "safety",
@@ -4481,8 +7159,8 @@
      "reason": null,
      "locked": false,
      "script": "safety",
-     "time": "18:40",
-     "offset": null
+     "time": null,
+     "offset": "start − 20 min"
     },
     {
      "key": "sponsor-sample-health-pa",
@@ -4493,8 +7171,8 @@
      "reason": "sample sponsor",
      "locked": false,
      "script": null,
-     "time": "18:40",
-     "offset": null
+     "time": null,
+     "offset": "start − 20 min"
     },
     {
      "key": "anthem",
@@ -4505,8 +7183,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "18:55",
-     "offset": null
+     "time": null,
+     "offset": "start − 5 min"
     },
     {
      "key": "start",
@@ -4517,8 +7195,8 @@
      "reason": null,
      "locked": true,
      "script": null,
-     "time": "19:00",
-     "offset": null
+     "time": null,
+     "offset": "at start"
     },
     {
      "key": "break",
@@ -4529,8 +7207,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "20:00",
-     "offset": null
+     "time": null,
+     "offset": "start + 60 min"
     },
     {
      "key": "last-call",
@@ -4541,8 +7219,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "23:30",
-     "offset": null
+     "time": null,
+     "offset": "start + 270 min"
     },
     {
      "key": "egress",
@@ -4553,8 +7231,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:00",
-     "offset": null
+     "time": null,
+     "offset": "start + 300 min"
     },
     {
      "key": "guest",
@@ -4565,8 +7243,8 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:15",
-     "offset": null
+     "time": null,
+     "offset": "start + 315 min"
     },
     {
      "key": "close",
@@ -4577,13 +7255,453 @@
      "reason": null,
      "locked": false,
      "script": null,
-     "time": "00:45",
-     "offset": null
+     "time": null,
+     "offset": "start + 345 min"
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Big 12 Men’s Basketball Tournament. Gates are now open. The show starts at 7:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Men’s Basketball Tournament."
+    "gates": "Welcome to T-Mobile Center for Big 12 Mens Basketball Tournament  - Session 4. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Mens Basketball Tournament  - Session 4."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18744755",
+   "key": "tmobile|2027-03-11|Big 12 Mens Basketball Tournament  - Session 5|1",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 5",
+   "date": "2027-03-11",
+   "time": null,
+   "type": "arena-sports",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 150 min"
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 120 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 75 min"
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "safety",
+     "rel": -20,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "anthem",
+     "rel": -5,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 5 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Tip-off / first serve",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 60,
+     "cue": "Halftime / break",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 60 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 270,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    },
+    {
+     "key": "egress",
+     "rel": 300,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 300 min"
+    },
+    {
+     "key": "guest",
+     "rel": 315,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 315 min"
+    },
+    {
+     "key": "close",
+     "rel": 345,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 345 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Big 12 Mens Basketball Tournament  - Session 5. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Mens Basketball Tournament  - Session 5."
+   },
+   "scriptSource": "template"
+  },
+  {
+   "id": "sg-18744757",
+   "key": "tmobile|2027-03-11|Big 12 Mens Basketball Tournament  - Session 6|1",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 6",
+   "date": "2027-03-11",
+   "time": null,
+   "type": "arena-sports",
+   "rows": [
+    {
+     "key": "parking-staff",
+     "rel": -150,
+     "cue": "Parking staff in position",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 150 min"
+    },
+    {
+     "key": "lots",
+     "rel": -120,
+     "cue": "Lots open",
+     "owner": "Parking",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "start − 120 min"
+    },
+    {
+     "key": "briefing",
+     "rel": -105,
+     "cue": "All-staff briefing",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 105 min"
+    },
+    {
+     "key": "screening",
+     "rel": -75,
+     "cue": "Screening lanes staffed and ready",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 75 min"
+    },
+    {
+     "key": "gates",
+     "rel": -60,
+     "cue": "Gates open; PA gate-opening announcement",
+     "owner": "Gates and security",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": "gates",
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "sponsor-sample-insurance-welcome",
+     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
+     "owner": "Guest services",
+     "rel": -60,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "stands",
+     "rel": -60,
+     "cue": "Concession stands open",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "plan-premium",
+     "rel": -60,
+     "cue": "Premium areas stay closed",
+     "owner": "Guest services",
+     "source": "plan-added",
+     "reason": "Normal demand (plan)",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 60 min"
+    },
+    {
+     "key": "safety",
+     "rel": -20,
+     "cue": "PA: safety announcement",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "safety",
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "sponsor-sample-health-pa",
+     "cue": "PA read: Sample Health (sample sponsor)",
+     "owner": "Production and PA",
+     "rel": -20,
+     "source": "template",
+     "reason": "sample sponsor",
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 20 min"
+    },
+    {
+     "key": "anthem",
+     "rel": -5,
+     "cue": "National anthem",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start − 5 min"
+    },
+    {
+     "key": "start",
+     "rel": 0,
+     "cue": "Tip-off / first serve",
+     "owner": "Production and PA",
+     "source": "plan",
+     "reason": null,
+     "locked": true,
+     "script": null,
+     "time": null,
+     "offset": "at start"
+    },
+    {
+     "key": "break",
+     "rel": 60,
+     "cue": "Halftime / break",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 60 min"
+    },
+    {
+     "key": "last-call",
+     "rel": 270,
+     "cue": "Last call for alcohol",
+     "owner": "Concessions",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 270 min"
+    },
+    {
+     "key": "egress",
+     "rel": 300,
+     "cue": "Egress plan in effect; lots exit lanes open",
+     "owner": "Parking",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 300 min"
+    },
+    {
+     "key": "guest",
+     "rel": 315,
+     "cue": "Lost and found staffed at guest services",
+     "owner": "Guest services",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 315 min"
+    },
+    {
+     "key": "close",
+     "rel": 345,
+     "cue": "Final sweep; gates closed",
+     "owner": "Gates and security",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": null,
+     "time": null,
+     "offset": "start + 345 min"
+    }
+   ],
+   "scripts": {
+    "gates": "Welcome to T-Mobile Center for Big 12 Mens Basketball Tournament  - Session 6. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Big 12 Mens Basketball Tournament  - Session 6."
    },
    "scriptSource": "template"
   },

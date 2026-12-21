@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T23:16:17.120Z",
+ "updated": "2026-12-21T23:29:42.252Z",
  "partial": false,
- "calls": 90,
+ "calls": 94,
  "excludedKC": 18,
  "calendarEnd": "2027-11-15",
  "venues": [
@@ -232,7 +232,7 @@
   {
    "kind": "gap",
    "artist": "Ricardo Arjona",
-   "url": "https://seatgeek.com/ricardo-arjona-tickets/nashville-tennessee-bridgestone-arena-2027-04-16-8-pm/concert/18999535",
+   "url": "https://seatgeek.com/ricardo-arjona-tickets/fort-worth-texas-ariat-arena-2027-03-12-8-pm/concert/19005398",
    "from": {
     "date": "2027-02-26",
     "venue": "Kia Forum",
@@ -270,6 +270,86 @@
     19891
    ],
    "pitch": "Ricardo Arjona has 3 days off between Inglewood (Kia Forum), Fri, Feb 26, 2027 and Rosemont (Allstate Arena), Tue, Mar 2, 2027. Routing through Kansas City adds about 27 miles. T-Mobile Center can offer Sat, Feb 27, 2027, Sun, Feb 28, 2027, Mon, Mar 1, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Flatland Cavalry",
+   "url": "https://seatgeek.com/flatland-cavalry-tickets/fort-worth-texas-ariat-arena-2026-12-31-8-30-pm/concert/18176545",
+   "from": {
+    "date": "2027-02-27",
+    "venue": "Capitol Theatre - Davenport",
+    "city": "Davenport",
+    "state": "IA",
+    "lat": 41.523792,
+    "lon": -90.576584
+   },
+   "to": {
+    "date": "2027-03-04",
+    "venue": "The Astro Theater - La Vista",
+    "city": "La Vista",
+    "state": "NE",
+    "lat": 41.1831,
+    "lon": -96.0412
+   },
+   "daysOff": 4,
+   "detourMi": 148,
+   "offer": [
+    {
+     "date": "2027-02-28",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-01",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-02",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    17500,
+    19891
+   ],
+   "pitch": "Flatland Cavalry has 4 days off between Davenport (Capitol Theatre - Davenport), Sat, Feb 27, 2027 and La Vista (The Astro Theater - La Vista), Thu, Mar 4, 2027. Routing through Kansas City adds about 148 miles. T-Mobile Center can offer Sun, Feb 28, 2027, Mon, Mar 1, 2027, Tue, Mar 2, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Flatland Cavalry",
+   "url": "https://seatgeek.com/flatland-cavalry-tickets/fort-worth-texas-ariat-arena-2026-12-31-8-30-pm/concert/18176545",
+   "from": {
+    "date": "2027-03-06",
+    "venue": "Vibrant Music Hall",
+    "city": "Waukee",
+    "state": "IA",
+    "lat": 41.581,
+    "lon": -93.8544
+   },
+   "to": {
+    "date": "2027-03-11",
+    "venue": "Mortgage Matchup Center",
+    "city": "Phoenix",
+    "state": "AZ",
+    "lat": 33.4458,
+    "lon": -112.071
+   },
+   "daysOff": 4,
+   "detourMi": 81,
+   "offer": [
+    {
+     "date": "2027-03-08",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    17500,
+    19891
+   ],
+   "pitch": "Flatland Cavalry has 4 days off between Waukee (Vibrant Music Hall), Sat, Mar 6, 2027 and Phoenix (Mortgage Matchup Center), Thu, Mar 11, 2027. Routing through Kansas City adds about 81 miles. T-Mobile Center can offer Mon, Mar 8, 2027.",
    "pitchSource": "template"
   },
   {
@@ -593,7 +673,7 @@
   {
    "kind": "gap",
    "artist": "For King & Country",
-   "url": "https://seatgeek.com/for-king-country-tickets/oklahoma-city-oklahoma-paycom-center-2027-05-15-7-pm/concert/19052113",
+   "url": "https://seatgeek.com/for-king-country-tickets/des-moines-iowa-casey-s-center-2027-04-22-7-pm/concert/19052144",
    "from": {
     "date": "2027-04-19",
     "venue": "Scotiabank Saddledome",
@@ -631,8 +711,41 @@
   },
   {
    "kind": "gap",
+   "artist": "Leon Bridges",
+   "url": "https://seatgeek.com/leon-bridges-tickets/fort-worth-texas-ariat-arena-2027-04-23-7-pm/concert/18662691",
+   "from": {
+    "date": "2027-04-23",
+    "venue": "Ariat Arena",
+    "city": "Fort Worth",
+    "state": "TX",
+    "lat": 32.741146,
+    "lon": -97.36834
+   },
+   "to": {
+    "date": "2027-04-25",
+    "venue": "The Factory STL",
+    "city": "Chesterfield",
+    "state": "MO",
+    "lat": 38.6714,
+    "lon": -90.5919
+   },
+   "daysOff": 1,
+   "detourMi": 124,
+   "offer": [
+    {
+     "date": "2027-04-24",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [],
+   "pitch": "Leon Bridges has 1 day off between Fort Worth (Ariat Arena), Fri, Apr 23, 2027 and Chesterfield (The Factory STL), Sun, Apr 25, 2027. Routing through Kansas City adds about 124 miles. T-Mobile Center can offer Sat, Apr 24, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
    "artist": "For King & Country",
-   "url": "https://seatgeek.com/for-king-country-tickets/oklahoma-city-oklahoma-paycom-center-2027-05-15-7-pm/concert/19052113",
+   "url": "https://seatgeek.com/for-king-country-tickets/des-moines-iowa-casey-s-center-2027-04-22-7-pm/concert/19052144",
    "from": {
     "date": "2027-04-25",
     "venue": "Baxter Arena",
@@ -671,7 +784,7 @@
   {
    "kind": "gap",
    "artist": "Calvin Harris",
-   "url": "https://seatgeek.com/calvin-harris-tickets/chicago-illinois-united-center-2027-05-02-7-30-pm/concert/18701999",
+   "url": "https://seatgeek.com/calvin-harris-tickets/fort-worth-texas-ariat-arena-2027-04-24-8-pm/concert/18674837",
    "from": {
     "date": "2027-04-26",
     "venue": "Moody Center ATX",
@@ -790,11 +903,11 @@
    },
    "to": {
     "date": "2027-05-06",
-    "venue": "Cape Girardeau",
+    "venue": "Show Me Center",
     "city": "Cape Girardeau",
     "state": "MO",
-    "lat": 37.3063,
-    "lon": -89.5223
+    "lat": 37.32,
+    "lon": -89.5274
    },
    "daysOff": 3,
    "detourMi": 0,
@@ -816,13 +929,13 @@
    "sizes": [
     15004
    ],
-   "pitch": "Third Day has 3 days off between Nampa (Ford Idaho Center), Sun, May 2, 2027 and Cape Girardeau (Cape Girardeau), Thu, May 6, 2027. Kansas City is on the way. T-Mobile Center can offer Mon, May 3, 2027, Tue, May 4, 2027, Wed, May 5, 2027.",
+   "pitch": "Third Day has 3 days off between Nampa (Ford Idaho Center), Sun, May 2, 2027 and Cape Girardeau (Show Me Center), Thu, May 6, 2027. Kansas City is on the way. T-Mobile Center can offer Mon, May 3, 2027, Tue, May 4, 2027, Wed, May 5, 2027.",
    "pitchSource": "template"
   },
   {
    "kind": "gap",
    "artist": "Calvin Harris",
-   "url": "https://seatgeek.com/calvin-harris-tickets/chicago-illinois-united-center-2027-05-02-7-30-pm/concert/18701999",
+   "url": "https://seatgeek.com/calvin-harris-tickets/fort-worth-texas-ariat-arena-2027-04-24-8-pm/concert/18674837",
    "from": {
     "date": "2027-05-02",
     "venue": "United Center",
@@ -903,6 +1016,39 @@
     19891
    ],
    "pitch": "A Perfect Circle has 4 days off between Grand Prairie (Texas Trust CU Theatre), Sat, May 8, 2027 and Columbus (Historic Crew Stadium), Thu, May 13, 2027. Routing through Kansas City adds about 154 miles. T-Mobile Center can offer Sun, May 9, 2027, Mon, May 10, 2027, Tue, May 11, 2027, Wed, May 12, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Queens Of The Stone Age",
+   "url": "https://seatgeek.com/queens-of-the-stone-age-tickets/saint-paul-minnesota-grand-casino-arena-2027-05-14-6-30-pm/concert/18701766",
+   "from": {
+    "date": "2027-05-12",
+    "venue": "Red Rocks Amphitheatre",
+    "city": "Morrison",
+    "state": "CO",
+    "lat": 39.6655,
+    "lon": -105.205
+   },
+   "to": {
+    "date": "2027-05-14",
+    "venue": "Grand Casino Arena",
+    "city": "Saint Paul",
+    "state": "MN",
+    "lat": 44.9449,
+    "lon": -93.10115
+   },
+   "daysOff": 1,
+   "detourMi": 262,
+   "offer": [
+    {
+     "date": "2027-05-13",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [],
+   "pitch": "Queens Of The Stone Age has 1 day off between Morrison (Red Rocks Amphitheatre), Wed, May 12, 2027 and Saint Paul (Grand Casino Arena), Fri, May 14, 2027. Routing through Kansas City adds about 262 miles. T-Mobile Center can offer Thu, May 13, 2027.",
    "pitchSource": "template"
   },
   {
@@ -1284,6 +1430,39 @@
    "pitchSource": "template"
   },
   {
+   "kind": "gap",
+   "artist": "Chicago (Band)",
+   "url": "https://seatgeek.com/chicago-band-tickets/fort-worth-texas-ariat-arena-2027-08-05-7-pm/concert/19030948",
+   "from": {
+    "date": "2027-08-02",
+    "venue": "FirstBank Amphitheater",
+    "city": "Franklin",
+    "state": "TN",
+    "lat": 35.8144,
+    "lon": -86.8373
+   },
+   "to": {
+    "date": "2027-08-04",
+    "venue": "Walmart AMP",
+    "city": "Rogers",
+    "state": "AR",
+    "lat": 36.3027,
+    "lon": -94.1837
+   },
+   "daysOff": 1,
+   "detourMi": 264,
+   "offer": [
+    {
+     "date": "2027-08-03",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [],
+   "pitch": "Chicago (Band) has 1 day off between Franklin (FirstBank Amphitheater), Mon, Aug 2, 2027 and Rogers (Walmart AMP), Wed, Aug 4, 2027. Routing through Kansas City adds about 264 miles. T-Mobile Center can offer Tue, Aug 3, 2027.",
+   "pitchSource": "template"
+  },
+  {
    "kind": "stadium",
    "artist": "Morgan Wallen",
    "url": "https://seatgeek.com/morgan-wallen-tickets/nashville-tennessee-nissan-stadium-1-titans-way-2027-08-27-3-30-am/concert/18755095",
@@ -1341,6 +1520,47 @@
     80000
    ],
    "pitch": "Morgan Wallen plays Arlington (AT&T Stadium), Fri, Aug 13, 2027; Arlington (AT&T Stadium), Sat, Aug 14, 2027; Nashville (New Nissan Stadium), Fri, Aug 27, 2027; Nashville (New Nissan Stadium), Sat, Aug 28, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Sun, Aug 15, 2027, Sun, Aug 8, 2027, Fri, Aug 20, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Leon Bridges",
+   "url": "https://seatgeek.com/leon-bridges-tickets/fort-worth-texas-ariat-arena-2027-04-23-7-pm/concert/18662691",
+   "from": {
+    "date": "2027-08-21",
+    "venue": "KettleHouse Amphitheater",
+    "city": "Bonner",
+    "state": "MT",
+    "lat": 46.8756,
+    "lon": -113.861
+   },
+   "to": {
+    "date": "2027-08-25",
+    "venue": "Vibrant Music Hall",
+    "city": "Waukee",
+    "state": "IA",
+    "lat": 41.581,
+    "lon": -93.8544
+   },
+   "daysOff": 3,
+   "detourMi": 232,
+   "offer": [
+    {
+     "date": "2027-08-22",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-23",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-24",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [],
+   "pitch": "Leon Bridges has 3 days off between Bonner (KettleHouse Amphitheater), Sat, Aug 21, 2027 and Waukee (Vibrant Music Hall), Wed, Aug 25, 2027. Routing through Kansas City adds about 232 miles. T-Mobile Center can offer Sun, Aug 22, 2027, Mon, Aug 23, 2027, Tue, Aug 24, 2027.",
    "pitchSource": "template"
   },
   {
@@ -1470,6 +1690,80 @@
     18203
    ],
    "pitch": "The Red Clay Strays has 3 days off between Huntsville (Orion Amphitheater), Sun, Sep 12, 2027 and Oklahoma City (Paycom Center), Thu, Sep 16, 2027. Routing through Kansas City adds about 214 miles. T-Mobile Center can offer Mon, Sep 13, 2027, Tue, Sep 14, 2027, Wed, Sep 15, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Leon Bridges",
+   "url": "https://seatgeek.com/leon-bridges-tickets/fort-worth-texas-ariat-arena-2027-04-23-7-pm/concert/18662691",
+   "from": {
+    "date": "2027-09-17",
+    "venue": "The Armory - Minneapolis",
+    "city": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9749,
+    "lon": -93.2638
+   },
+   "to": {
+    "date": "2027-09-21",
+    "venue": "Ascend Amphitheater",
+    "city": "Nashville",
+    "state": "TN",
+    "lat": 36.1591,
+    "lon": -86.7727
+   },
+   "daysOff": 3,
+   "detourMi": 187,
+   "offer": [
+    {
+     "date": "2027-09-18",
+     "status": "open"
+    },
+    {
+     "date": "2027-09-19",
+     "status": "open"
+    },
+    {
+     "date": "2027-09-20",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [],
+   "pitch": "Leon Bridges has 3 days off between Minneapolis (The Armory - Minneapolis), Fri, Sep 17, 2027 and Nashville (Ascend Amphitheater), Tue, Sep 21, 2027. Routing through Kansas City adds about 187 miles. T-Mobile Center can offer Sat, Sep 18, 2027, Sun, Sep 19, 2027, Mon, Sep 20, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Leon Bridges",
+   "url": "https://seatgeek.com/leon-bridges-tickets/fort-worth-texas-ariat-arena-2027-04-23-7-pm/concert/18662691",
+   "from": {
+    "date": "2027-09-21",
+    "venue": "Ascend Amphitheater",
+    "city": "Nashville",
+    "state": "TN",
+    "lat": 36.1591,
+    "lon": -86.7727
+   },
+   "to": {
+    "date": "2027-09-23",
+    "venue": "Walmart AMP",
+    "city": "Rogers",
+    "state": "AR",
+    "lat": 36.3027,
+    "lon": -94.1837
+   },
+   "daysOff": 1,
+   "detourMi": 254,
+   "offer": [
+    {
+     "date": "2027-09-22",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [],
+   "pitch": "Leon Bridges has 1 day off between Nashville (Ascend Amphitheater), Tue, Sep 21, 2027 and Rogers (Walmart AMP), Thu, Sep 23, 2027. Routing through Kansas City adds about 254 miles. T-Mobile Center can offer Wed, Sep 22, 2027.",
    "pitchSource": "template"
   },
   {

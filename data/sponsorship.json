@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:24:01.995Z",
+ "updated": "2026-12-21T23:29:04.743Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -10,21 +10,30 @@
    },
    "shows": [
     {
-     "id": "espn-401873139",
+     "id": "sg-18014282",
      "title": "New England Patriots at Kansas City Chiefs",
      "date": "2026-12-21",
      "type": "nfl",
      "tier": "Normal",
-     "broadcast": "national-prime",
+     "broadcast": null,
      "delivered": false
     },
     {
-     "id": "espn-401873153",
-     "title": "San Francisco 49ers at Kansas City Chiefs",
+     "id": "sg-18266836",
+     "title": "VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs",
      "date": "2026-12-27",
      "type": "nfl",
      "tier": "Normal",
-     "broadcast": "national-day",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18014286",
+     "title": "San Francisco 49ers at Kansas City Chiefs",
+     "date": "2026-12-27",
+     "type": "nfl",
+     "tier": "High",
+     "broadcast": null,
      "delivered": false
     },
     {
@@ -32,6 +41,51 @@
      "title": "Las Vegas Raiders at Kansas City Chiefs",
      "date": "2027-01-09",
      "type": "nfl",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18280591",
+     "title": "VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs",
+     "date": "2027-01-10",
+     "type": "nfl",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18014272",
+     "title": "Las Vegas Raiders at Kansas City Chiefs",
+     "date": "2027-01-10",
+     "type": "nfl",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18727100",
+     "title": "TBD at Kansas City Chiefs - AFC Wild Card",
+     "date": "2027-01-17",
+     "type": "stadium-concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18727098",
+     "title": "TBD at Kansas City Chiefs - AFC Divisional Round",
+     "date": "2027-01-24",
+     "type": "stadium-concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18727097",
+     "title": "TBD at Kansas City Chiefs - AFC Championship",
+     "date": "2027-01-31",
+     "type": "stadium-concert",
      "tier": "Normal",
      "broadcast": null,
      "delivered": false
@@ -47,28 +101,28 @@
        "type": "led-ribbon",
        "label": "LED ribbon board",
        "perShow": 1,
-       "shows": 3,
-       "inVenue": 202196.73599999998,
-       "broadcast": 37000000,
-       "value": 153054.9184
+       "shows": 9,
+       "inVenue": 607965.696,
+       "broadcast": 0,
+       "value": 15199.142399999999
       },
       {
        "type": "pa-read",
        "label": "PA read before the start",
        "perShow": 1,
-       "shows": 3,
-       "inVenue": 157264.12799999997,
+       "shows": 6,
+       "inVenue": 315598.07999999996,
        "broadcast": 0,
-       "value": 2358.9619199999997
+       "value": 4733.9712
       },
       {
        "type": "concourse-booth",
        "label": "Concourse booth",
        "perShow": 1,
-       "shows": 3,
-       "inVenue": 56165.759999999995,
+       "shows": 9,
+       "inVenue": 168879.36,
        "broadcast": 0,
-       "value": 3369.9455999999996
+       "value": 10132.7616
       }
      ],
      "delivered": {
@@ -78,19 +132,19 @@
       "value": 0
      },
      "projected": {
-      "shows": 3,
-      "inVenue": 415626.62399999995,
-      "broadcast": 37000000,
-      "value": 158783.82592
+      "shows": 9,
+      "inVenue": 1092443.136,
+      "broadcast": 0,
+      "value": 30065.875199999995
      },
-     "inVenue": 415626.62399999995,
-     "broadcast": 37000000,
-     "value": 158783.82592,
-     "counted": 3,
+     "inVenue": 1092443.136,
+     "broadcast": 0,
+     "value": 30065.875199999995,
+     "counted": 9,
      "typical": 10,
-     "ratio": 0.8821323662222222,
-     "coverage": "based on 3 of a typical 10 shows",
-     "note": "Sample Bank's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $160,000 in media value across 3 shows, from 416,000 in-venue and 37M broadcast impressions. LED ribbon board was the strongest asset ($150,000). Value per show runs 0.88× the fee per show, based on 3 of a typical 10 shows.",
+     "ratio": 0.055677546666666654,
+     "coverage": "based on 9 of a typical 10 shows",
+     "note": "Sample Bank's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $30,000 in media value across 9 shows, from 1.09M in-venue and 0 broadcast impressions. LED ribbon board was the strongest asset ($15,000). Value per show runs 0.056× the fee per show, based on 9 of a typical 10 shows.",
      "noteSource": "template"
     },
     {
@@ -102,19 +156,19 @@
        "type": "field-signage",
        "label": "Field-level signage",
        "perShow": 1,
-       "shows": 3,
-       "inVenue": 213429.88799999998,
-       "broadcast": 37000000,
-       "value": 228402.89664
+       "shows": 6,
+       "inVenue": 428311.6799999999,
+       "broadcast": 0,
+       "value": 12849.350399999996
       },
       {
        "type": "concourse-booth",
        "label": "Concourse booth",
        "perShow": 2,
-       "shows": 3,
-       "inVenue": 112331.51999999999,
+       "shows": 9,
+       "inVenue": 337758.72,
        "broadcast": 0,
-       "value": 6739.891199999999
+       "value": 20265.5232
       }
      ],
      "delivered": {
@@ -124,19 +178,19 @@
       "value": 0
      },
      "projected": {
-      "shows": 3,
-      "inVenue": 325761.40799999994,
-      "broadcast": 37000000,
-      "value": 235142.78784
+      "shows": 9,
+      "inVenue": 766070.3999999999,
+      "broadcast": 0,
+      "value": 33114.87359999999
      },
-     "inVenue": 325761.40799999994,
-     "broadcast": 37000000,
-     "value": 235142.78784,
-     "counted": 3,
+     "inVenue": 766070.3999999999,
+     "broadcast": 0,
+     "value": 33114.87359999999,
+     "counted": 9,
      "typical": 10,
-     "ratio": 1.119727561142857,
-     "coverage": "based on 3 of a typical 10 shows",
-     "note": "Sample Brewing's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $240,000 in media value across 3 shows, from 326,000 in-venue and 37M broadcast impressions. Field-level signage was the strongest asset ($230,000). Value per show runs 1.1× the fee per show, based on 3 of a typical 10 shows.",
+     "ratio": 0.05256329142857142,
+     "coverage": "based on 9 of a typical 10 shows",
+     "note": "Sample Brewing's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $33,000 in media value across 9 shows, from 766,000 in-venue and 0 broadcast impressions. Concourse booth was the strongest asset ($20,000). Value per show runs 0.053× the fee per show, based on 9 of a typical 10 shows.",
      "noteSource": "template"
     },
     {
@@ -148,19 +202,19 @@
        "type": "naming-zone",
        "label": "Named club or plaza",
        "perShow": 1,
-       "shows": 3,
-       "inVenue": 78632.06399999998,
+       "shows": 9,
+       "inVenue": 236431.10399999996,
        "broadcast": 0,
-       "value": 4717.9238399999995
+       "value": 14185.86624
       },
       {
        "type": "run-of-show-mention",
        "label": "Guest services welcome mention",
        "perShow": 1,
-       "shows": 3,
-       "inVenue": 112331.51999999999,
+       "shows": 9,
+       "inVenue": 337758.72,
        "broadcast": 0,
-       "value": 1123.3151999999998
+       "value": 3377.5872
       }
      ],
      "delivered": {
@@ -170,19 +224,19 @@
       "value": 0
      },
      "projected": {
-      "shows": 3,
-      "inVenue": 190963.58399999997,
+      "shows": 9,
+      "inVenue": 574189.8239999999,
       "broadcast": 0,
-      "value": 5841.2390399999995
+      "value": 17563.453439999997
      },
-     "inVenue": 190963.58399999997,
+     "inVenue": 574189.8239999999,
      "broadcast": 0,
-     "value": 5841.2390399999995,
-     "counted": 3,
+     "value": 17563.453439999997,
+     "counted": 9,
      "typical": 10,
-     "ratio": 0.7788318719999999,
-     "coverage": "based on 3 of a typical 10 shows",
-     "note": "Sample Motors' partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $5,800 in media value across 3 shows, from 191,000 in-venue and 0 broadcast impressions. Named club or plaza was the strongest asset ($4,700). Value per show runs 0.78× the fee per show, based on 3 of a typical 10 shows.",
+     "ratio": 0.7805979306666665,
+     "coverage": "based on 9 of a typical 10 shows",
+     "note": "Sample Motors' partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $18,000 in media value across 9 shows, from 574,000 in-venue and 0 broadcast impressions. Named club or plaza was the strongest asset ($14,000). Value per show runs 0.78× the fee per show, based on 9 of a typical 10 shows.",
      "noteSource": "template"
     }
    ]
@@ -195,7 +249,7 @@
    },
    "shows": [
     {
-     "id": "tmc-2153-2026-12-29-1500",
+     "id": "sg-18573521",
      "title": "Trans-Siberian Orchestra",
      "date": "2026-12-29",
      "type": "concert",
@@ -204,7 +258,7 @@
      "delivered": false
     },
     {
-     "id": "tmc-2153-2026-12-29-1930",
+     "id": "sg-18573526",
      "title": "Trans-Siberian Orchestra",
      "date": "2026-12-29",
      "type": "concert",

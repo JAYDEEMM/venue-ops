@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:24:01.979Z",
+ "updated": "2026-12-21T23:29:04.728Z",
  "hasPrices": true,
  "venues": [
   {
@@ -15,13 +15,13 @@
  ],
  "events": [
   {
-   "id": "espn-401873139",
+   "id": "sg-18014282",
    "slug": "arrowhead",
    "title": "New England Patriots at Kansas City Chiefs",
    "venue": "GEHA Field at Arrowhead Stadium",
    "date": "2026-12-21",
    "time": "19:15",
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-21-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014282",
    "input": {
     "date": "2026-12-21",
     "time": "19:15",
@@ -32,11 +32,7 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": {
-     "tempF": 54.4,
-     "precipMm": 0,
-     "windMph": 21.3
-    },
+    "weather": null,
     "competing": 0
    },
    "result": {
@@ -61,7 +57,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "54°F, 0 mm rain or snow"
+      "detail": "forecast not available yet"
      },
      {
       "label": "Competing events",
@@ -90,13 +86,84 @@
    "briefSource": "template"
   },
   {
-   "id": "espn-401873153",
+   "id": "sg-18266836",
+   "slug": "arrowhead",
+   "title": "VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2026-12-27",
+   "time": "11:25",
+   "url": "https://seatgeek.com/kansas-city-chiefs-tailgates-tickets/12-27-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18266836",
+   "input": {
+    "date": "2026-12-27",
+    "time": "11:25",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": "09:55",
+    "lotsOpen": "07:25",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs: Normal demand (50/100), with no strong signal either way. Open lots at 7:25 AM and gates at 9:55 AM; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18014286",
    "slug": "arrowhead",
    "title": "San Francisco 49ers at Kansas City Chiefs",
    "venue": "GEHA Field at Arrowhead Stadium",
    "date": "2026-12-27",
    "time": "15:25",
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs",
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-27-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014286",
    "input": {
     "date": "2026-12-27",
     "time": "15:25",
@@ -107,16 +174,12 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": {
-     "tempF": 48.2,
-     "precipMm": 0,
-     "windMph": 4
-    },
-    "competing": 1
+    "weather": null,
+    "competing": 2
    },
    "result": {
-    "score": 58,
-    "tier": "Normal",
+    "score": 63,
+    "tier": "High",
     "parts": [
      {
       "label": "Draw",
@@ -136,12 +199,12 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "48°F, 0 mm rain or snow"
+      "detail": "forecast not available yet"
      },
      {
       "label": "Competing events",
-      "points": 5,
-      "detail": "1 big event nearby within 3 hours"
+      "points": 10,
+      "detail": "2 big events nearby within 3 hours"
      },
      {
       "label": "Day",
@@ -151,27 +214,27 @@
     ]
    },
    "recs": {
-    "staff": 2800,
-    "gatesOpen": "13:55",
-    "lotsOpen": "11:25",
-    "fnbLevel": "standard",
+    "staff": 3200,
+    "gatesOpen": "13:25",
+    "lotsOpen": "10:25",
+    "fnbLevel": "heavy",
     "fnbNotes": [],
     "premiumOpen": true,
     "sources": [
      "assumption"
     ]
    },
-   "brief": "San Francisco 49ers at Kansas City Chiefs: Normal demand (58/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 11:25 AM and gates at 1:55 PM; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "brief": "San Francisco 49ers at Kansas City Chiefs: High demand (63/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 10:25 AM and gates at 1:25 PM; plan for 3,200 staff and heavy food and beverage. Premium areas open.",
    "briefSource": "template"
   },
   {
-   "id": "tmc-2153-2026-12-29-1500",
+   "id": "sg-18573521",
    "slug": "tmobile",
    "title": "Trans-Siberian Orchestra",
    "venue": "T-Mobile Center",
    "date": "2026-12-29",
    "time": "15:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
+   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-3-pm/concert/18573521",
    "input": {
     "date": "2026-12-29",
     "time": "15:00",
@@ -182,11 +245,7 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": {
-     "tempF": 36.2,
-     "precipMm": 0,
-     "windMph": 3.1
-    },
+    "weather": null,
     "competing": 1
    },
    "result": {
@@ -211,7 +270,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "36°F, 0 mm rain or snow"
+      "detail": "forecast not available yet"
      },
      {
       "label": "Competing events",
@@ -230,25 +289,23 @@
     "gatesOpen": "14:00",
     "lotsOpen": "13:00",
     "fnbLevel": "standard",
-    "fnbNotes": [
-     "Stock extra hot drinks"
-    ],
+    "fnbNotes": [],
     "premiumOpen": false,
     "sources": [
      "assumption"
     ]
    },
-   "brief": "Trans-Siberian Orchestra: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 1:00 PM and gates at 2:00 PM; plan for 500 staff and standard food and beverage. Stock extra hot drinks. Premium areas closed.",
+   "brief": "Trans-Siberian Orchestra: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 1:00 PM and gates at 2:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
-   "id": "tmc-2153-2026-12-29-1930",
+   "id": "sg-18573526",
    "slug": "tmobile",
    "title": "Trans-Siberian Orchestra",
    "venue": "T-Mobile Center",
    "date": "2026-12-29",
    "time": "19:30",
-   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
+   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-7-30-pm/concert/18573526",
    "input": {
     "date": "2026-12-29",
     "time": "19:30",
@@ -259,11 +316,7 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": {
-     "tempF": 29.6,
-     "precipMm": 0,
-     "windMph": 5.7
-    },
+    "weather": null,
     "competing": 2
    },
    "result": {
@@ -288,7 +341,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "30°F, 0 mm rain or snow"
+      "detail": "forecast not available yet"
      },
      {
       "label": "Competing events",
@@ -307,15 +360,13 @@
     "gatesOpen": "18:30",
     "lotsOpen": "17:30",
     "fnbLevel": "standard",
-    "fnbNotes": [
-     "Stock extra hot drinks"
-    ],
+    "fnbNotes": [],
     "premiumOpen": false,
     "sources": [
      "assumption"
     ]
    },
-   "brief": "Trans-Siberian Orchestra: Normal demand (40/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Stock extra hot drinks. Premium areas closed.",
+   "brief": "Trans-Siberian Orchestra: Normal demand (40/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
@@ -385,20 +436,167 @@
    "briefSource": "template"
   },
   {
-   "id": "tmc-2172-2027-01-23-1800",
-   "slug": "tmobile",
-   "title": "Winter Jam",
-   "venue": "T-Mobile Center",
-   "date": "2027-01-23",
-   "time": "18:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/wj2027",
+   "id": "sg-18280591",
+   "slug": "arrowhead",
+   "title": "VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-01-10",
+   "time": null,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tailgates-tickets/1-10-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18280591",
    "input": {
-    "date": "2027-01-23",
-    "time": "18:00",
+    "date": "2027-01-10",
+    "time": null,
     "draw": 0.5,
-    "price": null,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
     "weather": null,
-    "competing": 7
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18014272",
+   "slug": "arrowhead",
+   "title": "Las Vegas Raiders at Kansas City Chiefs",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-01-10",
+   "time": null,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-10-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014272",
+   "input": {
+    "date": "2027-01-10",
+    "time": null,
+    "draw": 0.61,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 56,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 5.5,
+      "detail": "draw 61/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Las Vegas Raiders at Kansas City Chiefs: Normal demand (56/100), driven mostly by draw (draw 61/100). Start time TBA, so lot and gate times are not set yet; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18581852",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "venue": "T-Mobile Center",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-15-7-pm/18581852",
+   "input": {
+    "date": "2027-01-15",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 4
    },
    "result": {
     "score": 45,
@@ -427,7 +625,149 @@
      {
       "label": "Competing events",
       "points": -10,
-      "detail": "7 big events nearby within 3 hours"
+      "detail": "4 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Monster Jam: Normal demand (45/100), driven mostly by competing events (4 big events nearby within 3 hours). Open lots at 5:00 PM and gates at 6:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18581854",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "venue": "T-Mobile Center",
+   "date": "2027-01-16",
+   "time": "12:00",
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-16-12-pm/18581854",
+   "input": {
+    "date": "2027-01-16",
+    "time": "12:00",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 2
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "2 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "11:00",
+    "lotsOpen": "10:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Monster Jam: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 10:00 AM and gates at 11:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18581856",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "venue": "T-Mobile Center",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-16-6-pm/18581856",
+   "input": {
+    "date": "2027-01-16",
+    "time": "18:00",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 4
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "4 big events nearby within 3 hours"
      },
      {
       "label": "Day",
@@ -447,7 +787,357 @@
      "assumption"
     ]
    },
-   "brief": "Winter Jam: Normal demand (45/100), driven mostly by competing events (7 big events nearby within 3 hours). Open lots at 4:00 PM and gates at 5:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "brief": "Monster Jam: Normal demand (45/100), driven mostly by competing events (4 big events nearby within 3 hours). Open lots at 4:00 PM and gates at 5:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18581857",
+   "slug": "tmobile",
+   "title": "Monster Jam",
+   "venue": "T-Mobile Center",
+   "date": "2027-01-17",
+   "time": "12:00",
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-17-12-pm/18581857",
+   "input": {
+    "date": "2027-01-17",
+    "time": "12:00",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "11:00",
+    "lotsOpen": "10:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Monster Jam: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 10:00 AM and gates at 11:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18727100",
+   "slug": "arrowhead",
+   "title": "TBD at Kansas City Chiefs - AFC Wild Card",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-01-17",
+   "time": null,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-17-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18727100",
+   "input": {
+    "date": "2027-01-17",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "TBD at Kansas City Chiefs - AFC Wild Card: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2172-2027-01-23-1800",
+   "slug": "tmobile",
+   "title": "Winter Jam",
+   "venue": "T-Mobile Center",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/wj2027",
+   "input": {
+    "date": "2027-01-23",
+    "time": "18:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 8
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "8 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "17:00",
+    "lotsOpen": "16:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Winter Jam: Normal demand (45/100), driven mostly by competing events (8 big events nearby within 3 hours). Open lots at 4:00 PM and gates at 5:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18727098",
+   "slug": "arrowhead",
+   "title": "TBD at Kansas City Chiefs - AFC Divisional Round",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-01-24",
+   "time": null,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-24-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18727098",
+   "input": {
+    "date": "2027-01-24",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "TBD at Kansas City Chiefs - AFC Divisional Round: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 2,800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18727097",
+   "slug": "arrowhead",
+   "title": "TBD at Kansas City Chiefs - AFC Championship",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-01-31",
+   "time": null,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-31-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18727097",
+   "input": {
+    "date": "2027-01-31",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "TBD at Kansas City Chiefs - AFC Championship: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 2,800 staff and standard food and beverage. Premium areas open.",
    "briefSource": "template"
   },
   {
@@ -517,13 +1207,13 @@
    "briefSource": "template"
   },
   {
-   "id": "tmc-2174-2027-02-13-1700",
+   "id": "sg-19037654",
    "slug": "tmobile",
    "title": "LOVB All-Star Match",
    "venue": "T-Mobile Center",
    "date": "2027-02-13",
    "time": "17:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/lovb2027",
+   "url": "https://seatgeek.com/lovb-league-one-volleyball-tickets/volleyball/2027-02-13-5-pm/19037654",
    "input": {
     "date": "2027-02-13",
     "time": "17:00",
@@ -659,13 +1349,13 @@
    "briefSource": "template"
   },
   {
-   "id": "tmc-2169-2027-02-26-1930",
+   "id": "sg-18760622",
    "slug": "tmobile",
-   "title": "Phoebe Bridgers",
+   "title": "Phoebe Bridgers with Paper Wings",
    "venue": "T-Mobile Center",
    "date": "2027-02-26",
    "time": "19:30",
-   "url": "https://www.t-mobilecenter.com/events/detail/pbridgers2027",
+   "url": "https://seatgeek.com/phoebe-bridgers-tickets/kansas-city-missouri-t-mobile-center-2027-02-26-7-30-pm/concert/18760622",
    "input": {
     "date": "2027-02-26",
     "time": "19:30",
@@ -677,433 +1367,7 @@
      "listingsThen": null
     },
     "weather": null,
-    "competing": 0
-   },
-   "result": {
-    "score": 55,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": 0,
-      "detail": "0 big events nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 5,
-      "detail": "Fri"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "18:30",
-    "lotsOpen": "17:30",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "Phoebe Bridgers: Normal demand (55/100), driven mostly by day (Fri). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2168-2027-03-03-1100",
-   "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-03",
-   "time": "11:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "input": {
-    "date": "2027-03-03",
-    "time": "11:00",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 0
-   },
-   "result": {
-    "score": 50,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": 0,
-      "detail": "0 big events nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 0,
-      "detail": "Wed"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "10:00",
-    "lotsOpen": "09:00",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (50/100), with no strong signal either way. Open lots at 9:00 AM and gates at 10:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2168-2027-03-03-1730",
-   "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-03",
-   "time": "17:30",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "input": {
-    "date": "2027-03-03",
-    "time": "17:30",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 1
-   },
-   "result": {
-    "score": 45,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": -5,
-      "detail": "1 big event nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 0,
-      "detail": "Wed"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "16:30",
-    "lotsOpen": "15:30",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 3:30 PM and gates at 4:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2168-2027-03-04-1100",
-   "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-04",
-   "time": "11:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "input": {
-    "date": "2027-03-04",
-    "time": "11:00",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 0
-   },
-   "result": {
-    "score": 50,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": 0,
-      "detail": "0 big events nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 0,
-      "detail": "Thu"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "10:00",
-    "lotsOpen": "09:00",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (50/100), with no strong signal either way. Open lots at 9:00 AM and gates at 10:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2168-2027-03-04-1730",
-   "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-04",
-   "time": "17:30",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "input": {
-    "date": "2027-03-04",
-    "time": "17:30",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 1
-   },
-   "result": {
-    "score": 45,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": -5,
-      "detail": "1 big event nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 0,
-      "detail": "Thu"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "16:30",
-    "lotsOpen": "15:30",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 3:30 PM and gates at 4:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2168-2027-03-05-1100",
-   "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-05",
-   "time": "11:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "input": {
-    "date": "2027-03-05",
-    "time": "11:00",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 0
-   },
-   "result": {
-    "score": 55,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": 0,
-      "detail": "0 big events nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 5,
-      "detail": "Fri"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "10:00",
-    "lotsOpen": "09:00",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (55/100), driven mostly by day (Fri). Open lots at 9:00 AM and gates at 10:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2168-2027-03-05-1730",
-   "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-05",
-   "time": "17:30",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "input": {
-    "date": "2027-03-05",
-    "time": "17:30",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 5
+    "competing": 2
    },
    "result": {
     "score": 45,
@@ -1132,7 +1396,504 @@
      {
       "label": "Competing events",
       "points": -10,
-      "detail": "5 big events nearby within 3 hours"
+      "detail": "2 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Phoebe Bridgers with Paper Wings: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18738105",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - Session 1",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-03",
+   "time": "11:00",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-03-11-am/18738105",
+   "input": {
+    "date": "2027-03-03",
+    "time": "11:00",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "10:00",
+    "lotsOpen": "09:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Womens Basketball Tournament - Session 1: Normal demand (50/100), with no strong signal either way. Open lots at 9:00 AM and gates at 10:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18738107",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - Session 2",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-03",
+   "time": "17:30",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-03-5-30-pm/18738107",
+   "input": {
+    "date": "2027-03-03",
+    "time": "17:30",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "16:30",
+    "lotsOpen": "15:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Womens Basketball Tournament - Session 2: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 3:30 PM and gates at 4:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18738103",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - All Sessions",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-03",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-03-3-30-am/18738103",
+   "input": {
+    "date": "2027-03-03",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Womens Basketball Tournament - All Sessions: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18738109",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - Session 3",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-04",
+   "time": "11:00",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-04-11-am/18738109",
+   "input": {
+    "date": "2027-03-04",
+    "time": "11:00",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Thu"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "10:00",
+    "lotsOpen": "09:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Womens Basketball Tournament - Session 3: Normal demand (50/100), with no strong signal either way. Open lots at 9:00 AM and gates at 10:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18738111",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - Session 4",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-04",
+   "time": "17:30",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-04-5-30-pm/18738111",
+   "input": {
+    "date": "2027-03-04",
+    "time": "17:30",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 3
+   },
+   "result": {
+    "score": 40,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "3 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Thu"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "16:30",
+    "lotsOpen": "15:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Womens Basketball Tournament - Session 4: Normal demand (40/100), driven mostly by competing events (3 big events nearby within 3 hours). Open lots at 3:30 PM and gates at 4:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18738113",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - Session 5",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-05",
+   "time": "11:00",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-05-11-am/18738113",
+   "input": {
+    "date": "2027-03-05",
+    "time": "11:00",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 55,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "10:00",
+    "lotsOpen": "09:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Womens Basketball Tournament - Session 5: Normal demand (55/100), driven mostly by day (Fri). Open lots at 9:00 AM and gates at 10:00 AM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18738115",
+   "slug": "tmobile",
+   "title": "Big 12 Womens Basketball Tournament - Session 6",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-05",
+   "time": "17:30",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-05-5-30-pm/18738115",
+   "input": {
+    "date": "2027-03-05",
+    "time": "17:30",
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 6
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "6 big events nearby within 3 hours"
      },
      {
       "label": "Day",
@@ -1152,17 +1913,17 @@
      "assumption"
     ]
    },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (5 big events nearby within 3 hours). Open lots at 3:30 PM and gates at 4:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "brief": "Big 12 Womens Basketball Tournament - Session 6: Normal demand (45/100), driven mostly by competing events (6 big events nearby within 3 hours). Open lots at 3:30 PM and gates at 4:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-06-1500",
+   "id": "sg-18738117",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 7",
    "venue": "T-Mobile Center",
    "date": "2027-03-06",
    "time": "15:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-06-3-pm/18738117",
    "input": {
     "date": "2027-03-06",
     "time": "15:00",
@@ -1223,17 +1984,17 @@
      "assumption"
     ]
    },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (55/100), driven mostly by day (Sat). Open lots at 1:00 PM and gates at 2:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "brief": "Big 12 Womens Basketball Tournament - Session 7: Normal demand (55/100), driven mostly by day (Sat). Open lots at 1:00 PM and gates at 2:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
-   "id": "tmc-2168-2027-03-07-1600",
+   "id": "sg-18738119",
    "slug": "tmobile",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "title": "Big 12 Womens Basketball Tournament - Session 8",
    "venue": "T-Mobile Center",
    "date": "2027-03-07",
    "time": "16:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-07-4-pm/18738119",
    "input": {
     "date": "2027-03-07",
     "time": "16:00",
@@ -1294,162 +2055,20 @@
      "assumption"
     ]
    },
-   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (40/100), driven mostly by competing events (3 big events nearby within 3 hours). Open lots at 2:00 PM and gates at 3:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "brief": "Big 12 Womens Basketball Tournament - Session 8: Normal demand (40/100), driven mostly by competing events (3 big events nearby within 3 hours). Open lots at 2:00 PM and gates at 3:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
-   "id": "tmc-2173-2027-03-09-1900",
+   "id": "sg-18744749",
    "slug": "tmobile",
-   "title": "Big 12 Men’s Basketball Tournament",
+   "title": "Big 12 Mens Basketball Tournament  - Session 2",
    "venue": "T-Mobile Center",
    "date": "2027-03-09",
-   "time": "19:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-09-3-30-am/18744749",
    "input": {
     "date": "2027-03-09",
-    "time": "19:00",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 1
-   },
-   "result": {
-    "score": 45,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": -5,
-      "detail": "1 big event nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 0,
-      "detail": "Tue"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "18:00",
-    "lotsOpen": "17:00",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 5:00 PM and gates at 6:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2173-2027-03-10-1900",
-   "slug": "tmobile",
-   "title": "Big 12 Men’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-10",
-   "time": "19:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
-   "input": {
-    "date": "2027-03-10",
-    "time": "19:00",
-    "draw": 0.5,
-    "price": {
-     "lowest": null,
-     "lowestThen": null,
-     "listings": null,
-     "listingsThen": null
-    },
-    "weather": null,
-    "competing": 1
-   },
-   "result": {
-    "score": 45,
-    "tier": "Normal",
-    "parts": [
-     {
-      "label": "Draw",
-      "points": 0,
-      "detail": "draw 50/100"
-     },
-     {
-      "label": "Price trend",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Listings",
-      "points": 0,
-      "detail": "not enough history"
-     },
-     {
-      "label": "Weather",
-      "points": 0,
-      "detail": "forecast not available yet"
-     },
-     {
-      "label": "Competing events",
-      "points": -5,
-      "detail": "1 big event nearby within 3 hours"
-     },
-     {
-      "label": "Day",
-      "points": 0,
-      "detail": "Wed"
-     }
-    ]
-   },
-   "recs": {
-    "staff": 500,
-    "gatesOpen": "18:00",
-    "lotsOpen": "17:00",
-    "fnbLevel": "standard",
-    "fnbNotes": [],
-    "premiumOpen": false,
-    "sources": [
-     "assumption"
-    ]
-   },
-   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 5:00 PM and gates at 6:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
-  },
-  {
-   "id": "tmc-2173-2027-03-11-1900",
-   "slug": "tmobile",
-   "title": "Big 12 Men’s Basketball Tournament",
-   "venue": "T-Mobile Center",
-   "date": "2027-03-11",
-   "time": "19:00",
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
-   "input": {
-    "date": "2027-03-11",
-    "time": "19:00",
+    "time": null,
     "draw": 0.5,
     "price": {
      "lowest": null,
@@ -1482,12 +2101,367 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "forecast not available yet"
+      "detail": "start time TBA"
      },
      {
       "label": "Competing events",
       "points": 0,
-      "detail": "0 big events nearby within 3 hours"
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Tue"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Mens Basketball Tournament  - Session 2: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18744747",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 1",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-09",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-09-3-30-am/18744747",
+   "input": {
+    "date": "2027-03-09",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Tue"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Mens Basketball Tournament  - Session 1: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18323947",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament - All Sessions",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-09",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-09-3-30-am/18323947",
+   "input": {
+    "date": "2027-03-09",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Tue"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Mens Basketball Tournament - All Sessions: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18744751",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 3",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-10",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-10-3-30-am/18744751",
+   "input": {
+    "date": "2027-03-10",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Mens Basketball Tournament  - Session 3: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18744753",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 4",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-10",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-10-3-30-am/18744753",
+   "input": {
+    "date": "2027-03-10",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Mens Basketball Tournament  - Session 4: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18744755",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 5",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-11",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-11-3-30-am/18744755",
+   "input": {
+    "date": "2027-03-11",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
      },
      {
       "label": "Day",
@@ -1498,8 +2472,8 @@
    },
    "recs": {
     "staff": 500,
-    "gatesOpen": "18:00",
-    "lotsOpen": "17:00",
+    "gatesOpen": null,
+    "lotsOpen": null,
     "fnbLevel": "standard",
     "fnbNotes": [],
     "premiumOpen": false,
@@ -1507,7 +2481,78 @@
      "assumption"
     ]
    },
-   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (50/100), with no strong signal either way. Open lots at 5:00 PM and gates at 6:00 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "brief": "Big 12 Mens Basketball Tournament  - Session 5: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "sg-18744757",
+   "slug": "tmobile",
+   "title": "Big 12 Mens Basketball Tournament  - Session 6",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-11",
+   "time": null,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-11-3-30-am/18744757",
+   "input": {
+    "date": "2027-03-11",
+    "time": null,
+    "draw": 0.5,
+    "price": {
+     "lowest": null,
+     "lowestThen": null,
+     "listings": null,
+     "listingsThen": null
+    },
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Thu"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Mens Basketball Tournament  - Session 6: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
    "briefSource": "template"
   },
   {
