@@ -1,0 +1,524 @@
+{
+ "offsetsSource": "assumption",
+ "durations": {
+  "nfl": {
+   "value": 195,
+   "source": "assumption"
+  },
+  "stadium-concert": {
+   "value": 210,
+   "source": "assumption"
+  },
+  "concert": {
+   "value": 195,
+   "source": "assumption"
+  },
+  "arena-sports": {
+   "value": 150,
+   "source": "assumption"
+  },
+  "arena-sports-session": {
+   "value": 300,
+   "source": "assumption"
+  },
+  "event": {
+   "value": 150,
+   "source": "assumption"
+  }
+ },
+ "sportsWords": [
+  "basketball",
+  "volleyball",
+  "hockey",
+  "match",
+  "tournament",
+  "championship",
+  "wrestling",
+  "soccer",
+  "boxing",
+  "ufc",
+  "rodeo",
+  "vs"
+ ],
+ "eventWords": [
+  "awards",
+  "gala",
+  "banquet",
+  "graduation",
+  "commencement",
+  "conference",
+  "ceremony",
+  "expo",
+  "convention"
+ ],
+ "types": {
+  "nfl": [
+   {
+    "id": "lots",
+    "cue": "Lots open",
+    "owner": "Parking",
+    "at": "lotsOpen"
+   },
+   {
+    "id": "parking-staff",
+    "cue": "Parking staff in position",
+    "owner": "Parking",
+    "at": "lotsOpen-30"
+   },
+   {
+    "id": "briefing",
+    "cue": "All-staff briefing",
+    "owner": "Guest services",
+    "at": "gatesOpen-45"
+   },
+   {
+    "id": "screening",
+    "cue": "Screening lanes staffed and ready",
+    "owner": "Gates and security",
+    "at": "gatesOpen-15"
+   },
+   {
+    "id": "stands",
+    "cue": "Concession stands open",
+    "owner": "Concessions",
+    "at": "gatesOpen"
+   },
+   {
+    "id": "gates",
+    "cue": "Gates open; PA gate-opening announcement",
+    "owner": "Gates and security",
+    "at": "gatesOpen",
+    "script": "gates"
+   },
+   {
+    "id": "safety",
+    "cue": "PA: safety announcement",
+    "owner": "Production and PA",
+    "at": "start-30",
+    "script": "safety"
+   },
+   {
+    "id": "weather",
+    "cue": "PA: weather update",
+    "owner": "Production and PA",
+    "at": "gatesOpen+30",
+    "script": "weather",
+    "when": "weather"
+   },
+   {
+    "id": "anthem",
+    "cue": "National anthem",
+    "owner": "Production and PA",
+    "at": "start-7"
+   },
+   {
+    "id": "start",
+    "cue": "Kickoff",
+    "owner": "Production and PA",
+    "at": "start"
+   },
+   {
+    "id": "break",
+    "cue": "Halftime",
+    "owner": "Production and PA",
+    "at": "start+100"
+   },
+   {
+    "id": "last-call",
+    "cue": "Last call for alcohol (end of 3rd quarter)",
+    "owner": "Concessions",
+    "at": "start+150"
+   },
+   {
+    "id": "egress",
+    "cue": "Egress plan in effect; lots exit lanes open",
+    "owner": "Parking",
+    "at": "end"
+   },
+   {
+    "id": "guest",
+    "cue": "Lost and found staffed at guest services",
+    "owner": "Guest services",
+    "at": "end+15"
+   },
+   {
+    "id": "close",
+    "cue": "Final sweep; gates closed",
+    "owner": "Gates and security",
+    "at": "end+45"
+   }
+  ],
+  "stadium-concert": [
+   {
+    "id": "lots",
+    "cue": "Lots open",
+    "owner": "Parking",
+    "at": "lotsOpen"
+   },
+   {
+    "id": "parking-staff",
+    "cue": "Parking staff in position",
+    "owner": "Parking",
+    "at": "lotsOpen-30"
+   },
+   {
+    "id": "briefing",
+    "cue": "All-staff briefing",
+    "owner": "Guest services",
+    "at": "gatesOpen-45"
+   },
+   {
+    "id": "screening",
+    "cue": "Screening lanes staffed and ready",
+    "owner": "Gates and security",
+    "at": "gatesOpen-15"
+   },
+   {
+    "id": "stands",
+    "cue": "Concession stands open",
+    "owner": "Concessions",
+    "at": "gatesOpen"
+   },
+   {
+    "id": "gates",
+    "cue": "Gates open; PA gate-opening announcement",
+    "owner": "Gates and security",
+    "at": "gatesOpen",
+    "script": "gates"
+   },
+   {
+    "id": "safety",
+    "cue": "PA: safety announcement",
+    "owner": "Production and PA",
+    "at": "start-30",
+    "script": "safety"
+   },
+   {
+    "id": "weather",
+    "cue": "PA: weather update",
+    "owner": "Production and PA",
+    "at": "gatesOpen+30",
+    "script": "weather",
+    "when": "weather"
+   },
+   {
+    "id": "start",
+    "cue": "Show starts (opening act)",
+    "owner": "Production and PA",
+    "at": "start"
+   },
+   {
+    "id": "break",
+    "cue": "Changeover between sets",
+    "owner": "Production and PA",
+    "at": "start+50"
+   },
+   {
+    "id": "headliner",
+    "cue": "Headliner on stage",
+    "owner": "Production and PA",
+    "at": "start+80"
+   },
+   {
+    "id": "last-call",
+    "cue": "Last call for alcohol",
+    "owner": "Concessions",
+    "at": "start+160"
+   },
+   {
+    "id": "egress",
+    "cue": "Egress plan in effect; lots exit lanes open",
+    "owner": "Parking",
+    "at": "end"
+   },
+   {
+    "id": "guest",
+    "cue": "Lost and found staffed at guest services",
+    "owner": "Guest services",
+    "at": "end+20"
+   },
+   {
+    "id": "close",
+    "cue": "Final sweep; gates closed",
+    "owner": "Gates and security",
+    "at": "end+60"
+   }
+  ],
+  "concert": [
+   {
+    "id": "lots",
+    "cue": "Lots open",
+    "owner": "Parking",
+    "at": "lotsOpen"
+   },
+   {
+    "id": "parking-staff",
+    "cue": "Parking staff in position",
+    "owner": "Parking",
+    "at": "lotsOpen-30"
+   },
+   {
+    "id": "briefing",
+    "cue": "All-staff briefing",
+    "owner": "Guest services",
+    "at": "gatesOpen-45"
+   },
+   {
+    "id": "screening",
+    "cue": "Screening lanes staffed and ready",
+    "owner": "Gates and security",
+    "at": "gatesOpen-15"
+   },
+   {
+    "id": "stands",
+    "cue": "Concession stands open",
+    "owner": "Concessions",
+    "at": "gatesOpen"
+   },
+   {
+    "id": "gates",
+    "cue": "Gates open; PA gate-opening announcement",
+    "owner": "Gates and security",
+    "at": "gatesOpen",
+    "script": "gates"
+   },
+   {
+    "id": "safety",
+    "cue": "PA: safety announcement",
+    "owner": "Production and PA",
+    "at": "start-15",
+    "script": "safety"
+   },
+   {
+    "id": "weather",
+    "cue": "PA: weather update",
+    "owner": "Production and PA",
+    "at": "gatesOpen+30",
+    "script": "weather",
+    "when": "weather"
+   },
+   {
+    "id": "start",
+    "cue": "Show starts (opening act)",
+    "owner": "Production and PA",
+    "at": "start"
+   },
+   {
+    "id": "break",
+    "cue": "Changeover between sets",
+    "owner": "Production and PA",
+    "at": "start+45"
+   },
+   {
+    "id": "headliner",
+    "cue": "Headliner on stage",
+    "owner": "Production and PA",
+    "at": "start+75"
+   },
+   {
+    "id": "last-call",
+    "cue": "Last call for alcohol",
+    "owner": "Concessions",
+    "at": "start+150"
+   },
+   {
+    "id": "egress",
+    "cue": "Egress plan in effect; lots exit lanes open",
+    "owner": "Parking",
+    "at": "end"
+   },
+   {
+    "id": "guest",
+    "cue": "Lost and found staffed at guest services",
+    "owner": "Guest services",
+    "at": "end+15"
+   },
+   {
+    "id": "close",
+    "cue": "Final sweep; gates closed",
+    "owner": "Gates and security",
+    "at": "end+45"
+   }
+  ],
+  "arena-sports": [
+   {
+    "id": "lots",
+    "cue": "Lots open",
+    "owner": "Parking",
+    "at": "lotsOpen"
+   },
+   {
+    "id": "parking-staff",
+    "cue": "Parking staff in position",
+    "owner": "Parking",
+    "at": "lotsOpen-30"
+   },
+   {
+    "id": "briefing",
+    "cue": "All-staff briefing",
+    "owner": "Guest services",
+    "at": "gatesOpen-45"
+   },
+   {
+    "id": "screening",
+    "cue": "Screening lanes staffed and ready",
+    "owner": "Gates and security",
+    "at": "gatesOpen-15"
+   },
+   {
+    "id": "stands",
+    "cue": "Concession stands open",
+    "owner": "Concessions",
+    "at": "gatesOpen"
+   },
+   {
+    "id": "gates",
+    "cue": "Gates open; PA gate-opening announcement",
+    "owner": "Gates and security",
+    "at": "gatesOpen",
+    "script": "gates"
+   },
+   {
+    "id": "safety",
+    "cue": "PA: safety announcement",
+    "owner": "Production and PA",
+    "at": "start-20",
+    "script": "safety"
+   },
+   {
+    "id": "weather",
+    "cue": "PA: weather update",
+    "owner": "Production and PA",
+    "at": "gatesOpen+30",
+    "script": "weather",
+    "when": "weather"
+   },
+   {
+    "id": "anthem",
+    "cue": "National anthem",
+    "owner": "Production and PA",
+    "at": "start-5"
+   },
+   {
+    "id": "start",
+    "cue": "Tip-off / first serve",
+    "owner": "Production and PA",
+    "at": "start"
+   },
+   {
+    "id": "break",
+    "cue": "Halftime / break",
+    "owner": "Production and PA",
+    "at": "start+60"
+   },
+   {
+    "id": "last-call",
+    "cue": "Last call for alcohol",
+    "owner": "Concessions",
+    "at": "end-30"
+   },
+   {
+    "id": "egress",
+    "cue": "Egress plan in effect; lots exit lanes open",
+    "owner": "Parking",
+    "at": "end"
+   },
+   {
+    "id": "guest",
+    "cue": "Lost and found staffed at guest services",
+    "owner": "Guest services",
+    "at": "end+15"
+   },
+   {
+    "id": "close",
+    "cue": "Final sweep; gates closed",
+    "owner": "Gates and security",
+    "at": "end+45"
+   }
+  ],
+  "event": [
+   {
+    "id": "lots",
+    "cue": "Lots open",
+    "owner": "Parking",
+    "at": "lotsOpen"
+   },
+   {
+    "id": "parking-staff",
+    "cue": "Parking staff in position",
+    "owner": "Parking",
+    "at": "lotsOpen-30"
+   },
+   {
+    "id": "briefing",
+    "cue": "All-staff briefing",
+    "owner": "Guest services",
+    "at": "gatesOpen-45"
+   },
+   {
+    "id": "screening",
+    "cue": "Screening lanes staffed and ready",
+    "owner": "Gates and security",
+    "at": "gatesOpen-15"
+   },
+   {
+    "id": "stands",
+    "cue": "Concession stands open",
+    "owner": "Concessions",
+    "at": "gatesOpen"
+   },
+   {
+    "id": "gates",
+    "cue": "Gates open; PA gate-opening announcement",
+    "owner": "Gates and security",
+    "at": "gatesOpen",
+    "script": "gates"
+   },
+   {
+    "id": "safety",
+    "cue": "PA: safety announcement",
+    "owner": "Production and PA",
+    "at": "start-10",
+    "script": "safety"
+   },
+   {
+    "id": "weather",
+    "cue": "PA: weather update",
+    "owner": "Production and PA",
+    "at": "gatesOpen+30",
+    "script": "weather",
+    "when": "weather"
+   },
+   {
+    "id": "start",
+    "cue": "Program starts",
+    "owner": "Production and PA",
+    "at": "start"
+   },
+   {
+    "id": "break",
+    "cue": "Intermission",
+    "owner": "Production and PA",
+    "at": "start+60"
+   },
+   {
+    "id": "egress",
+    "cue": "Egress plan in effect; lots exit lanes open",
+    "owner": "Parking",
+    "at": "end"
+   },
+   {
+    "id": "guest",
+    "cue": "Lost and found staffed at guest services",
+    "owner": "Guest services",
+    "at": "end+15"
+   },
+   {
+    "id": "close",
+    "cue": "Final sweep; gates closed",
+    "owner": "Gates and security",
+    "at": "end+30"
+   }
+  ]
+ }
+}
