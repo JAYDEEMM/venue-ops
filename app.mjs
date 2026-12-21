@@ -5,7 +5,7 @@ import { score } from './score.mjs';
 import { recommend, clock } from './recommend.mjs';
 
 // Set once the what-if Worker is deployed (see worker/README.md); empty hides the "Ask AI" button.
-export const WORKER_URL = '';
+export const WORKER_URL = 'https://venue-ops-brief.kclive.workers.dev';
 
 const day = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' }).replace(',', '');
 
