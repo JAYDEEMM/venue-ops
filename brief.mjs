@@ -42,14 +42,14 @@ export function templateBrief(event, result, recs) {
   return `${event.title}: ${result.tier} demand (${result.score}/100), ${driver}. ${times}; plan for ${recs.staff.toLocaleString('en-US')} staff and ${recs.fnbLevel} food and beverage.${notes} Premium areas ${recs.premiumOpen ? 'open' : 'closed'}.`;
 }
 
-export async function geminiBrief(factsText, { key, model, fetchFn = fetch }) {
+export async function geminiBrief(factsText, { key, model, fetchFn = fetch, prompt = briefPrompt }) {
   if (!key) return null;
   try {
     const res = await fetchFn(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
       body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: briefPrompt(factsText) }] }],
+        contents: [{ role: 'user', parts: [{ text: prompt(factsText) }] }],
         // The output limit counts thinking too, so leave room.
         generationConfig: { temperature: 0.2, maxOutputTokens: 2048, thinkingConfig: { thinkingLevel: 'low' } },
       }),

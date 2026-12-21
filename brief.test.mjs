@@ -42,3 +42,10 @@ test('templateBrief with no start time says time TBA and never prints null', () 
   assert.match(t, /time TBA/);
   assert.doesNotMatch(t, /null|undefined/);
 });
+
+test('geminiBrief sends a custom prompt when given one', async () => {
+  let sent = '';
+  const fetchFn = async (url, init) => { sent = init.body; return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: 'ok' }] } }] })); };
+  await geminiBrief('FACTS', { key: 'k', model: 'm', fetchFn, prompt: (f) => `P:${f}` });
+  assert.match(sent, /P:FACTS/);
+});
