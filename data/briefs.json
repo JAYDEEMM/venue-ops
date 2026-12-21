@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:29:04.728Z",
+ "updated": "2026-12-21T23:32:03.332Z",
  "hasPrices": true,
  "venues": [
   {
@@ -32,7 +32,11 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": null,
+    "weather": {
+     "tempF": 54.7,
+     "precipMm": 0,
+     "windMph": 20.1
+    },
     "competing": 0
    },
    "result": {
@@ -57,7 +61,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "forecast not available yet"
+      "detail": "55°F, 0 mm rain or snow"
      },
      {
       "label": "Competing events",
@@ -103,7 +107,11 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": null,
+    "weather": {
+     "tempF": 43.6,
+     "precipMm": 0,
+     "windMph": 3
+    },
     "competing": 0
    },
    "result": {
@@ -128,7 +136,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "forecast not available yet"
+      "detail": "44°F, 0 mm rain or snow"
      },
      {
       "label": "Competing events",
@@ -174,7 +182,11 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": null,
+    "weather": {
+     "tempF": 48.9,
+     "precipMm": 0,
+     "windMph": 3.5
+    },
     "competing": 2
    },
    "result": {
@@ -199,7 +211,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "forecast not available yet"
+      "detail": "49°F, 0 mm rain or snow"
      },
      {
       "label": "Competing events",
@@ -245,7 +257,11 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": null,
+    "weather": {
+     "tempF": 45,
+     "precipMm": 0,
+     "windMph": 6.1
+    },
     "competing": 1
    },
    "result": {
@@ -270,7 +286,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "forecast not available yet"
+      "detail": "45°F, 0 mm rain or snow"
      },
      {
       "label": "Competing events",
@@ -316,7 +332,11 @@
      "listings": null,
      "listingsThen": null
     },
-    "weather": null,
+    "weather": {
+     "tempF": 37.7,
+     "precipMm": 0,
+     "windMph": 6.9
+    },
     "competing": 2
    },
    "result": {
@@ -341,7 +361,7 @@
      {
       "label": "Weather",
       "points": 0,
-      "detail": "forecast not available yet"
+      "detail": "38°F, 0 mm rain or snow"
      },
      {
       "label": "Competing events",
@@ -360,13 +380,15 @@
     "gatesOpen": "18:30",
     "lotsOpen": "17:30",
     "fnbLevel": "standard",
-    "fnbNotes": [],
+    "fnbNotes": [
+     "Stock extra hot drinks"
+    ],
     "premiumOpen": false,
     "sources": [
      "assumption"
     ]
    },
-   "brief": "Trans-Siberian Orchestra: Normal demand (40/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "brief": "Trans-Siberian Orchestra: Normal demand (40/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Stock extra hot drinks. Premium areas closed.",
    "briefSource": "template"
   },
   {

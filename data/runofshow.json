@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:29:04.740Z",
+ "updated": "2026-12-21T23:32:03.350Z",
  "shows": [
   {
    "id": "sg-18014282",
@@ -975,6 +975,18 @@
      "offset": null
     },
     {
+     "key": "weather",
+     "rel": -30,
+     "cue": "PA: weather update",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "weather",
+     "time": "19:00",
+     "offset": null
+    },
+    {
      "key": "safety",
      "rel": -15,
      "cue": "PA: safety announcement",
@@ -1005,6 +1017,18 @@
      "owner": "Production and PA",
      "source": "template",
      "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "20:15",
+     "offset": null
+    },
+    {
+     "key": "plan-hot-drinks",
+     "rel": 45,
+     "cue": "Restock hot drinks",
+     "owner": "Concessions",
+     "source": "plan-added",
+     "reason": "cold night (plan)",
      "locked": false,
      "script": null,
      "time": "20:15",
@@ -1073,7 +1097,8 @@
    ],
    "scripts": {
     "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra. Gates are now open. The show starts at 7:30 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra."
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra.",
+    "weather": "A note on today's weather: 38°F. Hot drinks are available at concession stands across the concourse."
    },
    "scriptSource": "template"
   },

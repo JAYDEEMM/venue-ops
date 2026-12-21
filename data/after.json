@@ -1,0 +1,18 @@
+{
+ "updated": "2026-12-21T23:33:02.734Z",
+ "sources": {
+  "reddit": false,
+  "bluesky": true
+ },
+ "venues": [
+  {
+   "slug": "arrowhead",
+   "name": "GEHA Field at Arrowhead Stadium"
+  },
+  {
+   "slug": "tmobile",
+   "name": "T-Mobile Center"
+  }
+ ],
+ "shows": []
+}
