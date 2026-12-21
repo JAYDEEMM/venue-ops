@@ -109,3 +109,15 @@ test('safeRunOfShow returns null instead of throwing', async () => {
   } finally { console.warn = warn; }
   assert.match(warned, /^Run of show skipped:/);
 });
+
+test('buildRunOfShow adds sponsor cues when given sponsors', async () => {
+  const sponsors = JSON.parse(readFileSync(new URL('./sponsors.json', import.meta.url)));
+  const out = await buildRunOfShow([game], { venues, config, today: '2026-12-21', key: '', model: 'm', pause: 0, sponsors });
+  const rows = out.shows[0].rows;
+  const pa = rows.find((r) => r.cue === 'PA read: Sample Bank (sample sponsor)');
+  assert.equal(pa.rel, -20);
+  assert.equal(pa.reason, 'sample sponsor');
+  assert.equal(rows.find((r) => /Sample Motors/.test(r.cue)).rel, rows.find((r) => r.key === 'gates').rel);
+  const plain = await buildRunOfShow([game], { venues, config, today: '2026-12-21', key: '', model: 'm', pause: 0 });
+  assert.ok(!plain.shows[0].rows.some((r) => /Sample/.test(r.cue)));
+});

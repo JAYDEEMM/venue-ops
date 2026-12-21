@@ -1,6 +1,6 @@
 # venue-ops: a venue toolkit for show-night operations and booking
 
-**Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html) · [after the show](https://jaydeemm.github.io/venue-ops/after.html) · [run of show](https://jaydeemm.github.io/venue-ops/run-of-show.html)
+**Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html) · [after the show](https://jaydeemm.github.io/venue-ops/after.html) · [run of show](https://jaydeemm.github.io/venue-ops/run-of-show.html) · [sponsorship](https://jaydeemm.github.io/venue-ops/sponsorship.html)
 
 > Unofficial demo built on public data. Not affiliated with the Kansas City Chiefs, GEHA Field at Arrowhead Stadium, T-Mobile Center or any team or venue.
 
@@ -60,6 +60,20 @@ Each show is refreshed for 3 days as posts come in, then frozen. The page keeps 
 - **No start time yet:** times show as offsets ("start − 90 min") until the start is announced.
 - **PA scripts:** Gemini drafts the gate-opening, safety and weather announcements for the next 14 days of shows, from the facts only. Each script must use no number that isn't in the facts and must not state a venue policy, such as bags or re-entry, since the data has none. Any script that fails gets a template instead.
 - **Edits:** move a cue, change its text, add a note, delete it, or add your own. Plan times can't be moved. Edits are saved only in your browser, and "Reset to plan" clears them.
+- **Sponsor cues:** sample sponsors with a PA read get a cue 20 minutes before the start, and welcome mentions get one at gates open, only on the event types those assets cover.
+
+## Sponsorship: season value recap
+
+[`sponsorship.html`](https://jaydeemm.github.io/venue-ops/sponsorship.html) is for a venue's partnerships team before a renewal meeting: what each sponsor's deal delivered this season, and what that exposure is worth.
+
+- **Sample sponsors only:** real deal terms are private, and estimating real companies' deals on a public page would read as an official report. The sponsors, fees and assets in [`sponsors.json`](sponsors.json) are clearly labeled samples, and every rate is marked as an assumption.
+- **Real shows:** delivered shows are the plans saved on show day; projected shows are the upcoming ones in the planner, for the NFL season at Arrowhead and the calendar year at T-Mobile Center. Each show counts once.
+- **Impressions:** in-venue = capacity × fill rate for the demand tier × the asset's reach × count per show. Broadcast = viewers for the game's network window, from ESPN's game summary (cached in `data/broadcasts.json`), for assets seen on camera. A game with no network yet counts 0, and the page says which.
+- **Media value:** impressions ÷ 1,000 × CPM, per asset. Each asset counts only on the event types it fits: field signage and a PA read before kickoff don't count at a concert.
+- **Value to fee, per show:** a fee buys a whole season, so the page compares media value per show with fee ÷ a typical season, scaled to the share of this season's shows the assets fit. It shows coverage ("based on 3 of a typical 10 shows") and no ratio under 3 shows.
+- **Model a renewal:** change a fee, an asset's count per show, remove an asset or add one. The card recomputes in the browser, edits are saved only there, and "Reset" restores the sample.
+- **Renewal note:** Gemini writes a short note per sponsor from the card's facts only, behind the same number check as the briefs, and never states a ratio the card doesn't show. Otherwise, or once a card is edited, a template note built from the numbers is used.
+- **How this is counted:** every rate, reach, fill rate, viewer figure and typical season is listed on the page with its note.
 
 ## How it works
 
@@ -104,9 +118,9 @@ Staffing levels, lot and gate opening times, F&B levels and premium-area rules a
 Needs Node 22 or later. There are no dependencies.
 
 ```bash
-node --test                 # 149 tests
+node --test                 # 175 tests
 node snapshot.mjs           # price snapshot (needs SEATGEEK_CLIENT_ID; skips cleanly without it)
-node build.mjs              # writes data/briefs.json and data/runofshow.json (GEMINI_API_KEY optional: template briefs without it)
+node build.mjs              # writes data/briefs.json, data/runofshow.json, data/broadcasts.json and data/sponsorship.json (GEMINI_API_KEY optional: template briefs without it)
 node booking.mjs            # writes data/booking.json (needs TICKETMASTER_KEY, free at developer.ticketmaster.com)
 node after.mjs              # writes data/after.json (needs Bluesky or Reddit credentials; skips cleanly without them)
 python3 -m http.server 8766 # then open http://localhost:8766

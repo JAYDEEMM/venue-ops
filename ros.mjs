@@ -4,7 +4,8 @@
 
 import { clock } from './recommend.mjs';
 import { geminiText, numbersOk } from './brief.mjs';
-import { rowsFor, changeover, changeoverNeeded, handover, showKey, eventType } from './ros-rules.mjs';
+import { rowsFor, changeover, changeoverNeeded, handover, showKey, eventType, placed, sortRows } from './ros-rules.mjs';
+import { sponsorCues } from './sponsorship.mjs';
 
 export const POLICY = /\b(bags?|backpacks?|prohibited|re-?entry|re-?enter|smok\w*|vap\w*|weapons?|outside food|cameras?)\b/i;
 const AI_DAYS = 14;
@@ -60,13 +61,18 @@ export function checkScripts(text, facts, fallback) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function buildRunOfShow(out, { venues, config, today, key, model, fetchFn = fetch, pause = 4000 }) {
+export async function buildRunOfShow(out, { venues, config, today, key, model, fetchFn = fetch, pause = 4000, sponsors = null }) {
   const ordered = [...out].sort((a, b) => a.date.localeCompare(b.date) || (a.time ?? '99').localeCompare(b.time ?? '99'));
   const shows = [];
   let calls = 0;
   for (const e of ordered) {
     const venue = venues.find((v) => v.slug === e.slug);
     let rows = rowsFor(e, e.recs, e.result, config, venue);
+    if (sponsors) {
+      const gates = rows.find((r) => r.key === 'gates')?.rel ?? 0;
+      rows = sortRows([...rows, ...sponsorCues(e.slug, eventType(e, config), sponsors).map(({ at, ...c }) => placed({
+        ...c, rel: at === 'gates' ? gates : -20, source: 'template', reason: 'sample sponsor', locked: false, script: null }, e))]);
+    }
     const earlier = shows.filter((s) => s.slug === e.slug && s.date === e.date).at(-1);
     if (earlier && changeoverNeeded({ event: earlier.event }, { event: e, recs: e.recs }, config)) {
       rows = changeover({ event: earlier.event }, { event: e, recs: e.recs }, rows, config);
