@@ -1,8 +1,11 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { assemble } from './build.mjs';
+import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { assemble, archivePlans } from './build.mjs';
 
 const venues = JSON.parse(readFileSync(new URL('./venues.json', import.meta.url)));
 const drawConfig = JSON.parse(readFileSync(new URL('./draw.json', import.meta.url)));
@@ -32,4 +35,33 @@ test('assemble fills inputs, scores and recommendations', () => {
   assert.equal(concert.input.weather, null);
   assert.equal(concert.input.price, null);
   for (const e of [game, concert]) assert.ok(Number.isFinite(e.result.score));
+});
+
+const planEvent = (id, date, staff = 2800) => ({ id, slug: 'arrowhead', title: 'T', venue: 'V', date, time: '19:15', url: 'u',
+  input: { x: 1 }, result: { score: 41, tier: 'Normal', parts: [] }, recs: { staff, gatesOpen: '17:45', lotsOpen: '15:15' }, brief: 'b', briefSource: 'ai' });
+const tempDir = () => pathToFileURL(mkdtempSync(join(tmpdir(), 'plans-')) + '/');
+
+test('archivePlans writes a plan only for events dated today', () => {
+  const dir = tempDir();
+  assert.deepEqual(archivePlans([planEvent('a', '2026-12-27'), planEvent('b', '2026-12-28')], '2026-12-27', dir), ['a']);
+  const saved = JSON.parse(readFileSync(new URL('a.json', dir)));
+  assert.equal(saved.result.tier, 'Normal');
+  assert.equal(saved.recs.gatesOpen, '17:45');
+  assert.equal('brief' in saved || 'input' in saved, false);
+});
+
+test('archivePlans never overwrites the morning plan', () => {
+  const dir = tempDir();
+  archivePlans([planEvent('a', '2026-12-27', 2800)], '2026-12-27', dir);
+  assert.deepEqual(archivePlans([planEvent('a', '2026-12-27', 9999)], '2026-12-27', dir), []);
+  assert.equal(JSON.parse(readFileSync(new URL('a.json', dir))).recs.staff, 2800);
+});
+
+test('after-config lists every topic but Other venue with keywords', () => {
+  const c = JSON.parse(readFileSync(new URL('./after-config.json', import.meta.url)));
+  assert.deepEqual(Object.keys(c.topics), ['Parking and traffic', 'Entry and lines', 'Concessions', 'Restrooms', 'Staff and security', 'Seats and sound']);
+  for (const words of Object.values(c.topics)) {
+    assert.ok(words.length >= 5);
+    assert.ok(words.every((w) => w === w.toLowerCase()));
+  }
 });

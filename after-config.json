@@ -1,0 +1,136 @@
+{
+ "topics": {
+  "Parking and traffic": [
+   "parking",
+   "parked",
+   "lot",
+   "lots",
+   "traffic",
+   "tailgate",
+   "shuttle",
+   "uber",
+   "lyft",
+   "rideshare",
+   "exit",
+   "exiting"
+  ],
+  "Entry and lines": [
+   "line",
+   "lines",
+   "gate",
+   "gates",
+   "entry",
+   "entrance",
+   "security line",
+   "bag",
+   "scan",
+   "wait",
+   "waited",
+   "waiting"
+  ],
+  "Concessions": [
+   "concession",
+   "concessions",
+   "food",
+   "beer",
+   "drink",
+   "drinks",
+   "nachos",
+   "hot dog",
+   "stand",
+   "stands",
+   "prices",
+   "overpriced"
+  ],
+  "Restrooms": [
+   "restroom",
+   "restrooms",
+   "bathroom",
+   "bathrooms",
+   "toilet",
+   "toilets",
+   "urinal",
+   "stall"
+  ],
+  "Staff and security": [
+   "staff",
+   "usher",
+   "ushers",
+   "security",
+   "guard",
+   "guards",
+   "employee",
+   "employees",
+   "worker",
+   "workers"
+  ],
+  "Seats and sound": [
+   "seat",
+   "seats",
+   "seating",
+   "sound",
+   "speakers",
+   "audio",
+   "view",
+   "jumbotron",
+   "screen",
+   "acoustics"
+  ]
+ },
+ "complaint": [
+  "terrible",
+  "awful",
+  "worst",
+  "horrible",
+  "forever",
+  "slow",
+  "nightmare",
+  "ridiculous",
+  "rude",
+  "broken",
+  "dirty",
+  "disaster",
+  "mess",
+  "packed",
+  "overpriced",
+  "never again",
+  "sucked",
+  "hours"
+ ],
+ "praise": [
+  "great",
+  "smooth",
+  "breeze",
+  "quick",
+  "easy",
+  "fast",
+  "awesome",
+  "friendly",
+  "clean",
+  "amazing",
+  "perfect",
+  "helpful",
+  "loved"
+ ],
+ "venues": {
+  "arrowhead": {
+   "names": [
+    "Arrowhead",
+    "GEHA Field"
+   ],
+   "subreddits": [
+    "kansascity"
+   ],
+   "gameThreads": "KansasCityChiefs"
+  },
+  "tmobile": {
+   "names": [
+    "T-Mobile Center"
+   ],
+   "subreddits": [
+    "kansascity"
+   ],
+   "gameThreads": null
+  }
+ }
+}
