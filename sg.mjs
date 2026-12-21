@@ -22,6 +22,18 @@ export function toTourDate(e) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// "SeatGeek 403: Invalid client credentials (40302)": the status plus SeatGeek's own message and code, which say why.
+// Never the URL, and the client id is cut out in case a message ever echoes it.
+export async function sgError(res, clientId) {
+  let detail = '';
+  try {
+    const j = await res.json();
+    const code = j.errors?.[0]?.code;
+    if (j.message) detail = `: ${String(j.message).slice(0, 120)}${code ? ` (${code})` : ''}`;
+  } catch { /* not JSON: the status alone */ }
+  return `SeatGeek ${res.status}${clientId ? detail.replaceAll(clientId, '[client id]') : detail}`;
+}
+
 export function sgClient({ clientId, budget = 2000, fetchFn = fetch, pause = 250, retryWait = 1000 }) {
   let used = 0;
   async function call(url) {
@@ -37,7 +49,7 @@ export function sgClient({ clientId, budget = 2000, fetchFn = fetch, pause = 250
       let res = await call(url);
       if (res.status === 429) { await sleep(retryWait); res = await call(url); }
       if (res.status === 429) throw new BudgetSpent(); // still limited: stop and keep what we have
-      if (!res.ok) throw new Error(`SeatGeek ${res.status}`);
+      if (!res.ok) throw new Error(await sgError(res, clientId));
       return res.json();
     },
   };

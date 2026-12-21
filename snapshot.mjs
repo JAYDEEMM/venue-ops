@@ -3,6 +3,7 @@
 // Usage: [SEATGEEK_CLIENT_ID=...] node snapshot.mjs
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { sgError } from './sg.mjs';
 
 export const venueOf = (name, venues) => venues.find((v) => (name ?? '').toLowerCase().includes(v.match)) ?? null;
 
@@ -26,7 +27,7 @@ async function main() {
   for (const v of venues) {
     const q = new URLSearchParams({ client_id: clientId, q: v.seatgeekQuery, 'datetime_local.gte': today, per_page: 100 });
     const r = await fetch(`https://api.seatgeek.com/2/events?${q}`);
-    if (!r.ok) throw new Error(`SeatGeek ${r.status} for ${v.slug}`); // status only: the URL holds the client id
+    if (!r.ok) throw new Error(`${await sgError(r, clientId)} for ${v.slug}`); // never the URL: it holds the client id
     rows.push(...((await r.json()).events ?? []).map((e) => toRow(e, venues)).filter(Boolean));
   }
   const unique = [...new Map(rows.map((r) => [r.key, r])).values()];
