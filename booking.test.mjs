@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { assembleBooking, templatePitch, pitchFacts, collect } from './booking.mjs';
 import { numbersOk } from './brief.mjs';
-import { tmClient } from './tm.mjs';
+import { sgClient } from './sg.mjs';
 
 const venues = JSON.parse(readFileSync(new URL('./venues.json', import.meta.url)));
 const regional = JSON.parse(readFileSync(new URL('./regional-venues.json', import.meta.url)));
@@ -46,12 +46,12 @@ test('template pitches name the artist and every offer date, and pass their own 
 test('collect keeps what it fetched when the call budget runs out', async () => {
   const fetchFn = async (url) => {
     const u = new URL(url);
-    const body = u.searchParams.get('venueId')
-      ? { page: { totalPages: 1 }, _embedded: { events: [{ url: 'https://tm/a', _embedded: { attractions: [{ id: `art-${u.searchParams.get('venueId')}`, name: 'Act' }] } }] } }
-      : { page: { totalPages: 1 }, _embedded: { events: [{ dates: { start: { localDate: '2027-03-06' } }, _embedded: { venues: [{ name: 'Enterprise Center', location: { latitude: '38.6', longitude: '-90.2' } }] } }] } };
+    const body = u.searchParams.get('venue.id')
+      ? { meta: { total: 1, per_page: 100 }, events: [{ url: 'https://sg/a', performers: [{ id: `art-${u.searchParams.get('venue.id')}`, name: 'Act', primary: true }] }] }
+      : { meta: { total: 1, per_page: 100 }, events: [{ datetime_local: '2027-03-06T19:30:00', venue: { name: 'Enterprise Center', location: { lat: 38.6, lon: -90.2 } } }] };
     return new Response(JSON.stringify(body), { status: 200 });
   };
-  const client = tmClient({ key: 'k', budget: 3, fetchFn, pause: 0 });
+  const client = sgClient({ clientId: 'c', budget: 3, fetchFn, pause: 0 });
   const r = await collect({ client, regional: regional.slice(0, 2), ids: { [regional[0].name]: 'V1', [regional[1].name]: 'V2' }, window: { start: 's', end: 'e' } });
   assert.equal(r.partial, true);
   assert.equal(r.tours.length, 1);
@@ -69,13 +69,13 @@ test('collect skips an artist whose tour fetch fails and keeps the rest', async 
   let n = 0;
   const fetchFn = async (url) => {
     const u = new URL(url);
-    if (u.searchParams.get('venueId')) return new Response(JSON.stringify({ page: { totalPages: 1 }, _embedded: { events: [
-      { url: 'https://tm/a', _embedded: { attractions: [{ id: 'A', name: 'A' }] } }, { url: 'https://tm/b', _embedded: { attractions: [{ id: 'B', name: 'B' }] } }] } }));
+    if (u.searchParams.get('venue.id')) return new Response(JSON.stringify({ meta: { total: 2, per_page: 100 }, events: [
+      { url: 'https://sg/a', performers: [{ id: 'A', name: 'A', primary: true }] }, { url: 'https://sg/b', performers: [{ id: 'B', name: 'B', primary: true }] }] }));
     n++;
-    if (u.searchParams.get('attractionId') === 'A') return new Response('{}', { status: 500 });
-    return new Response(JSON.stringify({ page: { totalPages: 1 }, _embedded: { events: [] } }));
+    if (u.searchParams.get('performers.id') === 'A') return new Response('{}', { status: 500 });
+    return new Response(JSON.stringify({ meta: { total: 0, per_page: 100 }, events: [] }));
   };
-  const r = await collect({ client: tmClient({ key: 'k', fetchFn, pause: 0 }), regional: regional.slice(0, 1), ids: { [regional[0].name]: 'V1' }, window: { start: 's', end: 'e' } });
+  const r = await collect({ client: sgClient({ clientId: 'c', fetchFn, pause: 0 }), regional: regional.slice(0, 1), ids: { [regional[0].name]: 'V1' }, window: { start: 's', end: 'e' } });
   assert.deepEqual(r.tours.map((t) => t.attractionId), ['B']);
   assert.equal(r.partial, false);
 });

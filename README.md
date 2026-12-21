@@ -45,9 +45,9 @@ Every row shows the room sizes the tour plays, so you can judge fit, plus a pitc
 **Where the data comes from.** Searching every music event nationwide would be far too much, so the job works in two steps:
 
 1. It reads [`regional-venues.json`](regional-venues.json), a list of 15 arenas and 8 stadiums within 500 miles, each with its capacity and a source. It finds the acts booked at those venues.
-2. It pulls each act's full tour from the Ticketmaster Discovery API.
+2. It pulls each act's full tour from the [SeatGeek Platform API](https://platform.seatgeek.com/).
 
-The job runs once a day (not on every push) and stops at 2,000 Ticketmaster calls, leaving room in the free 5,000-a-day limit for other projects. One limit: tours not sold on Ticketmaster don't appear.
+The job runs once a day (not on every push) and stops at 2,000 SeatGeek calls. The same free SeatGeek client id also feeds the planner's price snapshots. One limit: tours not listed on SeatGeek don't appear.
 
 ## After the show: what fans said
 
@@ -96,7 +96,7 @@ Every morning a GitHub Action:
 3. Pulls NFL standings from ESPN and an hourly forecast from Open-Meteo.
 4. Scores each event, builds its plan, and asks Gemini for a 3–4 sentence brief. Show-day plans are saved to `data/plans/`, so the after-show and sponsorship pages can look back at them.
 5. Builds each show's run of show, looks up Chiefs broadcast networks on ESPN, and writes the sponsorship recap.
-6. On the daily run only, not on pushes, finds booking gaps from Ticketmaster tour dates and reads fan posts from Bluesky and Reddit for shows that just happened. Each step is skipped cleanly when its key isn't set, and a failure in one never stops the others.
+6. On the daily run only, not on pushes, finds booking gaps from SeatGeek tour dates and reads fan posts from Bluesky and Reddit for shows that just happened. Each step is skipped cleanly when its key isn't set, and a failure in one never stops the others.
 7. Publishes all five pages to GitHub Pages.
 
 The score and plan come from one module, `score.mjs` and `recommend.mjs`. The daily build, the page's what-if mode and the Worker all use it, so they never disagree.
@@ -132,15 +132,15 @@ Staffing levels, lot and gate opening times, F&B levels and premium-area rules a
 Needs Node 22 or later. There are no dependencies.
 
 ```bash
-node --test                 # 175 tests
+node --test                 # 177 tests
 node snapshot.mjs           # price snapshot (needs SEATGEEK_CLIENT_ID; skips cleanly without it)
 node build.mjs              # writes data/briefs.json, data/runofshow.json, data/broadcasts.json and data/sponsorship.json (GEMINI_API_KEY optional: template briefs without it)
-node booking.mjs            # writes data/booking.json (needs TICKETMASTER_KEY, free at developer.ticketmaster.com)
+node booking.mjs            # writes data/booking.json (needs SEATGEEK_CLIENT_ID, free at seatgeek.com/account/develop)
 node after.mjs              # writes data/after.json (needs Bluesky or Reddit credentials; skips cleanly without them)
 python3 -m http.server 8766 # then open http://localhost:8766
 ```
 
-GitHub secrets: `SEATGEEK_CLIENT_ID`, `TICKETMASTER_KEY`, `GEMINI_API_KEY`, `BLUESKY_HANDLE`, `BLUESKY_APP_PASSWORD` (an app password, not the account password), and `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET`, `REDDIT_USERNAME`, `REDDIT_PASSWORD` (a "script" app; the password grant needs a dedicated account without two-factor login). The what-if "Ask AI" button needs the Worker in [`worker/`](worker/README.md).
+GitHub secrets: `SEATGEEK_CLIENT_ID` (prices and booking), `GEMINI_API_KEY`, `BLUESKY_HANDLE`, `BLUESKY_APP_PASSWORD` (an app password, not the account password), and `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET`, `REDDIT_USERNAME`, `REDDIT_PASSWORD` (a "script" app; the password grant needs a dedicated account without two-factor login). The what-if "Ask AI" button needs the Worker in [`worker/`](worker/README.md).
 
 ## What I'd do next
 
