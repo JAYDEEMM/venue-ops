@@ -58,7 +58,7 @@ Recent shows
 - **The planner overwrites `data/briefs.json` daily.** The plan for a show must be saved on show day.
 - **Volume varies hugely**: a Chiefs game produces thousands of posts, mostly about football; a T-Mobile concert may produce a handful. The keyword pass keeps only venue-experience posts and caps them per show.
 - Gemini free tier: one labeling call per show (posts batched), plus one summary call per show. Owner's decision: no Gemini billing.
-- **Reddit post text never goes to Gemini.** The free tier lets Google use inputs to improve its models, and Reddit's API terms restrict passing users' content to third parties for AI use. So Reddit posts get keyword labels only; only Bluesky posts are sent to Gemini.
+- **Both sources' posts go to Gemini's free tier (owner's decision, risk accepted).** The free tier lets Google use inputs to improve its models, and Reddit's API terms restrict passing users' content to third parties for AI use. The owner chose this over keyword-only labels for Reddit. Only the post text needed for labeling is sent: no usernames.
 
 ## Approaches considered
 
@@ -77,8 +77,8 @@ Where it lives (designer's call, owner agreed): a third venue-ops page, since it
   3. Search terms per show (designer's call): one search per venue name or short name ("Arrowhead", "GEHA Field", "T-Mobile Center"), never the opponent alone, because "49ers" would pull national chatter. On Reddit, also read the show's game-day and post-game threads in r/KansasCityChiefs, found by date and title, and r/kansascity posts naming the artist. Venue mentions are rare there, but most of the talk is. The subreddits come from config.
   4. One owner per post (designer's call): posts are deduped by URL, and a post belongs to the latest show at that venue that started before it was posted. Back-to-back T-Mobile nights never count the same post twice.
   5. Keyword pass: keep posts and comments mentioning at least one operations word from a config list; cap at 150 per show.
-  6. Keyword labels (all posts): topic from the first matching operations word; tone from small complaint and praise word lists, else neutral. Reddit posts keep these labels. The page marks each source's labeling method ("Reddit: keyword labels · Bluesky: AI labels").
-  7. Gemini labels the Bluesky batch: for each post, topic (from the fixed list, or "not venue") and tone. The output is validated, and any unknown label becomes "Other venue"/"neutral". If Gemini fails, the Bluesky posts keep their keyword labels, and the page says "Labels: keyword fallback".
+  6. Keyword labels (all posts, as the fallback): topic from the first matching operations word; tone from small complaint and praise word lists, else neutral.
+  7. Gemini labels the whole batch, both sources: for each post, topic (from the fixed list, or "not venue") and tone. The output is validated, and any unknown label becomes "Other venue"/"neutral". If Gemini fails, the posts keep their keyword labels, and the page says "Labels: keyword fallback".
   8. Code counts per topic; Gemini writes a 2–3 sentence summary from the counts and the plan only, never post text, number-checked, with a template fallback.
   9. Writes `data/after.json`: shows with counts, labels, the plan and summary. No post text, no usernames.
 - **Links (designer's call):** Reddit links are trimmed to `reddit.com/comments/<post id>/_/<comment id>`, which carries no username or title. Bluesky URLs always contain the poster's handle, so Bluesky posts are counted but not linked. The page says so.
