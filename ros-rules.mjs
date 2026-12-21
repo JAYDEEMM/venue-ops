@@ -57,16 +57,25 @@ export function rowsFor(event, recs, result, config, venue) {
   return sortRows(rows);
 }
 
+const firstEnd = (first, config) => toMin(first.event.time) + duration(first.event, eventType(first.event, config), config);
+export const changeoverNeeded = (first, second, config) =>
+  !!(first.event.time && second.event.time && second.recs.lotsOpen) && toMin(second.recs.lotsOpen) < firstEnd(first, config);
+
+// First show of a two-show day: its final sweep becomes the handover, at the time the second sheet's re-sweep starts.
+export const handover = (rows) => sortRows(rows.map((r) => r.key === 'close'
+  ? { ...r, cue: 'Clear and re-sweep for the next show', rel: rows.find((x) => x.key === 'egress')?.rel ?? r.rel,
+    time: r.time ? addMinutes(r.time, (rows.find((x) => x.key === 'egress')?.rel ?? r.rel) - r.rel) : null, reason: 'two shows today' } : r));
+
 // Second show of the day: if its lots would open while the first show is still on, the lots never closed.
 export function changeover(first, second, rows, config) {
-  if (!first.event.time || !second.event.time || !second.recs.lotsOpen) return rows;
-  const firstEnd = toMin(first.event.time) + duration(first.event, eventType(first.event, config), config);
-  if (toMin(second.recs.lotsOpen) >= firstEnd) return rows;
+  if (!changeoverNeeded(first, second, config)) return rows;
+  const end = firstEnd(first, config);
   const start = toMin(second.event.time);
   const extra = (key, cue, rel) => placed({ key, rel, cue, owner: 'Gates and security', source: 'plan-added', reason: 'two shows today', locked: false, script: null }, second.event);
   return sortRows([
-    ...rows.map((r) => r.key === 'lots' ? { ...r, cue: 'Lots stay open from the earlier show' } : r),
-    extra('changeover-sweep', 'Clear and re-sweep', firstEnd - start),
+    ...rows.filter((r) => r.key !== 'parking-staff') // already in position from the earlier show
+      .map((r) => r.key === 'lots' ? { ...r, cue: 'Lots stay open from the earlier show' } : r),
+    extra('changeover-sweep', 'Clear and re-sweep', end - start),
     extra('changeover-doors', 'Doors reopen', rows.find((r) => r.key === 'gates').rel),
   ]);
 }

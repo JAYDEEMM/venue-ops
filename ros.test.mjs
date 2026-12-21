@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { scriptFacts, templateScripts, scriptPrompt, checkScripts, buildRunOfShow, POLICY } from './ros.mjs';
+import { scriptFacts, templateScripts, scriptPrompt, checkScripts, buildRunOfShow, safeRunOfShow, POLICY } from './ros.mjs';
 import { numbersOk } from './brief.mjs';
 import { recommend } from './recommend.mjs';
 
@@ -89,4 +89,23 @@ test('buildRunOfShow without a key uses templates and makes no calls', async () 
   assert.equal(calls, 0);
   assert.equal(out.shows[0].scriptSource, 'template');
   assert.ok(out.updated);
+});
+
+test('POLICY catches re-entry, backpacks, outside food and cameras', () => {
+  for (const t of ['You may not re-enter.', 'No backpacks.', 'No outside food or drink.', 'Professional cameras are not allowed.']) assert.ok(POLICY.test(t), t);
+  assert.ok(!POLICY.test('Please follow the posted venue policies.'));
+});
+
+test('buildRunOfShow marks the first show of a two-show day for the handover', async () => {
+  const out = await buildRunOfShow([tso2, tso1], { venues, config, today: '2026-12-21', key: '', model: 'm', pause: 0 });
+  assert.equal(out.shows[0].rows.find((r) => r.key === 'close').cue, 'Clear and re-sweep for the next show');
+});
+
+test('safeRunOfShow returns null instead of throwing', async () => {
+  const warn = console.warn; let warned = '';
+  console.warn = (m) => { warned = m; };
+  try {
+    assert.equal(await safeRunOfShow([{ ...game, slug: 'nowhere' }], { venues, config, today: '2026-12-21', key: '', model: 'm', pause: 0 }), null);
+  } finally { console.warn = warn; }
+  assert.match(warned, /^Run of show skipped:/);
 });

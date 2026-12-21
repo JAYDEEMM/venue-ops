@@ -54,3 +54,9 @@ test('forDepartment filters by owner and All keeps every row', () => {
   assert.deepEqual(forDepartment(base, 'Parking').map((r) => r.key), ['lots', 'egress']);
   assert.equal(forDepartment(base, 'All').length, 4);
 });
+
+test('timeLabel marks cues after midnight as the next day', () => {
+  assert.equal(timeLabel({ time: '00:45', offset: null, rel: 225 }, '21:00'), '12:45 AM (+1 day)');
+  assert.equal(timeLabel({ time: '23:30', offset: null, rel: 150 }, '21:00'), '11:30 PM');
+  assert.equal(timeLabel({ time: '06:30', offset: null, rel: -270 }, '11:00'), '6:30 AM');
+});

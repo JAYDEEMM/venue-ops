@@ -26,7 +26,9 @@ export function applyEdits(rows, edits = {}, start) {
   return { rows: sortRows(out), dropped };
 }
 
-export const timeLabel = (row) => row.time ? clock(row.time) : row.offset;
+// Past midnight a printed "12:45 AM" reads as morning, so say it is the next day.
+export const timeLabel = (row, start) => !row.time ? row.offset
+  : `${clock(row.time)}${start && row.rel > 0 && row.time < start ? ' (+1 day)' : ''}`;
 export const forDepartment = (rows, dept) => dept === 'All' ? rows : rows.filter((r) => r.owner === dept);
 export const pickVenue = (param, venues) => venues.some((v) => v.slug === param) ? param : venues[0].slug;
 
@@ -56,6 +58,7 @@ async function start() {
   const data = res.ok ? await res.json() : null;
   const params = new URLSearchParams(location.search);
   let slug = pickVenue(params.get('venue'), venues), showId = params.get('show'), dept = 'All', editing = null;
+  let focusAfter = null; // CSS selector to focus after render, so keyboard users keep their place
 
   if (data) $('updated').textContent = `Updated ${new Date(data.updated).toLocaleString('en-US', { timeZone: 'America/Chicago', dateStyle: 'medium', timeStyle: 'short' })} (Central)`;
 
@@ -69,14 +72,14 @@ async function start() {
     return h('form', { class: 'row-edit', onsubmit: (ev) => {
       ev.preventDefault();
       const f = new FormData(ev.target), c = { cue: f.get('cue').trim() || row.cue, note: f.get('note').trim() || null };
-      if (f.has('rel')) c.rel = Number(f.get('rel'));
+      if (f.has('rel') && f.get('rel') !== '') c.rel = Number(f.get('rel')); // empty means unchanged, not "at start"
       if (f.get('time')) c.rel = relFromTime(f.get('time'), show.time);
-      editing = null;
+      editing = null; focusAfter = `[data-edit="${row.key}"]`;
       save(show, { ...edits, changed: { ...edits.changed, [row.key]: c } });
     } }, row.locked ? h('span', { class: 'meta' }, `${timeLabel(row)} (set by the plan)`) : time,
       h('input', { name: 'cue', value: row.cue, 'aria-label': 'Cue' }),
       h('input', { name: 'note', value: row.note ?? '', placeholder: 'Note', 'aria-label': 'Note' }),
-      h('button', { type: 'submit' }, 'Save'), h('button', { type: 'button', onclick: () => { editing = null; render(); } }, 'Cancel'));
+      h('button', { type: 'submit' }, 'Save'), h('button', { type: 'button', onclick: () => { editing = null; focusAfter = `[data-edit="${row.key}"]`; render(); } }, 'Cancel'));
   }
 
   function table(show, rows, edits) {
@@ -85,28 +88,31 @@ async function start() {
       h('tbody', {}, rows.map((r) => editing === r.key
         ? h('tr', {}, h('td', { colspan: '5' }, editForm(show, r, edits)))
         : h('tr', { class: r.edited ? 'edited' : null },
-          h('td', { class: 'time' }, timeLabel(r), r.locked ? h('span', { class: 'lock', title: 'Set by the plan' }, ' •') : null),
+          h('td', { class: 'time' }, timeLabel(r, show.time), r.locked ? h('span', { class: 'lock', title: 'Set by the plan' }, ' •') : null),
           h('td', {}, r.cue, r.script && show.scripts[r.script]
-            ? h('details', {}, h('summary', {}, 'PA script ', h('span', { class: 'badge' }, show.scriptSource === 'ai' ? 'AI-written' : 'Template')), h('p', {}, show.scripts[r.script])) : null),
+            ? [h('details', {}, h('summary', {}, 'PA script ', h('span', { class: 'badge' }, show.scriptSource === 'ai' ? 'AI-written' : 'Template')), h('p', {}, show.scripts[r.script])),
+              h('p', { class: 'print-only script' }, `Script: ${show.scripts[r.script]}`)] : null),
           h('td', {}, r.owner),
           h('td', { class: 'meta' }, [r.note, r.reason, r.source === 'plan' ? 'from plan' : null, r.edited ? 'edited' : null].filter(Boolean).join(' · ')),
           h('td', { class: 'no-print' },
-            h('button', { type: 'button', onclick: () => { editing = r.key; render(); } }, 'Edit'),
-            r.locked ? null : h('button', { type: 'button', onclick: () => save(show, { ...edits, deleted: [...(edits.deleted ?? []), r.key] }) }, 'Delete'))))));
+            h('button', { type: 'button', 'data-edit': r.key, 'aria-label': `Edit ${r.cue}`, onclick: () => { editing = r.key; focusAfter = '.ros .row-edit input'; render(); } }, 'Edit'),
+            r.locked ? null : h('button', { type: 'button', 'aria-label': `Delete ${r.cue}`, onclick: () => { focusAfter = '.tabs [aria-pressed="true"]'; save(show, { ...edits, deleted: [...(edits.deleted ?? []), r.key] }); } }, 'Delete'))))));
   }
 
   function addForm(show, edits) {
-    return h('form', { class: 'row-edit no-print', onsubmit: (ev) => {
+    return h('form', { class: 'row-edit add-cue no-print', onsubmit: (ev) => {
       ev.preventDefault();
       const f = new FormData(ev.target), cue = f.get('cue').trim();
       if (!cue) return;
-      const rel = show.time ? relFromTime(f.get('time') || show.time, show.time) : Number(f.get('rel') || 0);
+      if (!show.time && f.get('rel') === '') return;
+      const rel = show.time ? relFromTime(f.get('time') || show.time, show.time) : Number(f.get('rel'));
+      focusAfter = '.add-cue input[name=cue]';
       const added = edits.added ?? [];
       const n = Math.max(0, ...added.map((a) => Number(a.key.split('-')[1]) || 0)) + 1;
       save(show, { ...edits, added: [...added, { key: `added-${n}`, rel, cue, owner: f.get('owner') }] });
     } }, h('strong', {}, 'Add cue '),
       show.time ? h('input', { type: 'time', name: 'time', 'aria-label': 'Time', required: true })
-        : h('input', { type: 'number', name: 'rel', step: '5', placeholder: 'min from start', 'aria-label': 'Minutes from start' }),
+        : h('input', { type: 'number', name: 'rel', step: '5', placeholder: 'min from start', 'aria-label': 'Minutes from start', required: true }),
       h('input', { name: 'cue', placeholder: 'Cue', 'aria-label': 'Cue', required: true }),
       h('select', { name: 'owner', 'aria-label': 'Owner' }, DEPARTMENTS.map((d) => h('option', {}, d))),
       h('button', { type: 'submit' }, 'Add'));
@@ -129,7 +135,7 @@ async function start() {
     const picker = h('select', { 'aria-label': 'Show', onchange: (ev) => { showId = ev.target.value; editing = null; history.replaceState(null, '', `?venue=${slug}&show=${encodeURIComponent(showId)}`); render(); } },
       mine.map((s) => h('option', { value: s.id, selected: s.id === show.id }, `${day(s.date)} · ${clock(s.time)} · ${s.title}`)));
     const tabs = h('div', { class: 'tabs no-print', role: 'group', 'aria-label': 'Department' }, ['All', ...DEPARTMENTS].map((d) =>
-      h('button', { type: 'button', 'aria-pressed': String(d === dept), onclick: () => { dept = d; render(); } }, d === 'All' ? 'All departments' : d)));
+      h('button', { type: 'button', 'aria-pressed': String(d === dept), onclick: () => { dept = d; focusAfter = '.tabs [aria-pressed="true"]'; render(); } }, d === 'All' ? 'All departments' : d)));
     const sheet = dept === 'All'
       ? [h('div', { class: 'screen-only' }, table(show, rows, edits)),
         ...DEPARTMENTS.map((d) => h('section', { class: 'print-only dept-page' }, h('h3', {}, d), table(show, forDepartment(rows, d), edits)))]
@@ -137,12 +143,14 @@ async function start() {
     $('rows').replaceChildren(...[
       h('div', { class: 'no-print controls' }, picker, ' ', h('button', { type: 'button', onclick: () => window.print() }, 'Print')),
       h('h3', { class: 'sheet-title' }, `Run of show · ${show.title} · ${day(show.date)} · ${show.time ? `starts ${clock(show.time)}` : 'start time TBA'}`),
+      h('p', { class: 'print-only meta' }, "Times marked • come from the show's plan. Other times are typical estimates; confirm before the show."),
       !show.time && h('p', { class: 'banner' }, 'Start time not set: times are shown as offsets from the start.'),
       dropped && h('p', { class: 'banner' }, `${dropped} of your edits no longer match the plan and were removed.`),
       tabs, ...sheet, addForm(show, edits),
       h('p', { class: 'meta no-print' }, hasEdits ? 'Edited in this browser · ' : 'No edits · times marked • are set by the plan · ',
-        hasEdits ? h('button', { type: 'button', onclick: () => { store.clear(show.key); render(); } }, 'Reset to plan') : null),
+        hasEdits ? h('button', { type: 'button', onclick: () => { store.clear(show.key); focusAfter = '.tabs [aria-pressed="true"]'; render(); } }, 'Reset to plan') : null),
     ].filter(Boolean));
+    if (focusAfter) { document.querySelector(focusAfter)?.focus(); focusAfter = null; }
   }
 
   $('venues').append(...venues.map((v) => h('button', { type: 'button', 'data-slug': v.slug, onclick: () => {

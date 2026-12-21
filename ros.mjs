@@ -4,9 +4,9 @@
 
 import { clock } from './recommend.mjs';
 import { geminiText, numbersOk } from './brief.mjs';
-import { rowsFor, changeover, showKey, eventType } from './ros-rules.mjs';
+import { rowsFor, changeover, changeoverNeeded, handover, showKey, eventType } from './ros-rules.mjs';
 
-export const POLICY = /\b(bags?|prohibited|re-?entry|smok\w*|vap\w*|weapons?)\b/i;
+export const POLICY = /\b(bags?|backpacks?|prohibited|re-?entry|re-?enter|smok\w*|vap\w*|weapons?|outside food|cameras?)\b/i;
 const AI_DAYS = 14;
 
 const label = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
@@ -68,7 +68,10 @@ export async function buildRunOfShow(out, { venues, config, today, key, model, f
     const venue = venues.find((v) => v.slug === e.slug);
     let rows = rowsFor(e, e.recs, e.result, config, venue);
     const earlier = shows.filter((s) => s.slug === e.slug && s.date === e.date).at(-1);
-    if (earlier) rows = changeover({ event: earlier.event }, { event: e, recs: e.recs }, rows, config);
+    if (earlier && changeoverNeeded({ event: earlier.event }, { event: e, recs: e.recs }, config)) {
+      rows = changeover({ event: earlier.event }, { event: e, recs: e.recs }, rows, config);
+      earlier.rows = handover(earlier.rows);
+    }
     const weather = e.input?.weather;
     const facts = scriptFacts(e, e.recs, weather), fallback = templateScripts(e, e.recs, weather);
     let result = { scripts: fallback, source: 'template' };
@@ -80,4 +83,9 @@ export async function buildRunOfShow(out, { venues, config, today, key, model, f
       type: eventType(e, config), rows, scripts: result.scripts, scriptSource: result.source });
   }
   return { updated: new Date().toISOString(), shows: shows.map(({ event, ...s }) => s) };
+}
+
+// The build must not lose briefs or plan archiving to a run-of-show bug: log it and keep yesterday's file.
+export async function safeRunOfShow(out, opts) {
+  try { return await buildRunOfShow(out, opts); } catch (err) { console.warn(`Run of show skipped: ${err.message}`); return null; }
 }

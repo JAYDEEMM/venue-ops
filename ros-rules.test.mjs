@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { DEPARTMENTS, eventType, addMinutes, rowsFor, sortRows, changeover, showKey } from './ros-rules.mjs';
+import { DEPARTMENTS, eventType, addMinutes, rowsFor, sortRows, changeover, changeoverNeeded, handover, showKey } from './ros-rules.mjs';
 import { recommend } from './recommend.mjs';
 
 const config = JSON.parse(readFileSync(new URL('./run-of-show.json', import.meta.url)));
@@ -100,4 +100,16 @@ test('showKey numbers same-title shows on one day', () => {
 test('every template number is marked as an assumption', () => {
   for (const d of Object.values(config.durations)) assert.equal(d.source, 'assumption');
   assert.equal(config.offsetsSource, 'assumption');
+});
+
+test('a two-show day gives both sheets matching orders', () => {
+  const first = plan(ev('tmobile', 'Trans-Siberian Orchestra', '15:00'));
+  const second = plan(ev('tmobile', 'Trans-Siberian Orchestra', '19:30'));
+  assert.equal(changeoverNeeded({ event: first.e }, { event: second.e, recs: second.recs }, config), true);
+  const firstRows = handover(rowsFor(first.e, first.recs, first.result, config, venue('tmobile')));
+  const secondRows = changeover({ event: first.e }, { event: second.e, recs: second.recs }, rowsFor(second.e, second.recs, second.result, config, venue('tmobile')), config);
+  const close = firstRows.find((x) => x.key === 'close');
+  assert.equal(close.cue, 'Clear and re-sweep for the next show');
+  assert.equal(close.time, secondRows.find((x) => x.key === 'changeover-sweep').time);
+  assert.ok(!secondRows.some((x) => x.key === 'parking-staff'));
 });
