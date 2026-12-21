@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>venue-ops · After the show</title>
+<meta name="description" content="What fans said about how recent Kansas City shows ran, by operations topic, next to that morning's plan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>After the show <small>What fans said about how it ran</small></h1>
+    <p id="updated"></p>
+    <a class="crosslink" href="index.html">← Show-night planner</a> <a class="crosslink" href="booking.html">Booking</a>
+  </div>
+  <nav id="venues" aria-label="Venue"></nav>
+</header>
+<main>
+  <section aria-labelledby="view-h">
+    <h2 id="view-h">Shows in the last 30 days</h2>
+    <div id="rows"></div>
+  </section>
+</main>
+<footer>
+  <p>Unofficial demo built on public data. Not affiliated with any artist, agent, team or venue. Counts from public Reddit and Bluesky posts;
+    post text and usernames are not stored. Topic labels may be AI-written.</p>
+</footer>
+<script type="module" src="after-page.mjs"></script>
+</body>
+</html>

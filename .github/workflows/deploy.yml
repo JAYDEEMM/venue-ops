@@ -58,6 +58,24 @@ jobs:
         if: steps.booking.outcome == 'failure'
         run: echo "::warning::booking.mjs failed; yesterday's booking data stays live. Check the 'Find booking opportunities' step."
 
+      - name: Read fan posts
+        id: after
+        if: github.event_name != 'push' # same as booking: scheduled and manual runs only
+        continue-on-error: true # a failed run keeps yesterday's after-show data live
+        run: node after.mjs
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USERNAME: ${{ secrets.REDDIT_USERNAME }}
+          REDDIT_PASSWORD: ${{ secrets.REDDIT_PASSWORD }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Warn if after-show failed
+        if: steps.after.outcome == 'failure'
+        run: echo "::warning::after.mjs failed; yesterday's after-show data stays live. Check the 'Read fan posts' step."
+
       - name: Save new data
         run: |
           git config user.name "github-actions[bot]"
@@ -71,12 +89,13 @@ jobs:
           sed -i "s/\.mjs'/.mjs?v=${GITHUB_SHA::7}'/g" *.mjs
           sed -i "s/app\.mjs\"/app.mjs?v=${GITHUB_SHA::7}\"/" index.html
           sed -i "s/booking-page\.mjs\"/booking-page.mjs?v=${GITHUB_SHA::7}\"/" booking.html
-          sed -i "s/style\.css\"/style.css?v=${GITHUB_SHA::7}\"/" index.html booking.html
+          sed -i "s/after-page\.mjs\"/after-page.mjs?v=${GITHUB_SHA::7}\"/" after.html
+          sed -i "s/style\.css\"/style.css?v=${GITHUB_SHA::7}\"/" index.html booking.html after.html
 
       - uses: actions/configure-pages@v6
       # Publish only the site files, not the build scripts, Worker or tests.
       - name: Collect site files
-        run: mkdir -p _site/data && cp index.html booking.html style.css app.mjs booking-page.mjs score.mjs recommend.mjs venues.json draw.json _site/ && cp data/briefs.json _site/data/ && { cp data/booking.json _site/data/ 2>/dev/null || true; }
+        run: mkdir -p _site/data && cp index.html booking.html after.html style.css app.mjs booking-page.mjs after-page.mjs score.mjs recommend.mjs venues.json draw.json _site/ && cp data/briefs.json _site/data/ && { cp data/booking.json _site/data/ 2>/dev/null || true; } && { cp data/after.json _site/data/ 2>/dev/null || true; }
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
