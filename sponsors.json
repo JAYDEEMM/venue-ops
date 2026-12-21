@@ -1,0 +1,64 @@
+{
+ "about": "Sample sponsors, fees and rates for the venue-ops sponsorship demo. None of these are real deals; every figure is an assumption.",
+ "assets": {
+  "led-ribbon": { "label": "LED ribbon board", "onBroadcast": true, "appliesTo": ["nfl", "stadium-concert", "concert", "arena-sports", "event"],
+   "reach": { "value": 0.9, "source": "assumption", "note": "Share of attendees who see the ribbon board at least once; it runs most of the show." },
+   "cpm": { "value": 12, "source": "assumption", "note": "In-venue digital signage, per thousand impressions." },
+   "broadcastCpm": { "value": 4, "source": "assumption", "note": "Incidental on-camera exposure, well below a bought TV spot." } },
+  "field-signage": { "label": "Field-level signage", "onBroadcast": true, "appliesTo": ["nfl"],
+   "reach": { "value": 0.95, "source": "assumption", "note": "Every seat faces the field." },
+   "cpm": { "value": 15, "source": "assumption", "note": "Premium static signage in the main sightline." },
+   "broadcastCpm": { "value": 6, "source": "assumption", "note": "Field boards are on camera for much of a telecast." } },
+  "pa-read": { "label": "PA read before the start", "onBroadcast": false, "appliesTo": ["nfl", "arena-sports"],
+   "reach": { "value": 0.7, "source": "assumption", "note": "Share of attendees in their seats for the pre-start read." },
+   "cpm": { "value": 8, "source": "assumption", "note": "Audio mention, per thousand listeners." } },
+  "concourse-booth": { "label": "Concourse booth", "onBroadcast": false, "appliesTo": ["nfl", "stadium-concert", "concert", "arena-sports", "event"],
+   "reach": { "value": 0.25, "source": "assumption", "note": "Share of attendees who pass the booth and engage." },
+   "cpm": { "value": 30, "source": "assumption", "note": "Face-to-face sampling is worth more per contact." } },
+  "run-of-show-mention": { "label": "Guest services welcome mention", "onBroadcast": false, "appliesTo": ["nfl", "stadium-concert", "concert", "arena-sports", "event"],
+   "reach": { "value": 0.5, "source": "assumption", "note": "Share of attendees who hear the doors-open greeting." },
+   "cpm": { "value": 5, "source": "assumption", "note": "Short spoken mention." } },
+  "naming-zone": { "label": "Named club or plaza", "onBroadcast": false, "appliesTo": ["nfl", "stadium-concert", "concert", "arena-sports", "event"],
+   "reach": { "value": 0.35, "source": "assumption", "note": "Share of attendees who use or pass the named area." },
+   "cpm": { "value": 20, "source": "assumption", "note": "Naming signage plus wayfinding mentions." } }
+ },
+ "fill": {
+  "arrowhead": {
+   "Low": { "value": 0.95, "source": "assumption", "note": "Chiefs home games sell out; the demand tier tracks game-day intensity, not crowd size." },
+   "Normal": { "value": 0.98, "source": "assumption", "note": "As above." },
+   "High": { "value": 1, "source": "assumption", "note": "As above." },
+   "Peak": { "value": 1, "source": "assumption", "note": "As above." } },
+  "tmobile": {
+   "Low": { "value": 0.55, "source": "assumption", "note": "Arena show with soft demand." },
+   "Normal": { "value": 0.75, "source": "assumption", "note": "Typical arena show." },
+   "High": { "value": 0.9, "source": "assumption", "note": "Strong demand." },
+   "Peak": { "value": 0.98, "source": "assumption", "note": "Sellout." } }
+ },
+ "viewers": {
+  "national-prime": { "value": 20000000, "source": "assumption", "note": "National prime-time NFL window, average viewers." },
+  "national-day": { "value": 17000000, "source": "assumption", "note": "National afternoon window." },
+  "regional": { "value": 6000000, "source": "assumption", "note": "Regional afternoon broadcast; only part of the country sees the game." }
+ },
+ "typicalShows": {
+  "arrowhead": { "value": 10, "source": "assumption", "note": "Home dates in a season: regular-season games plus preseason or playoffs." },
+  "tmobile": { "value": 120, "source": "assumption", "note": "Ticketed events a year at a busy arena with no NBA or NHL tenant." }
+ },
+ "sponsors": {
+  "arrowhead": [
+   { "id": "sample-bank", "name": "Sample Bank", "fee": { "value": 1200000, "source": "assumption", "note": "Sample fee for a mid-tier stadium partner." },
+    "assets": [{ "type": "led-ribbon", "perShow": 1 }, { "type": "pa-read", "perShow": 1 }, { "type": "concourse-booth", "perShow": 1 }] },
+   { "id": "sample-brewing", "name": "Sample Brewing", "fee": { "value": 800000, "source": "assumption", "note": "Sample fee." },
+    "assets": [{ "type": "field-signage", "perShow": 1 }, { "type": "concourse-booth", "perShow": 2 }] },
+   { "id": "sample-motors", "name": "Sample Motors", "fee": { "value": 500000, "source": "assumption", "note": "Sample fee." },
+    "assets": [{ "type": "naming-zone", "perShow": 1 }, { "type": "run-of-show-mention", "perShow": 1 }] }
+  ],
+  "tmobile": [
+   { "id": "sample-health", "name": "Sample Health", "fee": { "value": 450000, "source": "assumption", "note": "Sample fee for an arena partner." },
+    "assets": [{ "type": "led-ribbon", "perShow": 1 }, { "type": "pa-read", "perShow": 1 }] },
+   { "id": "sample-brewing", "name": "Sample Brewing", "fee": { "value": 300000, "source": "assumption", "note": "Sample fee." },
+    "assets": [{ "type": "concourse-booth", "perShow": 2 }] },
+   { "id": "sample-insurance", "name": "Sample Insurance", "fee": { "value": 250000, "source": "assumption", "note": "Sample fee." },
+    "assets": [{ "type": "naming-zone", "perShow": 1 }, { "type": "run-of-show-mention", "perShow": 1 }] }
+  ]
+ }
+}
