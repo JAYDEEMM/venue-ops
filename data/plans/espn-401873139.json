@@ -1,0 +1,24 @@
+{
+ "id": "espn-401873139",
+ "slug": "arrowhead",
+ "title": "New England Patriots at Kansas City Chiefs",
+ "venue": "GEHA Field at Arrowhead Stadium",
+ "date": "2026-12-21",
+ "time": "19:15",
+ "url": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
+ "result": {
+  "score": 41,
+  "tier": "Normal"
+ },
+ "recs": {
+  "staff": 2800,
+  "gatesOpen": "17:45",
+  "lotsOpen": "15:15",
+  "fnbLevel": "standard",
+  "fnbNotes": [],
+  "premiumOpen": true,
+  "sources": [
+   "assumption"
+  ]
+ }
+}
