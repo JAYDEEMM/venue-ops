@@ -1,0 +1,1522 @@
+{
+ "updated": "2026-12-21T23:10:44.065Z",
+ "partial": false,
+ "calls": 103,
+ "excludedKC": 18,
+ "calendarEnd": "2027-11-15",
+ "venues": [
+  {
+   "slug": "arrowhead",
+   "name": "GEHA Field at Arrowhead Stadium",
+   "books": "stadium"
+  },
+  {
+   "slug": "tmobile",
+   "name": "T-Mobile Center",
+   "books": "arena"
+  }
+ ],
+ "rows": [
+  {
+   "kind": "gap",
+   "artist": "The Red Clay Strays",
+   "url": "https://seatgeek.com/the-red-clay-strays-tickets/oklahoma-city-oklahoma-paycom-center-2027-09-16-7-pm/concert/18639122",
+   "from": {
+    "date": "2027-01-29",
+    "venue": "Enterprise Center",
+    "city": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6268,
+    "lon": -90.2026
+   },
+   "to": {
+    "date": "2027-01-31",
+    "venue": "CHI Health Center Omaha",
+    "city": "Omaha",
+    "state": "NE",
+    "lat": 41.2631,
+    "lon": -95.9292
+   },
+   "daysOff": 1,
+   "detourMi": 50,
+   "offer": [
+    {
+     "date": "2027-01-30",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    18096,
+    18203
+   ],
+   "pitch": "The Red Clay Strays has 1 day off between Saint Louis (Enterprise Center), Fri, Jan 29, 2027 and Omaha (CHI Health Center Omaha), Sun, Jan 31, 2027. Routing through Kansas City adds about 50 miles. T-Mobile Center can offer Sat, Jan 30, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "The Red Clay Strays",
+   "url": "https://seatgeek.com/the-red-clay-strays-tickets/oklahoma-city-oklahoma-paycom-center-2027-09-16-7-pm/concert/18639122",
+   "from": {
+    "date": "2027-01-31",
+    "venue": "CHI Health Center Omaha",
+    "city": "Omaha",
+    "state": "NE",
+    "lat": 41.2631,
+    "lon": -95.9292
+   },
+   "to": {
+    "date": "2027-02-04",
+    "venue": "Rocket Arena",
+    "city": "Cleveland",
+    "state": "OH",
+    "lat": 41.4971,
+    "lon": -81.6884
+   },
+   "daysOff": 3,
+   "detourMi": 126,
+   "offer": [
+    {
+     "date": "2027-02-01",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-02",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    18096,
+    18203
+   ],
+   "pitch": "The Red Clay Strays has 3 days off between Omaha (CHI Health Center Omaha), Sun, Jan 31, 2027 and Cleveland (Rocket Arena), Thu, Feb 4, 2027. Routing through Kansas City adds about 126 miles. T-Mobile Center can offer Mon, Feb 1, 2027, Tue, Feb 2, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Karan Aujla",
+   "url": "https://seatgeek.com/karan-aujla-tickets/dallas-texas-american-airlines-center-2027-02-03-8-pm/concert/18592287",
+   "from": {
+    "date": "2027-02-03",
+    "venue": "American Airlines Center",
+    "city": "Dallas",
+    "state": "TX",
+    "lat": 32.7904,
+    "lon": -96.8103
+   },
+   "to": {
+    "date": "2027-02-06",
+    "venue": "Capital One Arena",
+    "city": "Washington",
+    "state": "DC",
+    "lat": 38.8981,
+    "lon": -77.0209
+   },
+   "daysOff": 2,
+   "detourMi": 212,
+   "offer": [
+    {
+     "date": "2027-02-04",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-05",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    20000,
+    23500
+   ],
+   "pitch": "Karan Aujla has 2 days off between Dallas (American Airlines Center), Wed, Feb 3, 2027 and Washington (Capital One Arena), Sat, Feb 6, 2027. Routing through Kansas City adds about 212 miles. T-Mobile Center can offer Thu, Feb 4, 2027, Fri, Feb 5, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Gracie Abrams",
+   "url": "https://seatgeek.com/gracie-abrams-tickets/nashville-tennessee-bridgestone-arena-2027-02-15-8-pm/concert/18270546",
+   "from": {
+    "date": "2027-02-06",
+    "venue": "Moody Center ATX",
+    "city": "Austin",
+    "state": "TX",
+    "lat": 30.2805,
+    "lon": -97.7318
+   },
+   "to": {
+    "date": "2027-02-11",
+    "venue": "United Center",
+    "city": "Chicago",
+    "state": "IL",
+    "lat": 41.8806,
+    "lon": -87.674
+   },
+   "daysOff": 4,
+   "detourMi": 68,
+   "offer": [
+    {
+     "date": "2027-02-07",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-08",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-09",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-10",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    23500,
+    19891
+   ],
+   "pitch": "Gracie Abrams has 4 days off between Austin (Moody Center ATX), Sat, Feb 6, 2027 and Chicago (United Center), Thu, Feb 11, 2027. Routing through Kansas City adds about 68 miles. T-Mobile Center can offer Sun, Feb 7, 2027, Mon, Feb 8, 2027, Tue, Feb 9, 2027, Wed, Feb 10, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Toby Mac",
+   "url": "https://seatgeek.com/tobymac-tickets/nashville-tennessee-bridgestone-arena-2027-02-26-7-pm/concert/18542781",
+   "from": {
+    "date": "2027-02-13",
+    "venue": "Texas Trust CU Theatre",
+    "city": "Grand Prairie",
+    "state": "TX",
+    "lat": 32.767,
+    "lon": -96.9826
+   },
+   "to": {
+    "date": "2027-02-18",
+    "venue": "Nationwide Arena",
+    "city": "Columbus",
+    "state": "OH",
+    "lat": 39.9694,
+    "lon": -83.0064
+   },
+   "daysOff": 4,
+   "detourMi": 155,
+   "offer": [
+    {
+     "date": "2027-02-14",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-15",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-16",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-17",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891,
+    17839
+   ],
+   "pitch": "Toby Mac has 4 days off between Grand Prairie (Texas Trust CU Theatre), Sat, Feb 13, 2027 and Columbus (Nationwide Arena), Thu, Feb 18, 2027. Routing through Kansas City adds about 155 miles. T-Mobile Center can offer Sun, Feb 14, 2027, Mon, Feb 15, 2027, Tue, Feb 16, 2027, Wed, Feb 17, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Ricardo Arjona",
+   "url": "https://seatgeek.com/ricardo-arjona-tickets/nashville-tennessee-bridgestone-arena-2027-04-16-8-pm/concert/18999535",
+   "from": {
+    "date": "2027-02-26",
+    "venue": "Kia Forum",
+    "city": "Inglewood",
+    "state": "CA",
+    "lat": 33.95822,
+    "lon": -118.341965
+   },
+   "to": {
+    "date": "2027-03-02",
+    "venue": "Allstate Arena",
+    "city": "Rosemont",
+    "state": "IL",
+    "lat": 41.9576,
+    "lon": -87.8844
+   },
+   "daysOff": 3,
+   "detourMi": 27,
+   "offer": [
+    {
+     "date": "2027-02-27",
+     "status": "open"
+    },
+    {
+     "date": "2027-02-28",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-01",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891
+   ],
+   "pitch": "Ricardo Arjona has 3 days off between Inglewood (Kia Forum), Fri, Feb 26, 2027 and Rosemont (Allstate Arena), Tue, Mar 2, 2027. Routing through Kansas City adds about 27 miles. T-Mobile Center can offer Sat, Feb 27, 2027, Sun, Feb 28, 2027, Mon, Mar 1, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Toby Mac",
+   "url": "https://seatgeek.com/tobymac-tickets/nashville-tennessee-bridgestone-arena-2027-02-26-7-pm/concert/18542781",
+   "from": {
+    "date": "2027-03-13",
+    "venue": "United Supermarkets Arena",
+    "city": "Lubbock",
+    "state": "TX",
+    "lat": 33.5813,
+    "lon": -101.887
+   },
+   "to": {
+    "date": "2027-03-16",
+    "venue": "Denny Sanford Premier Center",
+    "city": "Sioux Falls",
+    "state": "SD",
+    "lat": 43.5635,
+    "lon": -96.747
+   },
+   "daysOff": 2,
+   "detourMi": 142,
+   "offer": [
+    {
+     "date": "2027-03-14",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891,
+    17839
+   ],
+   "pitch": "Toby Mac has 2 days off between Lubbock (United Supermarkets Arena), Sat, Mar 13, 2027 and Sioux Falls (Denny Sanford Premier Center), Tue, Mar 16, 2027. Routing through Kansas City adds about 142 miles. T-Mobile Center can offer Sun, Mar 14, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Boosie BadAzz",
+   "url": "https://seatgeek.com/boosie-badazz-tickets/milwaukee-wisconsin-fiserv-forum-2027-03-19-7-30-pm/concert/19044582",
+   "from": {
+    "date": "2027-03-14",
+    "venue": "American Airlines Center",
+    "city": "Dallas",
+    "state": "TX",
+    "lat": 32.7904,
+    "lon": -96.8103
+   },
+   "to": {
+    "date": "2027-03-19",
+    "venue": "Fiserv Forum",
+    "city": "Milwaukee",
+    "state": "WI",
+    "lat": 43.0417,
+    "lon": -87.9162
+   },
+   "daysOff": 4,
+   "detourMi": 37,
+   "offer": [
+    {
+     "date": "2027-03-16",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-17",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-18",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    20000,
+    17500,
+    19891
+   ],
+   "pitch": "Boosie BadAzz has 4 days off between Dallas (American Airlines Center), Sun, Mar 14, 2027 and Milwaukee (Fiserv Forum), Fri, Mar 19, 2027. Routing through Kansas City adds about 37 miles. T-Mobile Center can offer Tue, Mar 16, 2027, Wed, Mar 17, 2027, Thu, Mar 18, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "FEID",
+   "url": "https://seatgeek.com/feid-tickets/dallas-texas-american-airlines-center-2027-03-24-8-pm/concert/18746738",
+   "from": {
+    "date": "2027-03-19",
+    "venue": "United Center",
+    "city": "Chicago",
+    "state": "IL",
+    "lat": 41.8806,
+    "lon": -87.674
+   },
+   "to": {
+    "date": "2027-03-24",
+    "venue": "American Airlines Center",
+    "city": "Dallas",
+    "state": "TX",
+    "lat": 32.7904,
+    "lon": -96.8103
+   },
+   "daysOff": 4,
+   "detourMi": 61,
+   "offer": [
+    {
+     "date": "2027-03-20",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-21",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-22",
+     "status": "open"
+    },
+    {
+     "date": "2027-03-23",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    23500,
+    20000
+   ],
+   "pitch": "FEID has 4 days off between Chicago (United Center), Fri, Mar 19, 2027 and Dallas (American Airlines Center), Wed, Mar 24, 2027. Routing through Kansas City adds about 61 miles. T-Mobile Center can offer Sat, Mar 20, 2027, Sun, Mar 21, 2027, Mon, Mar 22, 2027, Tue, Mar 23, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Harry Styles",
+   "url": "https://seatgeek.com/harry-styles-tickets/arlington-texas-at-t-stadium-2027-04-17-7-45-pm/concert/18584160",
+   "regional": [
+    {
+     "date": "2027-04-09",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-04-10",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-04-14",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-04-16",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-04-17",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-05-28",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-05-29",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-05-31",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-06-04",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-06-05",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    }
+   ],
+   "offer": [
+    {
+     "date": "2027-04-11",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-04",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-18",
+     "status": "open"
+    }
+   ],
+   "note": null,
+   "slug": "arrowhead",
+   "sizes": [
+    80000,
+    61500
+   ],
+   "pitch": "Harry Styles plays Arlington (AT&T Stadium), Fri, Apr 9, 2027; Arlington (AT&T Stadium), Sat, Apr 10, 2027; Arlington (AT&T Stadium), Wed, Apr 14, 2027; Arlington (AT&T Stadium), Fri, Apr 16, 2027; Arlington (AT&T Stadium), Sat, Apr 17, 2027; Chicago (Soldier Field), Fri, May 28, 2027; Chicago (Soldier Field), Sat, May 29, 2027; Chicago (Soldier Field), Mon, May 31, 2027; Chicago (Soldier Field), Fri, Jun 4, 2027; Chicago (Soldier Field), Sat, Jun 5, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Sun, Apr 11, 2027, Sun, Apr 4, 2027, Sun, Apr 18, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "MercyMe",
+   "url": "https://seatgeek.com/mercyme-tickets/tulsa-oklahoma-bok-center-2027-04-22-7-pm/concert/18692271",
+   "from": {
+    "date": "2027-04-11",
+    "venue": "Freedom Hall Civic Center",
+    "city": "Johnson City",
+    "state": "TN",
+    "lat": 36.3247,
+    "lon": -82.3752
+   },
+   "to": {
+    "date": "2027-04-15",
+    "venue": "Texas Trust CU Theatre",
+    "city": "Grand Prairie",
+    "state": "TX",
+    "lat": 32.767,
+    "lon": -96.9826
+   },
+   "daysOff": 3,
+   "detourMi": 285,
+   "offer": [
+    {
+     "date": "2027-04-12",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-13",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-14",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    17839
+   ],
+   "pitch": "MercyMe has 3 days off between Johnson City (Freedom Hall Civic Center), Sun, Apr 11, 2027 and Grand Prairie (Texas Trust CU Theatre), Thu, Apr 15, 2027. Routing through Kansas City adds about 285 miles. T-Mobile Center can offer Mon, Apr 12, 2027, Tue, Apr 13, 2027, Wed, Apr 14, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Alex Warren",
+   "url": "https://seatgeek.com/alex-warren-tickets/north-little-rock-arkansas-simmons-bank-arena-2027-04-06-7-30-pm/concert/18773519",
+   "from": {
+    "date": "2027-04-18",
+    "venue": "Enterprise Center",
+    "city": "Saint Louis",
+    "state": "MO",
+    "lat": 38.6268,
+    "lon": -90.2026
+   },
+   "to": {
+    "date": "2027-04-20",
+    "venue": "Casey's Center",
+    "city": "Des Moines",
+    "state": "IA",
+    "lat": 41.5927,
+    "lon": -93.6211
+   },
+   "daysOff": 1,
+   "detourMi": 144,
+   "offer": [
+    {
+     "date": "2027-04-19",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    18203,
+    18000,
+    18096
+   ],
+   "pitch": "Alex Warren has 1 day off between Saint Louis (Enterprise Center), Sun, Apr 18, 2027 and Des Moines (Casey's Center), Tue, Apr 20, 2027. Routing through Kansas City adds about 144 miles. T-Mobile Center can offer Mon, Apr 19, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "For King & Country",
+   "url": "https://seatgeek.com/for-king-country-tickets/oklahoma-city-oklahoma-paycom-center-2027-05-15-7-pm/concert/19052113",
+   "from": {
+    "date": "2027-04-19",
+    "venue": "Scotiabank Saddledome",
+    "city": "Calgary",
+    "state": "AB",
+    "lat": 51.0382,
+    "lon": -114.051
+   },
+   "to": {
+    "date": "2027-04-22",
+    "venue": "Casey's Center",
+    "city": "Des Moines",
+    "state": "IA",
+    "lat": 41.5927,
+    "lon": -93.6211
+   },
+   "daysOff": 2,
+   "detourMi": 264,
+   "offer": [
+    {
+     "date": "2027-04-20",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-21",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    18203
+   ],
+   "pitch": "For King & Country has 2 days off between Calgary (Scotiabank Saddledome), Mon, Apr 19, 2027 and Des Moines (Casey's Center), Thu, Apr 22, 2027. Routing through Kansas City adds about 264 miles. T-Mobile Center can offer Tue, Apr 20, 2027, Wed, Apr 21, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "For King & Country",
+   "url": "https://seatgeek.com/for-king-country-tickets/oklahoma-city-oklahoma-paycom-center-2027-05-15-7-pm/concert/19052113",
+   "from": {
+    "date": "2027-04-25",
+    "venue": "Baxter Arena",
+    "city": "Omaha",
+    "state": "NE",
+    "lat": 41.2362,
+    "lon": -96.0129
+   },
+   "to": {
+    "date": "2027-04-29",
+    "venue": "MVP Arena",
+    "city": "Albany",
+    "state": "NY",
+    "lat": 42.6482,
+    "lon": -73.7538
+   },
+   "daysOff": 3,
+   "detourMi": 133,
+   "offer": [
+    {
+     "date": "2027-04-27",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-28",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    18203
+   ],
+   "pitch": "For King & Country has 3 days off between Omaha (Baxter Arena), Sun, Apr 25, 2027 and Albany (MVP Arena), Thu, Apr 29, 2027. Routing through Kansas City adds about 133 miles. T-Mobile Center can offer Tue, Apr 27, 2027, Wed, Apr 28, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Calvin Harris",
+   "url": "https://seatgeek.com/calvin-harris-tickets/chicago-illinois-united-center-2027-05-02-7-30-pm/concert/18701999",
+   "from": {
+    "date": "2027-04-26",
+    "venue": "Moody Center ATX",
+    "city": "Austin",
+    "state": "TX",
+    "lat": 30.2805,
+    "lon": -97.7318
+   },
+   "to": {
+    "date": "2027-04-29",
+    "venue": "Grand Casino Arena",
+    "city": "Saint Paul",
+    "state": "MN",
+    "lat": 44.9449,
+    "lon": -93.10115
+   },
+   "daysOff": 2,
+   "detourMi": 2,
+   "offer": [
+    {
+     "date": "2027-04-27",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-28",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    23500
+   ],
+   "pitch": "Calvin Harris has 2 days off between Austin (Moody Center ATX), Mon, Apr 26, 2027 and Saint Paul (Grand Casino Arena), Thu, Apr 29, 2027. Kansas City is on the way. T-Mobile Center can offer Tue, Apr 27, 2027, Wed, Apr 28, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Zach Bryan",
+   "url": "https://seatgeek.com/zach-bryan-tickets/minneapolis-minnesota-u-s-bank-stadium-2027-04-28-7-pm/concert/18686652",
+   "regional": [
+    {
+     "date": "2027-04-28",
+     "venue": "U.S. Bank Stadium",
+     "city": "Minneapolis",
+     "state": "MN",
+     "lat": 44.9751,
+     "lon": -93.2582
+    },
+    {
+     "date": "2027-05-01",
+     "venue": "Lucas Oil Stadium",
+     "city": "Indianapolis",
+     "state": "IN",
+     "lat": 39.76,
+     "lon": -86.16
+    },
+    {
+     "date": "2027-05-07",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-05-08",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-05-22",
+     "venue": "New Nissan Stadium",
+     "city": "Nashville",
+     "state": "TN",
+     "lat": 36.16772,
+     "lon": -86.76806
+    }
+   ],
+   "offer": [
+    {
+     "date": "2027-04-30",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-25",
+     "status": "open"
+    },
+    {
+     "date": "2027-04-24",
+     "status": "open"
+    }
+   ],
+   "note": null,
+   "slug": "arrowhead",
+   "sizes": [
+    66655,
+    61500
+   ],
+   "pitch": "Zach Bryan plays Minneapolis (U.S. Bank Stadium), Wed, Apr 28, 2027; Indianapolis (Lucas Oil Stadium), Sat, May 1, 2027; Chicago (Soldier Field), Fri, May 7, 2027; Chicago (Soldier Field), Sat, May 8, 2027; Nashville (New Nissan Stadium), Sat, May 22, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Fri, Apr 30, 2027, Sun, Apr 25, 2027, Sat, Apr 24, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Third Day",
+   "url": "https://seatgeek.com/third-day-tickets/wichita-kansas-intrust-bank-arena-2027-04-23-7-pm/concert/18416020",
+   "from": {
+    "date": "2027-05-02",
+    "venue": "Ford Idaho Center",
+    "city": "Nampa",
+    "state": "ID",
+    "lat": 43.6081,
+    "lon": -116.509
+   },
+   "to": {
+    "date": "2027-05-06",
+    "venue": "Cape Girardeau",
+    "city": "Cape Girardeau",
+    "state": "MO",
+    "lat": 37.3063,
+    "lon": -89.5223
+   },
+   "daysOff": 3,
+   "detourMi": 0,
+   "offer": [
+    {
+     "date": "2027-05-03",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-04",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-05",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    15004
+   ],
+   "pitch": "Third Day has 3 days off between Nampa (Ford Idaho Center), Sun, May 2, 2027 and Cape Girardeau (Cape Girardeau), Thu, May 6, 2027. Kansas City is on the way. T-Mobile Center can offer Mon, May 3, 2027, Tue, May 4, 2027, Wed, May 5, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Calvin Harris",
+   "url": "https://seatgeek.com/calvin-harris-tickets/chicago-illinois-united-center-2027-05-02-7-30-pm/concert/18701999",
+   "from": {
+    "date": "2027-05-02",
+    "venue": "United Center",
+    "city": "Chicago",
+    "state": "IL",
+    "lat": 41.8806,
+    "lon": -87.674
+   },
+   "to": {
+    "date": "2027-05-05",
+    "venue": "Delta Center",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "lat": 40.7676,
+    "lon": -111.901
+   },
+   "daysOff": 2,
+   "detourMi": 79,
+   "offer": [
+    {
+     "date": "2027-05-03",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-04",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    23500
+   ],
+   "pitch": "Calvin Harris has 2 days off between Chicago (United Center), Sun, May 2, 2027 and Salt Lake City (Delta Center), Wed, May 5, 2027. Routing through Kansas City adds about 79 miles. T-Mobile Center can offer Mon, May 3, 2027, Tue, May 4, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "A Perfect Circle",
+   "url": "https://seatgeek.com/a-perfect-circle-tickets/nashville-tennessee-bridgestone-arena-2027-05-15-8-pm/concert/18632533",
+   "from": {
+    "date": "2027-05-08",
+    "venue": "Texas Trust CU Theatre",
+    "city": "Grand Prairie",
+    "state": "TX",
+    "lat": 32.767,
+    "lon": -96.9826
+   },
+   "to": {
+    "date": "2027-05-13",
+    "venue": "Historic Crew Stadium",
+    "city": "Columbus",
+    "state": "OH",
+    "lat": 40.009,
+    "lon": -82.9912
+   },
+   "daysOff": 4,
+   "detourMi": 154,
+   "offer": [
+    {
+     "date": "2027-05-09",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-10",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-11",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-12",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891
+   ],
+   "pitch": "A Perfect Circle has 4 days off between Grand Prairie (Texas Trust CU Theatre), Sat, May 8, 2027 and Columbus (Historic Crew Stadium), Thu, May 13, 2027. Routing through Kansas City adds about 154 miles. T-Mobile Center can offer Sun, May 9, 2027, Mon, May 10, 2027, Tue, May 11, 2027, Wed, May 12, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "A Perfect Circle",
+   "url": "https://seatgeek.com/a-perfect-circle-tickets/nashville-tennessee-bridgestone-arena-2027-05-15-8-pm/concert/18632533",
+   "from": {
+    "date": "2027-05-23",
+    "venue": "Mystic Lake Amphitheater",
+    "city": "Shakopee",
+    "state": "MN",
+    "lat": 44.7907,
+    "lon": -93.4741
+   },
+   "to": {
+    "date": "2027-05-27",
+    "venue": "Red Rocks Amphitheatre",
+    "city": "Morrison",
+    "state": "CO",
+    "lat": 39.6655,
+    "lon": -105.205
+   },
+   "daysOff": 3,
+   "detourMi": 270,
+   "offer": [
+    {
+     "date": "2027-05-24",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-25",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-26",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891
+   ],
+   "pitch": "A Perfect Circle has 3 days off between Shakopee (Mystic Lake Amphitheater), Sun, May 23, 2027 and Morrison (Red Rocks Amphitheatre), Thu, May 27, 2027. Routing through Kansas City adds about 270 miles. T-Mobile Center can offer Mon, May 24, 2027, Tue, May 25, 2027, Wed, May 26, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Stray Kids",
+   "url": "https://seatgeek.com/stray-kids-tickets/arlington-texas-at-t-stadium-2027-06-03-7-30-pm/concert/18633460",
+   "regional": [
+    {
+     "date": "2027-06-03",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-06-18",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-06-19",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    }
+   ],
+   "offer": [
+    {
+     "date": "2027-06-04",
+     "status": "open"
+    },
+    {
+     "date": "2027-06-06",
+     "status": "open"
+    },
+    {
+     "date": "2027-05-30",
+     "status": "open"
+    }
+   ],
+   "note": null,
+   "slug": "arrowhead",
+   "sizes": [
+    80000,
+    61500
+   ],
+   "pitch": "Stray Kids plays Arlington (AT&T Stadium), Thu, Jun 3, 2027; Chicago (Soldier Field), Fri, Jun 18, 2027; Chicago (Soldier Field), Sat, Jun 19, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Fri, Jun 4, 2027, Sun, Jun 6, 2027, Sun, May 30, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Slayyyter",
+   "url": "https://seatgeek.com/slayyyter-tickets/dallas-texas-american-airlines-center-2027-07-25-8-pm/concert/19007353",
+   "from": {
+    "date": "2027-07-05",
+    "venue": "The Armory - Minneapolis",
+    "city": "Minneapolis",
+    "state": "MN",
+    "lat": 44.9749,
+    "lon": -93.2638
+   },
+   "to": {
+    "date": "2027-07-07",
+    "venue": "Ball Arena",
+    "city": "Denver",
+    "state": "CO",
+    "lat": 39.7487,
+    "lon": -105.008
+   },
+   "daysOff": 1,
+   "detourMi": 271,
+   "offer": [
+    {
+     "date": "2027-07-06",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    23500,
+    20000
+   ],
+   "pitch": "Slayyyter has 1 day off between Minneapolis (The Armory - Minneapolis), Mon, Jul 5, 2027 and Denver (Ball Arena), Wed, Jul 7, 2027. Routing through Kansas City adds about 271 miles. T-Mobile Center can offer Tue, Jul 6, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Chris Tomlin",
+   "url": "https://seatgeek.com/chris-tomlin-tickets/nashville-tennessee-bridgestone-arena-2027-03-26-7-pm/concert/18159218",
+   "from": {
+    "date": "2027-07-14",
+    "venue": "Truist Park",
+    "city": "Atlanta",
+    "state": "GA",
+    "lat": 33.8899,
+    "lon": -84.4686
+   },
+   "to": {
+    "date": "2027-07-16",
+    "venue": "Gaylord Family Oklahoma Memorial Stadium",
+    "city": "Norman",
+    "state": "OK",
+    "lat": 35.2059,
+    "lon": -97.4423
+   },
+   "daysOff": 1,
+   "detourMi": 235,
+   "offer": [
+    {
+     "date": "2027-07-15",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891
+   ],
+   "pitch": "Chris Tomlin has 1 day off between Atlanta (Truist Park), Wed, Jul 14, 2027 and Norman (Gaylord Family Oklahoma Memorial Stadium), Fri, Jul 16, 2027. Routing through Kansas City adds about 235 miles. T-Mobile Center can offer Thu, Jul 15, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Chris Tomlin",
+   "url": "https://seatgeek.com/chris-tomlin-tickets/nashville-tennessee-bridgestone-arena-2027-03-26-7-pm/concert/18159218",
+   "from": {
+    "date": "2027-07-16",
+    "venue": "Gaylord Family Oklahoma Memorial Stadium",
+    "city": "Norman",
+    "state": "OK",
+    "lat": 35.2059,
+    "lon": -97.4423
+   },
+   "to": {
+    "date": "2027-07-18",
+    "venue": "MidAmerican Energy Field at Jack Trice Stadium",
+    "city": "Ames",
+    "state": "IA",
+    "lat": 42.015,
+    "lon": -93.6358
+   },
+   "daysOff": 1,
+   "detourMi": 6,
+   "offer": [
+    {
+     "date": "2027-07-17",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891
+   ],
+   "pitch": "Chris Tomlin has 1 day off between Norman (Gaylord Family Oklahoma Memorial Stadium), Fri, Jul 16, 2027 and Ames (MidAmerican Energy Field at Jack Trice Stadium), Sun, Jul 18, 2027. Kansas City is on the way. T-Mobile Center can offer Sat, Jul 17, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Bon Jovi",
+   "url": "https://seatgeek.com/bon-jovi-tickets/nashville-tennessee-nissan-stadium-1-titans-way-2027-07-31-6-30-pm/concert/18995590",
+   "regional": [
+    {
+     "date": "2027-07-21",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-07-31",
+     "venue": "New Nissan Stadium",
+     "city": "Nashville",
+     "state": "TN",
+     "lat": 36.16772,
+     "lon": -86.76806
+    },
+    {
+     "date": "2027-10-02",
+     "venue": "Notre Dame Stadium",
+     "city": "Notre Dame",
+     "state": "IN",
+     "lat": 41.6971,
+     "lon": -86.2326
+    }
+   ],
+   "offer": [
+    {
+     "date": "2027-07-23",
+     "status": "open"
+    },
+    {
+     "date": "2027-07-18",
+     "status": "open"
+    },
+    {
+     "date": "2027-07-25",
+     "status": "open"
+    }
+   ],
+   "note": null,
+   "slug": "arrowhead",
+   "sizes": [
+    61500,
+    69143
+   ],
+   "pitch": "Bon Jovi plays Chicago (Soldier Field), Wed, Jul 21, 2027; Nashville (New Nissan Stadium), Sat, Jul 31, 2027; Notre Dame (Notre Dame Stadium), Sat, Oct 2, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Fri, Jul 23, 2027, Sun, Jul 18, 2027, Sun, Jul 25, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Slayyyter",
+   "url": "https://seatgeek.com/slayyyter-tickets/dallas-texas-american-airlines-center-2027-07-25-8-pm/concert/19007353",
+   "from": {
+    "date": "2027-07-27",
+    "venue": "Moody Center ATX",
+    "city": "Austin",
+    "state": "TX",
+    "lat": 30.2805,
+    "lon": -97.7318
+   },
+   "to": {
+    "date": "2027-07-29",
+    "venue": "Chaifetz Arena",
+    "city": "St. Louis",
+    "state": "MO",
+    "lat": 38.6325,
+    "lon": -90.2279
+   },
+   "daysOff": 1,
+   "detourMi": 154,
+   "offer": [
+    {
+     "date": "2027-07-28",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    23500,
+    20000
+   ],
+   "pitch": "Slayyyter has 1 day off between Austin (Moody Center ATX), Tue, Jul 27, 2027 and St. Louis (Chaifetz Arena), Thu, Jul 29, 2027. Routing through Kansas City adds about 154 miles. T-Mobile Center can offer Wed, Jul 28, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Slipknot",
+   "url": "https://seatgeek.com/slipknot-tickets/chicago-illinois-soldier-field-2027-07-25-6-30-pm/concert/18626573",
+   "regional": [
+    {
+     "date": "2027-07-25",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-08-03",
+     "venue": "FirstBank Stadium",
+     "city": "Nashville",
+     "state": "TN",
+     "lat": 36.1437,
+     "lon": -86.8091
+    }
+   ],
+   "offer": [
+    {
+     "date": "2027-07-30",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-01",
+     "status": "open"
+    },
+    {
+     "date": "2027-07-17",
+     "status": "open"
+    }
+   ],
+   "note": null,
+   "slug": "arrowhead",
+   "sizes": [
+    61500
+   ],
+   "pitch": "Slipknot plays Chicago (Soldier Field), Sun, Jul 25, 2027; Nashville (FirstBank Stadium), Tue, Aug 3, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Fri, Jul 30, 2027, Sun, Aug 1, 2027, Sat, Jul 17, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "Billy Strings",
+   "url": "https://seatgeek.com/billy-strings-tickets/nashville-tennessee-bridgestone-arena-2027-02-20-7-30-pm/concert/18540094",
+   "from": {
+    "date": "2027-08-01",
+    "venue": "Roaming Hills",
+    "city": "St. Charles",
+    "state": "IA",
+    "lat": 41.293724,
+    "lon": -93.786
+   },
+   "to": {
+    "date": "2027-08-05",
+    "venue": "Big Sky Events Arena",
+    "city": "Gallatin Gateway",
+    "state": "MT",
+    "lat": 45.2618,
+    "lon": -111.308
+   },
+   "daysOff": 3,
+   "detourMi": 190,
+   "offer": [
+    {
+     "date": "2027-08-02",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-03",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-04",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    19891
+   ],
+   "pitch": "Billy Strings has 3 days off between St. Charles (Roaming Hills), Sun, Aug 1, 2027 and Gallatin Gateway (Big Sky Events Arena), Thu, Aug 5, 2027. Routing through Kansas City adds about 190 miles. T-Mobile Center can offer Mon, Aug 2, 2027, Tue, Aug 3, 2027, Wed, Aug 4, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Morgan Wallen",
+   "url": "https://seatgeek.com/morgan-wallen-tickets/nashville-tennessee-nissan-stadium-1-titans-way-2027-08-27-3-30-am/concert/18755095",
+   "regional": [
+    {
+     "date": "2027-08-13",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-08-14",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    },
+    {
+     "date": "2027-08-27",
+     "venue": "New Nissan Stadium",
+     "city": "Nashville",
+     "state": "TN",
+     "lat": 36.16772,
+     "lon": -86.76806
+    },
+    {
+     "date": "2027-08-28",
+     "venue": "New Nissan Stadium",
+     "city": "Nashville",
+     "state": "TN",
+     "lat": 36.16772,
+     "lon": -86.76806
+    }
+   ],
+   "offer": [
+    {
+     "date": "2027-08-15",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-08",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-20",
+     "status": "open"
+    }
+   ],
+   "note": null,
+   "slug": "arrowhead",
+   "sizes": [
+    80000
+   ],
+   "pitch": "Morgan Wallen plays Arlington (AT&T Stadium), Fri, Aug 13, 2027; Arlington (AT&T Stadium), Sat, Aug 14, 2027; Nashville (New Nissan Stadium), Fri, Aug 27, 2027; Nashville (New Nissan Stadium), Sat, Aug 28, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Sun, Aug 15, 2027, Sun, Aug 8, 2027, Fri, Aug 20, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "U2",
+   "url": "https://seatgeek.com/u2-tickets/arlington-texas-at-t-stadium-2027-09-27-7-30-pm/concert/18744739",
+   "regional": [
+    {
+     "date": "2027-09-03",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-09-04",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "lat": 41.8623,
+     "lon": -87.6159
+    },
+    {
+     "date": "2027-09-27",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    }
+   ],
+   "offer": [
+    {
+     "date": "2027-08-29",
+     "status": "open"
+    },
+    {
+     "date": "2027-08-27",
+     "status": "open"
+    }
+   ],
+   "note": null,
+   "slug": "arrowhead",
+   "sizes": [
+    61500,
+    80000
+   ],
+   "pitch": "U2 plays Chicago (Soldier Field), Fri, Sep 3, 2027; Chicago (Soldier Field), Sat, Sep 4, 2027; Arlington (AT&T Stadium), Mon, Sep 27, 2027 with no Kansas City date. GEHA Field at Arrowhead Stadium can offer Sun, Aug 29, 2027, Fri, Aug 27, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "The Red Clay Strays",
+   "url": "https://seatgeek.com/the-red-clay-strays-tickets/oklahoma-city-oklahoma-paycom-center-2027-09-16-7-pm/concert/18639122",
+   "from": {
+    "date": "2027-09-09",
+    "venue": "Walmart AMP",
+    "city": "Rogers",
+    "state": "AR",
+    "lat": 36.3027,
+    "lon": -94.1837
+   },
+   "to": {
+    "date": "2027-09-11",
+    "venue": "Orion Amphitheater",
+    "city": "Huntsville",
+    "state": "AL",
+    "lat": 34.7343,
+    "lon": -86.668
+   },
+   "daysOff": 1,
+   "detourMi": 289,
+   "offer": [
+    {
+     "date": "2027-09-10",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    18096,
+    18203
+   ],
+   "pitch": "The Red Clay Strays has 1 day off between Rogers (Walmart AMP), Thu, Sep 9, 2027 and Huntsville (Orion Amphitheater), Sat, Sep 11, 2027. Routing through Kansas City adds about 289 miles. T-Mobile Center can offer Fri, Sep 10, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "gap",
+   "artist": "The Red Clay Strays",
+   "url": "https://seatgeek.com/the-red-clay-strays-tickets/oklahoma-city-oklahoma-paycom-center-2027-09-16-7-pm/concert/18639122",
+   "from": {
+    "date": "2027-09-12",
+    "venue": "Orion Amphitheater",
+    "city": "Huntsville",
+    "state": "AL",
+    "lat": 34.7343,
+    "lon": -86.668
+   },
+   "to": {
+    "date": "2027-09-16",
+    "venue": "Paycom Center",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "lat": 35.4634,
+    "lon": -97.5151
+   },
+   "daysOff": 3,
+   "detourMi": 214,
+   "offer": [
+    {
+     "date": "2027-09-13",
+     "status": "open"
+    },
+    {
+     "date": "2027-09-14",
+     "status": "open"
+    },
+    {
+     "date": "2027-09-15",
+     "status": "open"
+    }
+   ],
+   "slug": "tmobile",
+   "sizes": [
+    18096,
+    18203
+   ],
+   "pitch": "The Red Clay Strays has 3 days off between Huntsville (Orion Amphitheater), Sun, Sep 12, 2027 and Oklahoma City (Paycom Center), Thu, Sep 16, 2027. Routing through Kansas City adds about 214 miles. T-Mobile Center can offer Mon, Sep 13, 2027, Tue, Sep 14, 2027, Wed, Sep 15, 2027.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Crash Test Dummies",
+   "url": "https://seatgeek.com/crash-test-dummies-tickets/minneapolis-minnesota-u-s-bank-stadium-2027-12-31-7-pm/concert/19049825",
+   "regional": [
+    {
+     "date": "2027-12-31",
+     "venue": "U.S. Bank Stadium",
+     "city": "Minneapolis",
+     "state": "MN",
+     "lat": 44.9751,
+     "lon": -93.2582
+    }
+   ],
+   "offer": [],
+   "note": "Nearby weekends fall in football season (Sept–Jan); consider a spring or summer date",
+   "slug": "arrowhead",
+   "sizes": [
+    66655
+   ],
+   "pitch": "Crash Test Dummies plays Minneapolis (U.S. Bank Stadium), Fri, Dec 31, 2027 with no Kansas City date. Nearby weekends fall in football season (Sept–Jan); consider a spring or summer date.",
+   "pitchSource": "template"
+  },
+  {
+   "kind": "stadium",
+   "artist": "Test Performer",
+   "url": "https://seatgeek.com/test-performer-tickets/arlington-texas-at-t-stadium-2028-01-01-12-pm/concert/19102875",
+   "regional": [
+    {
+     "date": "2028-01-01",
+     "venue": "AT&T Stadium",
+     "city": "Arlington",
+     "state": "TX",
+     "lat": 32.7482,
+     "lon": -97.0922
+    }
+   ],
+   "offer": [],
+   "note": "Nearby weekends fall in football season (Sept–Jan); consider a spring or summer date",
+   "slug": "arrowhead",
+   "sizes": [
+    80000
+   ],
+   "pitch": "Test Performer plays Arlington (AT&T Stadium), Sat, Jan 1, 2028 with no Kansas City date. Nearby weekends fall in football season (Sept–Jan); consider a spring or summer date.",
+   "pitchSource": "template"
+  }
+ ]
+}
