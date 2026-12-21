@@ -100,3 +100,15 @@
   .ros details { display: none; }
   .ros tr.edited td { background: none; }
 }
+
+/* Sponsorship page */
+.sponsor { margin: 1rem 0; }
+.sponsor h2 { margin: 0 0 .25rem; font-size: 1.15rem; }
+.sponsor .kpis { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: .25rem 0; }
+.sponsor .note { font-style: normal; }
+.heard.sp td:nth-child(n+2), .heard.sp th:nth-child(n+2) { text-align: right; padding-right: .5rem; font-variant-numeric: tabular-nums; }
+.sp-asset { display: inline-flex; align-items: center; gap: 4px; }
+.sp-edit input[type=number] { width: 7ch; }
+.sp-edit input[name=fee] { width: 12ch; }
+.how ul { padding-left: 1.2rem; }
+@media (max-width: 600px) { .heard.sp { font-size: .85rem; } .heard.sp th, .heard.sp td { padding-right: .3rem; } .heard.sp :is(th, td):is(:nth-child(2), :nth-child(3)) { display: none; } }
