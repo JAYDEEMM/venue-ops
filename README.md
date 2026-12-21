@@ -35,7 +35,7 @@ Every row shows the room sizes the tour plays, so you can judge fit, plus a pitc
 1. It reads [`regional-venues.json`](regional-venues.json), a list of 15 arenas and 8 stadiums within 500 miles, each with its capacity and a source. It finds the acts booked at those venues.
 2. It pulls each act's full tour from the Ticketmaster Discovery API.
 
-The job stops at 2,000 Ticketmaster calls a run, leaving room in the free 5,000-a-day limit for other projects. One limit: tours not sold on Ticketmaster don't appear.
+The job runs once a day (not on every push) and stops at 2,000 Ticketmaster calls, leaving room in the free 5,000-a-day limit for other projects. One limit: tours not sold on Ticketmaster don't appear.
 
 ## How it works
 
@@ -80,7 +80,7 @@ Staffing levels, lot and gate opening times, F&B levels and premium-area rules a
 Needs Node 22 or later. There are no dependencies.
 
 ```bash
-node --test                 # 73 tests
+node --test                 # 79 tests
 node snapshot.mjs           # price snapshot (needs SEATGEEK_CLIENT_ID; skips cleanly without it)
 node build.mjs              # writes data/briefs.json (GEMINI_API_KEY optional: template briefs without it)
 node booking.mjs            # writes data/booking.json (needs TICKETMASTER_KEY, free at developer.ticketmaster.com)

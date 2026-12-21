@@ -64,11 +64,11 @@ test('offer dates after the calendar ends are "unknown", never open', () => {
   assert.equal(offerStatus('2027-03-07', new Set(['2027-03-07']), '2027-11-15'), null);
 });
 
-test('tour dates without coordinates are ignored, never NaN', () => {
+test('a tour date without coordinates still counts as a show day, never NaN and never offered', () => {
   const t = tour(td('2027-03-06', 'St. Louis', STL.lat, STL.lon), td('2027-03-08', 'TBA', null, null), td('2027-03-10', 'Denver', DEN.lat, DEN.lon));
   const rows = arenaGaps(t, ctx);
-  assert.equal(rows.length, 1);
-  assert.ok(Number.isFinite(rows[0].detourMi));
+  assert.ok(rows.every((r) => Number.isFinite(r.detourMi)));
+  assert.ok(rows.every((r) => r.offer.every((o) => o.date !== '2027-03-08')));
 });
 
 test('arenaGaps only looks 12 months ahead', () => {
@@ -88,20 +88,37 @@ test('takenDates maps each KC venue to its booked dates', () => {
 
 const dome = { lat: 38.6328, lon: -90.1885 };
 
-test('stadiumRow suggests up to 3 open Fri-Sun dates nearest the regional date', () => {
+test('stadiumRow suggests up to 3 open Fri-Sun dates nearest the regional date, skipping show days', () => {
   const r = stadiumRow(tour(td('2027-06-12', 'St. Louis', dome.lat, dome.lon)), ctx);
   assert.equal(r.kind, 'stadium');
-  assert.deepEqual(r.offer.map((o) => o.date), ['2027-06-12', '2027-06-11', '2027-06-13']);
+  assert.deepEqual(r.offer.map((o) => o.date), ['2027-06-11', '2027-06-13', '2027-06-06']); // never the day it plays St. Louis
   assert.equal(r.note, null);
 });
 
-test('stadiumRow keeps the row with a note when Sept-Jan blocks every nearby weekend', () => {
+test('stadiumRow keeps the row with no offers when Sept-Jan blocks every nearby weekend', () => {
   const r = stadiumRow(tour(td('2027-10-16', 'St. Louis', dome.lat, dome.lon)), ctx);
   assert.deepEqual(r.offer, []);
-  assert.equal(r.note, 'No open weekend dates nearby; consider a midweek date');
 });
 
 test('stadiumRow is null without a regional date in the next 18 months', () => {
   assert.equal(stadiumRow(tour(td('2029-06-12', 'St. Louis', dome.lat, dome.lon)), ctx), null);
   assert.equal(stadiumRow(tour(td('2027-06-12', 'Denver', DEN.lat, DEN.lon)), ctx), null);
+});
+
+test('stadiumRow looks past a regional date in football season to a later one with open weekends', () => {
+  const r = stadiumRow(tour(td('2027-10-16', 'Chicago', CHI.lat, CHI.lon), td('2028-05-13', 'St. Louis', dome.lat, dome.lon)), { ...ctx, calendarEnd: '2028-12-31' });
+  assert.equal(r.offer[0].date, '2028-05-12');
+  assert.equal(r.note, null);
+});
+
+test('stadiumRow says football season when that is why there are no dates', () => {
+  const r = stadiumRow(tour(td('2027-10-16', 'St. Louis', dome.lat, dome.lon)), ctx);
+  assert.equal(r.note, 'Nearby weekends fall in football season (Sept–Jan); consider a spring or summer date');
+});
+
+test('stadiumRow suggests midweek when nearby weekends are booked, not in season', () => {
+  const taken = new Set();
+  for (let d = 2; d <= 22; d++) taken.add(`2027-06-${String(d).padStart(2, '0')}`);
+  const r = stadiumRow(tour(td('2027-06-12', 'St. Louis', dome.lat, dome.lon)), { ...ctx, taken });
+  assert.equal(r.note, 'No open weekend dates nearby; consider a midweek date');
 });

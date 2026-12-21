@@ -14,8 +14,10 @@ export function toTourDate(e) {
   const v = e._embedded?.venues?.[0];
   const date = e.dates?.start?.localDate;
   const lat = num(v?.location?.latitude), lon = num(v?.location?.longitude);
-  if (!date || !Number.isFinite(lat) || !Number.isFinite(lon)) return null;
-  return { date, venue: v.name, city: v.city?.name ?? '', state: v.state?.stateCode ?? '', lat, lon };
+  if (!date) return null;
+  // A date with no venue location still marks a show day; routing.mjs leaves it out of distance math.
+  const placed = Number.isFinite(lat) && Number.isFinite(lon);
+  return { date, venue: v?.name ?? '', city: v?.city?.name ?? '', state: v?.state?.stateCode ?? '', lat: placed ? lat : null, lon: placed ? lon : null };
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -34,6 +36,7 @@ export function tmClient({ key, budget = 2000, fetchFn = fetch, pause = 250, ret
       const url = `${BASE}${path}?${new URLSearchParams({ ...params, apikey: key })}`;
       let res = await call(url);
       if (res.status === 429) { await sleep(retryWait); res = await call(url); }
+      if (res.status === 429) throw new BudgetSpent(); // still limited: the shared daily quota is likely spent
       if (!res.ok) throw new Error(`Ticketmaster ${res.status}`);
       return res.json();
     },
@@ -53,7 +56,9 @@ async function pages(client, path, params) {
 export async function venueId(client, row) {
   const j = await client.get('/discovery/v2/venues.json', { keyword: row.name, stateCode: row.state });
   const list = j._embedded?.venues ?? [];
-  return (list.find((v) => v.name?.toLowerCase() === row.name.toLowerCase()) ?? list[0])?.id ?? null;
+  const id = list.find((v) => v.name?.toLowerCase() === row.name.toLowerCase())?.id ?? null;
+  if (!id) console.warn(`Ticketmaster: no exact venue match for ${row.name}`); // null is retried next run
+  return id;
 }
 
 export async function venueEvents(client, id, startDateTime, endDateTime) {

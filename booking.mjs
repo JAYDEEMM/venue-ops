@@ -76,10 +76,13 @@ export async function collect({ client, regional, ids, window }) {
     }
   } catch (err) { if (!(err instanceof BudgetSpent)) throw err; partial = true; }
   const tours = [];
-  if (!partial) {
+  for (const c of partial ? [] : candidates.values()) {
     try {
-      for (const c of candidates.values()) tours.push({ ...c, dates: await artistTour(client, c.attractionId, window.start, window.end) });
-    } catch (err) { if (!(err instanceof BudgetSpent)) throw err; partial = true; }
+      tours.push({ ...c, dates: await artistTour(client, c.attractionId, window.start, window.end) });
+    } catch (err) {
+      if (err instanceof BudgetSpent) { partial = true; break; }
+      console.warn(`Skipped ${c.artist}: ${err.message}`); // one bad response shouldn't cost the whole run
+    }
   }
   return { tours, partial };
 }

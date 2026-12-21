@@ -24,8 +24,8 @@ const addMonths = (d, n) => { const x = new Date(t(d)); return iso(Date.UTC(x.ge
 const located = (x) => Number.isFinite(x.lat) && Number.isFinite(x.lon);
 const regional = (x) => miles(KC, x) <= REGION_MI;
 
-// One stop per day, in date order, only stops we can place on a map.
-const stops = (tour) => [...new Map(tour.dates.filter(located).map((d) => [d.date, d])).values()].sort((a, b) => a.date.localeCompare(b.date));
+// One stop per day, in date order. Stops without a location still count as show days.
+const stops = (tour) => [...new Map(tour.dates.map((d) => [d.date, d])).values()].sort((a, b) => a.date.localeCompare(b.date));
 
 export function takenDates(events, venues) {
   const out = new Map(venues.map((v) => [v.slug, new Set()]));
@@ -44,6 +44,7 @@ export function arenaGaps(tour, { taken, calendarEnd, today }) {
     const [from, to] = [s[i], s[i + 1]];
     const daysOff = (t(to.date) - t(from.date)) / DAY - 1;
     if (from.date <= today || from.date > until || daysOff < 1 || daysOff > MAX_DAYS_OFF) continue;
+    if (!located(from) || !located(to)) continue;
     if (!regional(from) && !regional(to)) continue;
     const detourMi = Math.round(detour(from, to));
     if (detourMi > MAX_DETOUR_MI) continue;
@@ -59,13 +60,20 @@ const weekend = (d) => [0, 5, 6].includes(new Date(t(d)).getUTCDay());
 
 export function stadiumRow(tour, { taken, calendarEnd, today }) {
   const until = addMonths(today, 18);
-  const near = stops(tour).filter((d) => d.date > today && d.date <= until && regional(d));
+  const near = stops(tour).filter((d) => located(d) && d.date > today && d.date <= until && regional(d));
   if (!near.length) return null;
-  const anchor = near[0].date;
-  const offer = Array.from({ length: 21 }, (_, k) => addDays(anchor, k - 10))
-    .filter((d) => d > today && weekend(d) && !footballSeason(d))
-    .sort((a, b) => Math.abs(t(a) - t(anchor)) - Math.abs(t(b) - t(anchor)) || a.localeCompare(b))
-    .map((date) => ({ date, status: offerStatus(date, taken, calendarEnd) })).filter((o) => o.status).slice(0, 3);
-  return { kind: 'stadium', artist: tour.artist, url: tour.url, regional: near, offer,
-    note: offer.length ? null : 'No open weekend dates nearby; consider a midweek date' };
+  const showDays = new Set(tour.dates.map((d) => d.date));
+  let offer = [], inSeasonOnly = true;
+  for (const { date: anchor } of near) { // first regional date with open weekends nearby
+    const weekends = Array.from({ length: 21 }, (_, k) => addDays(anchor, k - 10)).filter((d) => d > today && weekend(d));
+    if (weekends.some((d) => !footballSeason(d))) inSeasonOnly = false;
+    offer = weekends.filter((d) => !footballSeason(d) && !showDays.has(d))
+      .sort((a, b) => Math.abs(t(a) - t(anchor)) - Math.abs(t(b) - t(anchor)) || a.localeCompare(b))
+      .map((date) => ({ date, status: offerStatus(date, taken, calendarEnd) })).filter((o) => o.status).slice(0, 3);
+    if (offer.length) break;
+  }
+  const note = offer.length ? null : inSeasonOnly
+    ? 'Nearby weekends fall in football season (Sept–Jan); consider a spring or summer date'
+    : 'No open weekend dates nearby; consider a midweek date';
+  return { kind: 'stadium', artist: tour.artist, url: tour.url, regional: near, offer, note };
 }

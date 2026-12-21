@@ -64,3 +64,18 @@ test('a gap pitch says Kansas City is on the way when the detour is under 10 mil
   assert.match(text, /Kansas City is on the way/);
   assert.doesNotMatch(text, /0 miles/);
 });
+
+test('collect skips an artist whose tour fetch fails and keeps the rest', async () => {
+  let n = 0;
+  const fetchFn = async (url) => {
+    const u = new URL(url);
+    if (u.searchParams.get('venueId')) return new Response(JSON.stringify({ page: { totalPages: 1 }, _embedded: { events: [
+      { url: 'https://tm/a', _embedded: { attractions: [{ id: 'A', name: 'A' }] } }, { url: 'https://tm/b', _embedded: { attractions: [{ id: 'B', name: 'B' }] } }] } }));
+    n++;
+    if (u.searchParams.get('attractionId') === 'A') return new Response('{}', { status: 500 });
+    return new Response(JSON.stringify({ page: { totalPages: 1 }, _embedded: { events: [] } }));
+  };
+  const r = await collect({ client: tmClient({ key: 'k', fetchFn, pause: 0 }), regional: regional.slice(0, 1), ids: { [regional[0].name]: 'V1' }, window: { start: 's', end: 'e' } });
+  assert.deepEqual(r.tours.map((t) => t.attractionId), ['B']);
+  assert.equal(r.partial, false);
+});

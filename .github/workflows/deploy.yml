@@ -47,6 +47,7 @@ jobs:
 
       - name: Find booking opportunities
         id: booking
+        if: github.event_name != 'push' # pushes would spend the Ticketmaster key's daily limit that kc-live-intel shares
         continue-on-error: true # a failed run keeps yesterday's booking data live
         run: node booking.mjs
         env:

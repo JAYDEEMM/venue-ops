@@ -10,9 +10,15 @@ test('toTourDate maps a Ticketmaster event to a tour date', () => {
   assert.deepEqual(toTourDate(tmEvent), { date: '2027-03-06', venue: 'Enterprise Center', city: 'St. Louis', state: 'MO', lat: 38.6268, lon: -90.2026 });
 });
 
-test('toTourDate is null when the venue has no location', () => {
-  assert.equal(toTourDate({ ...tmEvent, _embedded: { venues: [{ name: 'Livestream' }] } }), null);
+test('toTourDate keeps a date whose venue has no location, with null coordinates', () => {
+  assert.deepEqual(toTourDate({ ...tmEvent, _embedded: { venues: [{ name: 'Livestream' }] } }),
+    { date: '2027-03-06', venue: 'Livestream', city: '', state: '', lat: null, lon: null });
   assert.equal(toTourDate({ name: 'x', dates: {} }), null);
+});
+
+test('a second 429 means the shared daily quota is spent', async () => {
+  const s = stub([429, {}]);
+  await assert.rejects(tmClient({ key: 'k', fetchFn: s.fetchFn, pause: 0, retryWait: 0 }).get('/x', {}), BudgetSpent);
 });
 
 const stub = (...responses) => {
@@ -46,6 +52,11 @@ test('venueEvents follows pages and returns each event\'s artist', async () => {
   const out = await venueEvents(tmClient({ key: 'k', fetchFn: s.fetchFn, pause: 0 }), 'V1', '2027-01-01T00:00:00Z', '2028-07-01T00:00:00Z');
   assert.deepEqual(out, [{ attractionId: 'A', artist: 'A', url: 'https://tm/A' }, { attractionId: 'B', artist: 'B', url: 'https://tm/B' }]);
   assert.equal(s.seen.length, 2);
+});
+
+test('venueId is null without an exact name match', async () => {
+  const s = stub([200, { _embedded: { venues: [{ id: 'X', name: 'Enterprise Center Garage' }] } }]);
+  assert.equal(await venueId(tmClient({ key: 'k', fetchFn: s.fetchFn, pause: 0 }), { name: 'Enterprise Center', state: 'MO' }), null);
 });
 
 test('venueId prefers an exact name match', async () => {
