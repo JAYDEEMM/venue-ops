@@ -57,7 +57,9 @@
   "lon": -93.6213,
   "capacity": 16980,
   "tier": "arena",
-  "source": "https://en.wikipedia.org/wiki/Wells_Fargo_Arena_(Des_Moines)"
+  "source": "https://en.wikipedia.org/wiki/Wells_Fargo_Arena_(Des_Moines)",
+  "seatgeekId": 94,
+  "seatgeekName": "Casey's Center"
  },
  {
   "name": "United Center",
@@ -87,7 +89,9 @@
   "lon": -93.101,
   "capacity": 18064,
   "tier": "arena",
-  "source": "https://en.wikipedia.org/wiki/Xcel_Energy_Center"
+  "source": "https://en.wikipedia.org/wiki/Xcel_Energy_Center",
+  "seatgeekId": 123,
+  "seatgeekName": "Grand Casino Arena"
  },
  {
   "name": "Simmons Bank Arena",
@@ -137,7 +141,9 @@
   "lon": -97.369,
   "capacity": 14000,
   "tier": "arena",
-  "source": "https://en.wikipedia.org/wiki/Dickies_Arena"
+  "source": "https://en.wikipedia.org/wiki/Dickies_Arena",
+  "seatgeekId": 460055,
+  "seatgeekName": "Ariat Arena"
  },
  {
   "name": "Fiserv Forum",
