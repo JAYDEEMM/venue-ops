@@ -1,0 +1,6 @@
+{
+  "rivals": ["Las Vegas Raiders", "Denver Broncos", "Los Angeles Chargers", "Buffalo Bills"],
+  "default": "normal",
+  "levels": { "low": 0.25, "normal": 0.5, "high": 0.75, "huge": 1 },
+  "tiers": {}
+}
