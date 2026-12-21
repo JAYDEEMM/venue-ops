@@ -1,0 +1,72 @@
+# Daily: price snapshot, score every upcoming show, write briefs, publish the page to GitHub Pages.
+name: Refresh and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 11 * * *' # 5 or 6 am in Kansas City
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # re-runs start from the latest data, so the push below never conflicts
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Price snapshot
+        continue-on-error: true # no prices today still leaves a full page
+        run: node snapshot.mjs
+        env:
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
+
+      - name: Score and write briefs
+        id: build
+        continue-on-error: true # a failed build keeps yesterday's briefs live
+        run: node build.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Save new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || { git commit -m "Refresh venue-ops data"; git push; }
+
+      # Pages lets browsers cache files for 10 minutes; versioned module URLs stop a new page loading an old cached module.
+      - name: Version module imports
+        run: sed -i "s/\.mjs'/.mjs?v=${GITHUB_SHA::7}'/g" index.html *.mjs
+
+      - uses: actions/configure-pages@v6
+      # Publish only the site files, not the build scripts, Worker or tests.
+      - name: Collect site files
+        run: mkdir -p _site/data && cp index.html app.mjs score.mjs recommend.mjs venues.json draw.json _site/ && cp data/briefs.json _site/data/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  # Separate job, as in GitHub's Pages template.
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

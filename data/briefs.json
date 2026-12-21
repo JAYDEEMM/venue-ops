@@ -1,0 +1,2150 @@
+{
+ "updated": "2026-12-21T18:58:41.746Z",
+ "hasPrices": false,
+ "venues": [
+  {
+   "slug": "arrowhead",
+   "name": "GEHA Field at Arrowhead Stadium",
+   "mode": "intensity"
+  },
+  {
+   "slug": "tmobile",
+   "name": "T-Mobile Center",
+   "mode": "crowd"
+  }
+ ],
+ "events": [
+  {
+   "id": "espn-401873139",
+   "slug": "arrowhead",
+   "title": "New England Patriots at Kansas City Chiefs",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2026-12-21",
+   "time": "19:15",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
+   "input": {
+    "date": "2026-12-21",
+    "time": "19:15",
+    "draw": 0.32,
+    "price": null,
+    "weather": {
+     "tempF": 56.1,
+     "precipMm": 0,
+     "windMph": 21.9
+    },
+    "competing": 0
+   },
+   "result": {
+    "score": 41,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": -9,
+      "detail": "draw 32/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "56°F, 0 mm rain or snow"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Mon"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": "17:45",
+    "lotsOpen": "15:15",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "New England Patriots at Kansas City Chiefs: Normal demand (41/100), driven mostly by draw (draw 32/100). Open lots at 15:15 and gates at 17:45; plan for 2800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "espn-401873153",
+   "slug": "arrowhead",
+   "title": "San Francisco 49ers at Kansas City Chiefs",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2026-12-27",
+   "time": "15:25",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs",
+   "input": {
+    "date": "2026-12-27",
+    "time": "15:25",
+    "draw": 0.56,
+    "price": null,
+    "weather": {
+     "tempF": 48.2,
+     "precipMm": 0,
+     "windMph": 4
+    },
+    "competing": 1
+   },
+   "result": {
+    "score": 58,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 3,
+      "detail": "draw 56/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "48°F, 0 mm rain or snow"
+     },
+     {
+      "label": "Competing events",
+      "points": 5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": "13:55",
+    "lotsOpen": "11:25",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "San Francisco 49ers at Kansas City Chiefs: Normal demand (58/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 11:25 and gates at 13:55; plan for 2800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2153-2026-12-29-1500",
+   "slug": "tmobile",
+   "title": "Trans-Siberian Orchestra",
+   "venue": "T-Mobile Center",
+   "date": "2026-12-29",
+   "time": "15:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
+   "input": {
+    "date": "2026-12-29",
+    "time": "15:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": {
+     "tempF": 36.2,
+     "precipMm": 0,
+     "windMph": 3.1
+    },
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "36°F, 0 mm rain or snow"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Tue"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "14:00",
+    "lotsOpen": "13:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [
+     "Stock extra hot drinks"
+    ],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Trans-Siberian Orchestra: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 13:00 and gates at 14:00; plan for 500 staff and standard food and beverage. Stock extra hot drinks. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2153-2026-12-29-1930",
+   "slug": "tmobile",
+   "title": "Trans-Siberian Orchestra",
+   "venue": "T-Mobile Center",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
+   "input": {
+    "date": "2026-12-29",
+    "time": "19:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": {
+     "tempF": 29.6,
+     "precipMm": 0,
+     "windMph": 5.7
+    },
+    "competing": 2
+   },
+   "result": {
+    "score": 40,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "30°F, 0 mm rain or snow"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "2 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Tue"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [
+     "Stock extra hot drinks"
+    ],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Trans-Siberian Orchestra: Normal demand (40/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 17:30 and gates at 18:30; plan for 500 staff and standard food and beverage. Stock extra hot drinks. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "espn-401873178",
+   "slug": "arrowhead",
+   "title": "Las Vegas Raiders at Kansas City Chiefs",
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "date": "2027-01-09",
+   "time": null,
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873178/raiders-chiefs",
+   "input": {
+    "date": "2027-01-09",
+    "time": null,
+    "draw": 0.61,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 56,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 5.5,
+      "detail": "draw 61/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "start time TBA"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 2800,
+    "gatesOpen": null,
+    "lotsOpen": null,
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Las Vegas Raiders at Kansas City Chiefs: Normal demand (56/100), driven mostly by draw (draw 61/100). Start time TBA, so lot and gate times are not set yet; plan for 2800 staff and standard food and beverage. Premium areas open.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2172-2027-01-23-1800",
+   "slug": "tmobile",
+   "title": "Winter Jam",
+   "venue": "T-Mobile Center",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/wj2027",
+   "input": {
+    "date": "2027-01-23",
+    "time": "18:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 7
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "7 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "17:00",
+    "lotsOpen": "16:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Winter Jam: Normal demand (45/100), driven mostly by competing events (7 big events nearby within 3 hours). Open lots at 16:00 and gates at 17:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2164-2027-02-03-1130",
+   "slug": "tmobile",
+   "title": "WIN for KC - Women’s Sports Awards",
+   "venue": "T-Mobile Center",
+   "date": "2027-02-03",
+   "time": "11:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/winkc2027",
+   "input": {
+    "date": "2027-02-03",
+    "time": "11:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "10:30",
+    "lotsOpen": "09:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "WIN for KC - Women’s Sports Awards: Normal demand (50/100), with no strong signal either way. Open lots at 09:30 and gates at 10:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2174-2027-02-13-1700",
+   "slug": "tmobile",
+   "title": "LOVB All-Star Match",
+   "venue": "T-Mobile Center",
+   "date": "2027-02-13",
+   "time": "17:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/lovb2027",
+   "input": {
+    "date": "2027-02-13",
+    "time": "17:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 2
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "2 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "16:00",
+    "lotsOpen": "15:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "LOVB All-Star Match: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 15:00 and gates at 16:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2169-2027-02-26-1930",
+   "slug": "tmobile",
+   "title": "Phoebe Bridgers",
+   "venue": "T-Mobile Center",
+   "date": "2027-02-26",
+   "time": "19:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/pbridgers2027",
+   "input": {
+    "date": "2027-02-26",
+    "time": "19:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 55,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Phoebe Bridgers: Normal demand (55/100), driven mostly by day (Fri). Open lots at 17:30 and gates at 18:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-03-1100",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-03",
+   "time": "11:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-03",
+    "time": "11:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "10:00",
+    "lotsOpen": "09:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (50/100), with no strong signal either way. Open lots at 09:00 and gates at 10:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-03-1730",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-03",
+   "time": "17:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-03",
+    "time": "17:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "16:30",
+    "lotsOpen": "15:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 15:30 and gates at 16:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-04-1100",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-04",
+   "time": "11:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-04",
+    "time": "11:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Thu"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "10:00",
+    "lotsOpen": "09:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (50/100), with no strong signal either way. Open lots at 09:00 and gates at 10:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-04-1730",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-04",
+   "time": "17:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-04",
+    "time": "17:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Thu"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "16:30",
+    "lotsOpen": "15:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 15:30 and gates at 16:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-05-1100",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-05",
+   "time": "11:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-05",
+    "time": "11:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 55,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "10:00",
+    "lotsOpen": "09:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (55/100), driven mostly by day (Fri). Open lots at 09:00 and gates at 10:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-05-1730",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-05",
+   "time": "17:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-05",
+    "time": "17:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 5
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "5 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "16:30",
+    "lotsOpen": "15:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (5 big events nearby within 3 hours). Open lots at 15:30 and gates at 16:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-06-1500",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-06",
+   "time": "15:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-06",
+    "time": "15:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 55,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "14:00",
+    "lotsOpen": "13:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (55/100), driven mostly by day (Sat). Open lots at 13:00 and gates at 14:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2168-2027-03-07-1600",
+   "slug": "tmobile",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-07",
+   "time": "16:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "input": {
+    "date": "2027-03-07",
+    "time": "16:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 3
+   },
+   "result": {
+    "score": 40,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "3 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "15:00",
+    "lotsOpen": "14:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "2027 Big 12 Women’s Basketball Tournament: Normal demand (40/100), driven mostly by competing events (3 big events nearby within 3 hours). Open lots at 14:00 and gates at 15:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2173-2027-03-09-1900",
+   "slug": "tmobile",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-09",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "input": {
+    "date": "2027-03-09",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Tue"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2173-2027-03-10-1900",
+   "slug": "tmobile",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-10",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "input": {
+    "date": "2027-03-10",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Wed"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2173-2027-03-11-1900",
+   "slug": "tmobile",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-11",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "input": {
+    "date": "2027-03-11",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Thu"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (50/100), with no strong signal either way. Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2173-2027-03-12-1900",
+   "slug": "tmobile",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-12",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "input": {
+    "date": "2027-03-12",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 4
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "4 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (4 big events nearby within 3 hours). Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2173-2027-03-13-1900",
+   "slug": "tmobile",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-13",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "input": {
+    "date": "2027-03-13",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 3
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "3 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Big 12 Men’s Basketball Tournament: Normal demand (45/100), driven mostly by competing events (3 big events nearby within 3 hours). Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2171-2027-03-15-1930",
+   "slug": "tmobile",
+   "title": "Jhené Aiko",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-15",
+   "time": "19:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/jhene27",
+   "input": {
+    "date": "2027-03-15",
+    "time": "19:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Mon"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Jhené Aiko: Normal demand (50/100), with no strong signal either way. Open lots at 17:30 and gates at 18:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2156-2027-03-19-1930",
+   "slug": "tmobile",
+   "title": "Hans Zimmer",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-19",
+   "time": "19:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/zimmer2027",
+   "input": {
+    "date": "2027-03-19",
+    "time": "19:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 2
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "2 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Hans Zimmer: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 17:30 and gates at 18:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2138-2027-03-26-1900",
+   "slug": "tmobile",
+   "title": "NCAA Division I Men’s Basketball Championship",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-26",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027",
+   "input": {
+    "date": "2027-03-26",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 55,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Fri"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "NCAA Division I Men’s Basketball Championship: Normal demand (55/100), driven mostly by day (Fri). Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2138-2027-03-28-1900",
+   "slug": "tmobile",
+   "title": "NCAA Division I Men’s Basketball Championship",
+   "venue": "T-Mobile Center",
+   "date": "2027-03-28",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027",
+   "input": {
+    "date": "2027-03-28",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "NCAA Division I Men’s Basketball Championship: Normal demand (50/100), with no strong signal either way. Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2163-2027-04-10-1800",
+   "slug": "tmobile",
+   "title": "Staind",
+   "venue": "T-Mobile Center",
+   "date": "2027-04-10",
+   "time": "18:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/staind2027",
+   "input": {
+    "date": "2027-04-10",
+    "time": "18:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 2
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "2 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "17:00",
+    "lotsOpen": "16:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Staind: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 16:00 and gates at 17:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2170-2027-04-17-1930",
+   "slug": "tmobile",
+   "title": "Cody Johnson",
+   "venue": "T-Mobile Center",
+   "date": "2027-04-17",
+   "time": "19:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/codyjohnson27",
+   "input": {
+    "date": "2027-04-17",
+    "time": "19:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 2
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -10,
+      "detail": "2 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 5,
+      "detail": "Sat"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Cody Johnson: Normal demand (45/100), driven mostly by competing events (2 big events nearby within 3 hours). Open lots at 17:30 and gates at 18:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2152-2027-04-25-1900",
+   "slug": "tmobile",
+   "title": "Josiah Queen",
+   "venue": "T-Mobile Center",
+   "date": "2027-04-25",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/josiahqueen27",
+   "input": {
+    "date": "2027-04-25",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Sun"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Josiah Queen: Normal demand (50/100), with no strong signal either way. Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2166-2027-04-26-1900",
+   "slug": "tmobile",
+   "title": "Def Leppard and Goo Goo Dolls",
+   "venue": "T-Mobile Center",
+   "date": "2027-04-26",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/defleppard2027",
+   "input": {
+    "date": "2027-04-26",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 1
+   },
+   "result": {
+    "score": 45,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": -5,
+      "detail": "1 big event nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Mon"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Def Leppard and Goo Goo Dolls: Normal demand (45/100), driven mostly by competing events (1 big event nearby within 3 hours). Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2162-2027-07-13-1900",
+   "slug": "tmobile",
+   "title": "Greta Van Fleet",
+   "venue": "T-Mobile Center",
+   "date": "2027-07-13",
+   "time": "19:00",
+   "url": "https://www.t-mobilecenter.com/events/detail/gvf2027",
+   "input": {
+    "date": "2027-07-13",
+    "time": "19:00",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Tue"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:00",
+    "lotsOpen": "17:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Greta Van Fleet: Normal demand (50/100), with no strong signal either way. Open lots at 17:00 and gates at 18:00; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  },
+  {
+   "id": "tmc-2158-2027-11-15-1930",
+   "slug": "tmobile",
+   "title": "Hilary Duff",
+   "venue": "T-Mobile Center",
+   "date": "2027-11-15",
+   "time": "19:30",
+   "url": "https://www.t-mobilecenter.com/events/detail/hilaryduff2027",
+   "input": {
+    "date": "2027-11-15",
+    "time": "19:30",
+    "draw": 0.5,
+    "price": null,
+    "weather": null,
+    "competing": 0
+   },
+   "result": {
+    "score": 50,
+    "tier": "Normal",
+    "parts": [
+     {
+      "label": "Draw",
+      "points": 0,
+      "detail": "draw 50/100"
+     },
+     {
+      "label": "Price trend",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Listings",
+      "points": 0,
+      "detail": "not enough history"
+     },
+     {
+      "label": "Weather",
+      "points": 0,
+      "detail": "forecast not available yet"
+     },
+     {
+      "label": "Competing events",
+      "points": 0,
+      "detail": "0 big events nearby within 3 hours"
+     },
+     {
+      "label": "Day",
+      "points": 0,
+      "detail": "Mon"
+     }
+    ]
+   },
+   "recs": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "brief": "Hilary Duff: Normal demand (50/100), with no strong signal either way. Open lots at 17:30 and gates at 18:30; plan for 500 staff and standard food and beverage. Premium areas closed.",
+   "briefSource": "template"
+  }
+ ]
+}
