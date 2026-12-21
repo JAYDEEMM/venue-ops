@@ -4,7 +4,7 @@
 
 > Unofficial demo built on public data. Not affiliated with the Kansas City Chiefs, GEHA Field at Arrowhead Stadium, T-Mobile Center or any team or venue.
 
-![Upcoming Chiefs home games with demand gauges, and the ops plan for one game](assets/screenshot.jpg)
+![The five pages: show-night planner, booking, run of show, sponsorship and after the show](assets/screenshot.jpg)
 
 ## The five pages
 
