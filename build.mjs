@@ -7,6 +7,7 @@ import { drawFor, parseStandings, weatherAt, competingCount, priceInput } from '
 import { score } from './score.mjs';
 import { recommend } from './recommend.mjs';
 import { facts, geminiBrief, templateBrief } from './brief.mjs';
+import { buildRunOfShow } from './ros.mjs';
 
 const EVENTS_URL = 'https://jaydeemm.github.io/kc-live-intel/events.json';
 const STANDINGS_URL = 'https://site.api.espn.com/apis/v2/sports/football/nfl/standings';
@@ -77,6 +78,9 @@ async function main() {
     updated: new Date().toISOString(), hasPrices: snapshots.length > 0,
     venues: venues.map(({ slug, name, mode }) => ({ slug, name, mode })), events: out,
   }, null, 1));
+  const ros = await buildRunOfShow(out, { venues, config: read('./run-of-show.json'), today, key, model });
+  writeFileSync(new URL('./data/runofshow.json', import.meta.url), JSON.stringify(ros, null, 1));
+  console.log(`Wrote ${ros.shows.length} runs of show (${ros.shows.filter((s) => s.scriptSource === 'ai').length} AI scripts)`);
   console.log(`Archived ${archivePlans(out, today, new URL('./data/plans/', import.meta.url)).length} show-day plans`);
   console.log(`Wrote ${out.length} events (${out.filter((e) => e.briefSource === 'ai').length} AI briefs), ${snapshots.length} price snapshots`);
 }
