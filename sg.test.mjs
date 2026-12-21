@@ -98,3 +98,27 @@ test("errors carry SeatGeek's message but never the client id, even if the body 
 test('sgError falls back to the bare status when the body is not JSON', async () => {
   assert.equal(await sgError(new Response('<html>', { status: 502 }), 'k'), 'SeatGeek 502');
 });
+
+test('venueId accepts a SeatGeek name that extends ours, like "CHI Health Center Omaha"', async () => {
+  const s = stub([200, { venues: [{ id: 297, name: 'Hackensack Meridian Health Theatre at Count Basie Center' }, { id: 107, name: 'CHI Health Center Omaha' }] }]);
+  assert.equal(await venueId(sgClient({ clientId: 'c', fetchFn: s.fetchFn, pause: 0 }), { name: 'CHI Health Center', city: 'Omaha', state: 'NE' }), 107);
+});
+
+test('venueId uses a pinned seatgeekId without any call', async () => {
+  const s = stub([200, {}]);
+  assert.equal(await venueId(sgClient({ clientId: 'c', fetchFn: s.fetchFn, pause: 0 }), { name: 'X', state: 'MN', seatgeekId: 55 }), 55);
+  assert.equal(s.seen.length, 0);
+});
+
+test('venueId with no name match lists what SeatGeek has nearby, and returns null', async () => {
+  const s = stub([200, { venues: [{ id: 1, name: 'Scheels Arena' }] }], [200, { venues: [{ id: 9, name: "Casey's Center", city: 'Des Moines', state: 'IA' }] }]);
+  const warn = console.warn; const warned = [];
+  console.warn = (m) => warned.push(m);
+  try {
+    assert.equal(await venueId(sgClient({ clientId: 'c', fetchFn: s.fetchFn, pause: 0 }), { name: 'Wells Fargo Arena', state: 'IA', lat: 41.59, lon: -93.62 }), null);
+  } finally { console.warn = warn; }
+  const geo = new URL(s.seen[1]).searchParams;
+  assert.equal(geo.get('lat'), '41.59');
+  assert.equal(geo.get('range'), '1mi');
+  assert.deepEqual(warned, ["SeatGeek: no venue match for Wells Fargo Arena; nearby: Casey's Center (9)"]);
+});

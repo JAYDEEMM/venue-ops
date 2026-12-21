@@ -15,6 +15,10 @@ export function toRow(e, venues) {
     lowest: s.lowest_price ?? null, average: s.average_price ?? null, listings: s.listing_count ?? null };
 }
 
+// Events at the venue itself, by SeatGeek venue id: a keyword search matches event titles, not venues.
+export const snapshotQuery = (v, clientId, today) =>
+  new URLSearchParams({ client_id: clientId, 'venue.id': v.seatgeekVenueId, 'datetime_local.gte': today, per_page: 100 });
+
 // Kansas City calendar date, so a run just after midnight UTC still files under the right day.
 export const centralToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date());
 
@@ -25,8 +29,7 @@ async function main() {
   const today = centralToday();
   const rows = [];
   for (const v of venues) {
-    const q = new URLSearchParams({ client_id: clientId, q: v.seatgeekQuery, 'datetime_local.gte': today, per_page: 100 });
-    const r = await fetch(`https://api.seatgeek.com/2/events?${q}`);
+    const r = await fetch(`https://api.seatgeek.com/2/events?${snapshotQuery(v, clientId, today)}`);
     if (!r.ok) throw new Error(`${await sgError(r, clientId)} for ${v.slug}`); // never the URL: it holds the client id
     rows.push(...((await r.json()).events ?? []).map((e) => toRow(e, venues)).filter(Boolean));
   }

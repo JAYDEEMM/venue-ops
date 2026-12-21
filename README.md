@@ -132,7 +132,7 @@ Staffing levels, lot and gate opening times, F&B levels and premium-area rules a
 Needs Node 22 or later. There are no dependencies.
 
 ```bash
-node --test                 # 179 tests
+node --test                 # 184 tests
 node snapshot.mjs           # price snapshot (needs SEATGEEK_CLIENT_ID; skips cleanly without it)
 node build.mjs              # writes data/briefs.json, data/runofshow.json, data/broadcasts.json and data/sponsorship.json (GEMINI_API_KEY optional: template briefs without it)
 node booking.mjs            # writes data/booking.json (needs SEATGEEK_CLIENT_ID, free at seatgeek.com/account/develop)
