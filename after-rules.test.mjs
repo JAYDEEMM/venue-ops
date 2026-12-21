@@ -60,3 +60,14 @@ test('plannedText maps plan fields to topics', () => {
   assert.equal(plannedText('Restrooms', recs), '—');
   assert.equal(plannedText('Parking and traffic', { ...recs, lotsOpen: null }), 'Lots start time TBA');
 });
+
+test('assignOwners gives next-morning posts to the show that already started, and pre-show posts to the coming show', () => {
+  const A = { id: 'A', slug: 'tmobile', date: '2026-12-27', time: '19:00' }, B = { id: 'B', slug: 'tmobile', date: '2026-12-28', time: '19:00' };
+  const owners = assignOwners([
+    post('morning-after', '2026-12-28T15:00:00Z'), // 9 AM Dec 28: night one's crowd
+    post('pre-show', '2026-12-27T20:00:00Z'), // 2 PM Dec 27, before A starts
+    post('night-two', '2026-12-29T03:00:00Z'), // 9 PM Dec 28
+  ], [A, B]);
+  assert.deepEqual(owners.get('A').map((p) => p.id), ['morning-after', 'pre-show']);
+  assert.deepEqual(owners.get('B').map((p) => p.id), ['night-two']);
+});

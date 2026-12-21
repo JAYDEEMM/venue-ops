@@ -9,7 +9,6 @@ import { blueskyClient, redditClient } from './social.mjs';
 import { geminiText, geminiBrief } from './brief.mjs';
 
 const MAX_POSTS = 150;
-const GAME_THREADS = 2;
 const TEXT_CHARS = 300;
 const KEEP_DAYS = 30;
 const PAUSE_MS = 4000; // stay inside the Gemini free-tier rate limit
@@ -26,14 +25,18 @@ POSTS
 ${posts.map((p, i) => `${i + 1}. ${p.text.replace(/\s+/g, ' ').slice(0, TEXT_CHARS)}`).join('\n')}
 `;
 
+const NOT_VENUE = { topic: 'not venue', tone: 'neutral' };
+
+// Game-thread comments are mostly about football ("offensive line"), so keyword labels never count them.
 export function parseLabels(text, posts, keywordLabels) {
+  const fallback = (k) => posts[k].fromThread ? NOT_VENUE : keywordLabels[k];
   let arr;
   try { arr = JSON.parse(text); } catch { arr = null; }
-  if (!Array.isArray(arr)) return { labels: keywordLabels, method: 'keyword' };
+  if (!Array.isArray(arr)) return { labels: posts.map((_, k) => fallback(k)), method: 'keyword' };
   const byIndex = new Map(arr.filter((l) => l && Number.isInteger(l.i)).map((l) => [l.i, l]));
   const labels = posts.map((_, k) => {
     const l = byIndex.get(k + 1);
-    if (!l) return keywordLabels[k];
+    if (!l) return fallback(k);
     return { topic: l.topic === 'not venue' || TOPICS.includes(l.topic) ? l.topic : 'Other venue', tone: TONES.includes(l.tone) ? l.tone : 'neutral' };
   });
   return { labels, method: 'ai' };
@@ -73,22 +76,32 @@ export async function collectPosts({ reddit, bluesky, plan, config }) {
   const v = config.venues[plan.slug] ?? { names: [plan.venue], subreddits: [], gameThreads: null };
   const { since, until } = showWindow(plan);
   const posts = [], missing = [];
-  const tag = (list) => list.map((p) => ({ ...p, venue: plan.slug }));
+  const tag = (list, extra = {}) => list.map((p) => ({ ...p, venue: plan.slug, ...extra }));
+  const artist = plan.title.split(/:| - /)[0].trim();
   if (bluesky) {
     try { for (const name of v.names) posts.push(...tag(await bluesky.search(name, since, until))); }
     catch (err) { console.warn(err.message); missing.push('bluesky'); }
   }
   if (reddit) {
     try {
-      for (const sub of v.subreddits) for (const name of v.names) posts.push(...tag(await reddit.search(sub, name, since, until)));
+      const terms = v.gameThreads ? v.names : [...v.names, artist]; // concert talk names the artist, not the arena
+      for (const sub of v.subreddits) for (const q of terms) posts.push(...tag(await reddit.search(sub, q, since, until)));
       if (v.gameThreads) {
-        const threads = [];
-        for (const q of ['Game Thread', 'Post Game Thread']) threads.push(...await reddit.search(v.gameThreads, q, since, until));
-        for (const t of [...new Map(threads.map((t) => [t.id, t])).values()].slice(0, GAME_THREADS)) posts.push(...tag(await reddit.comments(t.id)));
+        for (const kind of ['Game Thread', 'Post Game Thread']) { // newest real thread of each kind, not "Pre Game Thread"
+          const t = (await reddit.search(v.gameThreads, `title:"${kind}"`, since, until)).find((p) => p.text.startsWith(kind));
+          if (t) posts.push(...tag(await reddit.comments(t.id), { fromThread: true }));
+        }
       }
     } catch (err) { console.warn(err.message); missing.push('reddit'); }
   }
   return { posts, missing };
+}
+
+// Keeps posts with a venue keyword; search hits fill the cap before game-thread comments, newest first within each.
+export function pickPosts(posts, config, cap = MAX_POSTS) {
+  const kept = posts.map((p) => ({ p, kw: keywordLabel(p.text, config) })).filter((x) => x.kw)
+    .sort((a, b) => (a.p.fromThread ? 1 : 0) - (b.p.fromThread ? 1 : 0) || b.p.at - a.p.at).slice(0, cap);
+  return { posts: kept.map((x) => x.p), kw: kept.map((x) => x.kw) };
 }
 
 export function mergeShows(previous, fresh, today) {
@@ -125,9 +138,7 @@ async function main() {
   const fresh = [];
   for (const { plan, missing } of collected) {
     if (missing.length === [reddit, bluesky].filter(Boolean).length) continue; // every source failed: keep the last good result
-    const kept = (owners.get(plan.id) ?? []).map((p) => ({ p, kw: keywordLabel(p.text, config) })).filter((x) => x.kw)
-      .sort((a, b) => b.p.at - a.p.at).slice(0, MAX_POSTS);
-    const posts = kept.map((x) => x.p), kw = kept.map((x) => x.kw);
+    const { posts, kw } = pickPosts(owners.get(plan.id) ?? [], config);
     const ai = posts.length ? await geminiText(labelPrompt(posts), { key, model, json: true }) : null;
     const { labels, method } = parseLabels(ai, posts, kw);
     const show = buildShow(plan, posts, labels, method, missing);

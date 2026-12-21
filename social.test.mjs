@@ -71,10 +71,10 @@ test('reddit comments read top-level comments with trimmed links', async () => {
   assert.equal(new URL(s.calls[1].url).searchParams.get('limit'), '50');
 });
 
-test('reddit sends the generic user agent on every call', async () => {
+test('reddit sends the user agent Reddit asks for on every call', async () => {
   const s = stub(redditRoutes());
   await reddit(s.fetchFn).search('kansascity', 'Arrowhead', since, until);
-  assert.ok(s.calls.every((c) => c.opts.headers['User-Agent'] === 'script:venue-ops:v0.1'));
+  assert.ok(s.calls.every((c) => c.opts.headers['User-Agent'] === 'script:venue-ops:v0.1 (by /u/u)'));
 });
 
 test('reddit error carries only the status', async () => {

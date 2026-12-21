@@ -4,13 +4,15 @@ const NAMES = { reddit: 'Reddit', bluesky: 'Bluesky' };
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 const day = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' });
 
-export function showText(show) {
-  const { reddit, bluesky } = show.bySource;
+export function showText(show, connected = { reddit: true, bluesky: true }) {
+  const { bluesky } = show.bySource;
+  const on = ['reddit', 'bluesky'].filter((s) => connected[s]), off = ['reddit', 'bluesky'].filter((s) => !connected[s]);
   return {
     title: show.title,
     meta: `${day(show.date)} · ${plural(show.total, 'post')} about the venue · ${plural(show.complaints, 'complaint')}`,
     rows: show.topics.map(({ topic, posts, complaints, planned }) => ({ topic, posts, complaints, planned })),
-    sources: `${reddit} Reddit, ${bluesky} Bluesky${bluesky ? ' (Bluesky posts are counted, not linked)' : ''}`,
+    sources: [on.map((s) => `${show.bySource[s]} ${NAMES[s]}`).join(', ') + (connected.bluesky && bluesky ? ' (Bluesky posts are counted, not linked)' : ''),
+      ...off.map((s) => `${NAMES[s]} not connected`)].filter(Boolean).join(' · '),
     labels: show.labels === 'ai' ? 'Labels: AI-written' : 'Labels: keyword fallback',
     missing: show.missing?.length ? `${show.missing.map((m) => NAMES[m] ?? m).join(' and ')} unavailable this run` : null,
   };
@@ -27,8 +29,8 @@ const h = (tag, attrs = {}, ...kids) => {
   return el;
 };
 
-function showCard(show) {
-  const t = showText(show);
+function showCard(show, connected) {
+  const t = showText(show, connected);
   return h('article', { class: 'gap-row' },
     h('h3', {}, show.url ? h('a', { href: show.url }, t.title) : t.title),
     h('p', { class: 'meta' }, t.meta),
@@ -55,7 +57,7 @@ async function start() {
     document.querySelectorAll('#venues button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.slug === slug)));
     if (!data) return $('rows').replaceChildren(h('p', { class: 'banner' }, 'Waiting for fan posts: add the Bluesky or Reddit secrets.'));
     const mine = data.shows.filter((s) => s.slug === slug);
-    $('rows').replaceChildren(...(mine.length ? mine.map(showCard) : [h('p', { class: 'hint' }, 'No shows in the last 30 days yet.')]));
+    $('rows').replaceChildren(...(mine.length ? mine.map((s) => showCard(s, data.sources)) : [h('p', { class: 'hint' }, 'No shows in the last 30 days yet.')]));
   }
 
   $('venues').append(...venues.map((v) => h('button', { type: 'button', 'data-slug': v.slug, onclick: () => {

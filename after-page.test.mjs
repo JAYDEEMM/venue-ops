@@ -32,3 +32,8 @@ test('showText rows keep topic order', () => {
   assert.deepEqual(showText(show).rows.map((r) => r.topic), ['Parking and traffic', 'Entry and lines']);
   assert.deepEqual(showText(show).rows[1], { topic: 'Entry and lines', posts: 14, complaints: 11, planned: 'Gates 1:55 PM · 2,800 staff' });
 });
+
+test('showText leaves out a source that was never connected', () => {
+  assert.equal(showText({ ...show, bySource: { reddit: 0, bluesky: 7 } }, { reddit: false, bluesky: true }).sources, '7 Bluesky (Bluesky posts are counted, not linked) · Reddit not connected');
+  assert.equal(showText(show, { reddit: true, bluesky: true }).sources, '31 Reddit, 10 Bluesky (Bluesky posts are counted, not linked)');
+});

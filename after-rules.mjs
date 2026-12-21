@@ -20,16 +20,25 @@ export const showWindow = (plan) => ({
   until: new Date(centralDayStart(addDays(plan.date, 2)) - 1).toISOString(),
 });
 
-// Each post counts once, for the latest show at its venue whose window holds it.
+// Show start in UTC ms; a TBA start counts from 00:00.
+const showStart = (p) => {
+  if (!p.time) return centralDayStart(p.date);
+  const naive = Date.parse(`${p.date}T${p.time}:00Z`);
+  return naive - offsetHours(naive + 6 * HOUR) * HOUR;
+};
+
+// Each post counts once. Within the search windows that hold it, it goes to the latest show at its venue that had
+// already started (the morning after night one is night one's crowd); before any has started, to the earliest one.
 export function assignOwners(posts, plans) {
   const owners = new Map(plans.map((p) => [p.id, []]));
-  const windows = plans.map((p) => ({ p, since: centralDayStart(p.date), until: centralDayStart(addDays(p.date, 2)) - 1 }));
+  const windows = plans.map((p) => ({ p, start: showStart(p), since: centralDayStart(p.date), until: centralDayStart(addDays(p.date, 2)) - 1 }));
   const seen = new Set();
   for (const post of posts) {
     if (seen.has(post.id)) continue;
     seen.add(post.id);
-    const owner = windows.filter((w) => w.p.slug === post.venue && w.since <= post.at && post.at <= w.until)
-      .sort((a, b) => b.since - a.since)[0];
+    const fits = windows.filter((w) => w.p.slug === post.venue && w.since <= post.at && post.at <= w.until);
+    const owner = fits.filter((w) => w.start <= post.at).sort((a, b) => b.start - a.start)[0]
+      ?? fits.sort((a, b) => a.start - b.start)[0];
     if (owner) owners.get(owner.p.id).push(post);
   }
   return owners;

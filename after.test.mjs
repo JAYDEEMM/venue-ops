@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { labelPrompt, parseLabels, summaryFacts, templateSummary, collectPosts, buildShow, mergeShows } from './after.mjs';
+import { labelPrompt, parseLabels, summaryFacts, templateSummary, collectPosts, buildShow, mergeShows, pickPosts } from './after.mjs';
 import { keywordLabel } from './after-rules.mjs';
 import { numbersOk } from './brief.mjs';
 
@@ -65,9 +65,11 @@ test('collectPosts reads comments of game threads for venues that have them', as
   const threads = [];
   const reddit = { ...fakeReddit, search: async (sub, q) => sub === 'KansasCityChiefs' ? [{ ...posts[0], id: `t-${q}`, url: 'x' }] : [],
     comments: async (id) => (threads.push(id), [{ ...posts[2], id: `${id}/c` }]) };
+  reddit.search = async (sub, q) => sub !== 'KansasCityChiefs' ? []
+    : [{ ...posts[0], id: 'pre', text: 'Pre Game Thread: 49ers' }, { ...posts[0], id: 'gt', text: 'Game Thread: 49ers at Chiefs' }, { ...posts[0], id: 'pgt', text: 'Post Game Thread: Chiefs win' }];
   const r = await collectPosts({ reddit, bluesky: null, plan, config });
   assert.ok(threads.length >= 1 && threads.length <= 2);
-  assert.ok(r.posts.some((p) => p.id.endsWith('/c')));
+  assert.ok(r.posts.filter((p) => p.id.endsWith('/c')).every((p) => p.fromThread === true));
   assert.deepEqual(r.missing, []);
 });
 
@@ -83,4 +85,36 @@ test('summaryFacts holds no post text and templateSummary passes numbersOk again
   assert.ok(!f.includes('SECRET-TEXT'));
   assert.ok(f.includes('49ers at Chiefs'));
   assert.ok(numbersOk(templateSummary(show), f));
+});
+
+test('collectPosts reads only the real game and post-game threads', async () => {
+  const threads = [], queries = [];
+  const reddit = { search: async (sub, q) => (queries.push(q), sub !== 'KansasCityChiefs' ? []
+    : [{ ...posts[0], id: 'pre', text: 'Pre Game Thread: 49ers' }, { ...posts[0], id: 'gt', text: 'Game Thread: 49ers at Chiefs' }, { ...posts[0], id: 'pgt', text: 'Post Game Thread: Chiefs win' }]),
+    comments: async (id) => (threads.push(id), []) };
+  await collectPosts({ reddit, bluesky: null, plan, config });
+  assert.deepEqual(threads.sort(), ['gt', 'pgt']);
+  assert.ok(queries.includes('title:"Game Thread"') && queries.includes('title:"Post Game Thread"'));
+});
+
+test('collectPosts searches the artist name in local subreddits for venues without game threads', async () => {
+  const seen = [];
+  const reddit = { search: async (sub, q) => (seen.push(`${sub}|${q}`), []), comments: async () => [] };
+  await collectPosts({ reddit, bluesky: null, plan: { ...plan, slug: 'tmobile', title: 'Sample Artist: The Big Tour' }, config });
+  assert.ok(seen.includes('kansascity|Sample Artist'));
+  assert.ok(seen.includes('kansascity|T-Mobile Center'));
+});
+
+test('pickPosts fills the cap with search hits before game-thread comments', () => {
+  const hit = (id, h) => ({ source: 'reddit', id, text: 'gate line took forever', at: Date.parse(`2026-12-27T${h}:00:00Z`), venue: 'arrowhead' });
+  const list = [hit('early', '15'), { ...hit('c1', '23'), fromThread: true }, { ...hit('c2', '22'), fromThread: true }, hit('late', '20'), { ...hit('off', '21'), text: 'what a game' }];
+  const { posts: kept, kw: labels } = pickPosts(list, config, 3);
+  assert.deepEqual(kept.map((p) => p.id), ['late', 'early', 'c1']);
+  assert.equal(labels.length, 3);
+});
+
+test('parseLabels leaves game-thread comments out when it falls back to keywords', () => {
+  const thread = [{ ...posts[0], fromThread: true }, posts[1]];
+  const { labels } = parseLabels('bad', thread, [kw[0], kw[1]]);
+  assert.deepEqual(labels, [{ topic: 'not venue', tone: 'neutral' }, kw[1]]);
 });

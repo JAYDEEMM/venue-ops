@@ -26,9 +26,8 @@ export function blueskyClient({ handle, password, fetchFn = fetch }) {
   };
 }
 
-const UA = 'script:venue-ops:v0.1';
-
 export function redditClient({ clientId, secret, username, password, fetchFn = fetch }) {
+  const UA = `script:venue-ops:v0.1 (by /u/${username})`; // the format Reddit asks for; generic agents get throttled
   let token;
   const ok = async (res) => { if (!res.ok) throw new Error(`Reddit ${res.status}`); return res.json(); };
   const login = async () => {
