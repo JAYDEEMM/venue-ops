@@ -10,16 +10,16 @@ const F = facts(event, result, recs);
 const reply = (text, status = 200) => async () => new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text }] } }] }), { status });
 
 test('facts list the score, parts and recommendations', () => {
-  for (const s of ['82', 'Peak', 'draw 90/100', '3600', '07:00', '10:00', 'Stock extra hot drinks']) assert.ok(F.includes(s), s);
+  for (const s of ['82', 'Peak', 'draw 90/100', '3600', '7:00 AM', '10:00 AM', 'Stock extra hot drinks']) assert.ok(F.includes(s), s);
 });
 
 test('numbersOk accepts only numbers that appear in the facts', () => {
-  assert.equal(numbersOk('Peak day (82/100): open lots at 07:00, gates at 10, staff 3,600.', F), true);
+  assert.equal(numbersOk('Peak day (82/100): open lots at 7:00 AM, gates at 10, staff 3,600.', F), true);
   assert.equal(numbersOk('Plan for 9,999 staff.', F), false);
 });
 
 test('geminiBrief returns text that uses only fact numbers', async () => {
-  const text = 'Expect a Peak day, 82/100. Open lots at 07:00 and gates at 10:00 with 3600 staff.';
+  const text = 'Expect a Peak day, 82/100. Open lots at 7:00 AM and gates at 10:00 AM with 3600 staff.';
   assert.equal(await geminiBrief(F, { key: 'k', model: 'm', fetchFn: reply(text) }), text);
 });
 
@@ -33,7 +33,7 @@ test('geminiBrief rejects invented numbers, errors, quota and a missing key', as
 test('templateBrief names the tier, score, main driver and times', () => {
   const t = templateBrief(event, result, recs);
   assert.match(t, /Peak demand \(82\/100\), driven mostly by draw/);
-  assert.match(t, /07:00/);
+  assert.match(t, /Open lots at 7:00 AM and gates at 10:00 AM/);
   assert.match(t, /Stock extra hot drinks/);
 });
 

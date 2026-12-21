@@ -1,17 +1,19 @@
 // The plain-English show-night brief. Gemini writes it from a list of facts; if Gemini fails, or uses any number
 // that isn't in the facts, a fixed template written from the same facts is used instead.
 
+import { clock } from './recommend.mjs';
+
 export function facts(event, result, recs) {
   return [
     `Event: ${event.title}`,
     `Venue: ${event.venue}`,
     `Date: ${event.date}`,
-    `Start: ${event.time ?? 'time TBA'}`,
+    `Start: ${clock(event.time)}`,
     `Demand: ${result.tier}, ${result.score}/100`,
     ...result.parts.map((p) => `Score part ${p.label}: ${p.points > 0 ? '+' : ''}${p.points} (${p.detail})`),
     `Staff: ${recs.staff}`,
-    `Lots open: ${recs.lotsOpen ?? 'not set (start time TBA)'}`,
-    `Gates open: ${recs.gatesOpen ?? 'not set (start time TBA)'}`,
+    `Lots open: ${recs.lotsOpen ? clock(recs.lotsOpen) : 'not set (start time TBA)'}`,
+    `Gates open: ${recs.gatesOpen ? clock(recs.gatesOpen) : 'not set (start time TBA)'}`,
     `Food and beverage: ${recs.fnbLevel}${recs.fnbNotes.length ? `; ${recs.fnbNotes.join('; ')}` : ''}`,
     `Premium areas: ${recs.premiumOpen ? 'open' : 'closed'}`,
   ].join('\n');
@@ -34,10 +36,10 @@ export function templateBrief(event, result, recs) {
   const top = [...result.parts].sort((a, b) => Math.abs(b.points) - Math.abs(a.points))[0];
   const driver = top && top.points !== 0 ? `driven mostly by ${top.label.toLowerCase()} (${top.detail})` : 'with no strong signal either way';
   const times = recs.lotsOpen
-    ? `Open lots at ${recs.lotsOpen} and gates at ${recs.gatesOpen}`
+    ? `Open lots at ${clock(recs.lotsOpen)} and gates at ${clock(recs.gatesOpen)}`
     : 'Start time TBA, so lot and gate times are not set yet';
   const notes = recs.fnbNotes.length ? ` ${recs.fnbNotes.join('. ')}.` : '';
-  return `${event.title}: ${result.tier} demand (${result.score}/100), ${driver}. ${times}; plan for ${recs.staff} staff and ${recs.fnbLevel} food and beverage.${notes} Premium areas ${recs.premiumOpen ? 'open' : 'closed'}.`;
+  return `${event.title}: ${result.tier} demand (${result.score}/100), ${driver}. ${times}; plan for ${recs.staff.toLocaleString('en-US')} staff and ${recs.fnbLevel} food and beverage.${notes} Premium areas ${recs.premiumOpen ? 'open' : 'closed'}.`;
 }
 
 export async function geminiBrief(factsText, { key, model, fetchFn = fetch }) {

@@ -9,6 +9,8 @@ const before = (time, minutes) => {
   const m = Number(time.slice(0, 2)) * 60 + Number(time.slice(3, 5)) - minutes;
   return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
 };
+// 24-hour 'HH:MM' to '7:00 AM'; null means no start time yet.
+export const clock = (t) => t ? new Date(`2000-01-01T${t}:00Z`).toLocaleTimeString('en-US', { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' }) : 'time TBA';
 const rank = (tier) => TIERS.findIndex(([, t]) => t === tier);
 
 export function recommend(result, venue, event, weather) {
