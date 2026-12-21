@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "arrowhead",
+    "name": "GEHA Field at Arrowhead Stadium",
+    "match": "arrowhead",
+    "seatgeekQuery": "arrowhead",
+    "mode": "intensity",
+    "lat": 39.0489,
+    "lon": -94.4839,
+    "capacity": { "value": 76416, "source": "https://en.wikipedia.org/wiki/Arrowhead_Stadium" }
+  },
+  {
+    "slug": "tmobile",
+    "name": "T-Mobile Center",
+    "match": "t-mobile center",
+    "seatgeekQuery": "t-mobile center",
+    "mode": "crowd",
+    "lat": 39.0975,
+    "lon": -94.58,
+    "capacity": { "value": 18972, "source": "https://en.wikipedia.org/wiki/T-Mobile_Center" }
+  }
+]
