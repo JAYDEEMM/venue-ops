@@ -1,0 +1,232 @@
+[
+ {
+  "name": "Enterprise Center",
+  "city": "St. Louis",
+  "state": "MO",
+  "lat": 38.6268,
+  "lon": -90.2026,
+  "capacity": 18096,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Enterprise_Center"
+ },
+ {
+  "name": "CHI Health Center",
+  "city": "Omaha",
+  "state": "NE",
+  "lat": 41.2628,
+  "lon": -95.9286,
+  "capacity": 18300,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/CHI_Health_Center_Omaha"
+ },
+ {
+  "name": "BOK Center",
+  "city": "Tulsa",
+  "state": "OK",
+  "lat": 36.1525,
+  "lon": -95.9963,
+  "capacity": 17839,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/BOK_Center"
+ },
+ {
+  "name": "Paycom Center",
+  "city": "Oklahoma City",
+  "state": "OK",
+  "lat": 35.4634,
+  "lon": -97.5151,
+  "capacity": 18203,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Paycom_Center"
+ },
+ {
+  "name": "INTRUST Bank Arena",
+  "city": "Wichita",
+  "state": "KS",
+  "lat": 37.6853,
+  "lon": -97.3307,
+  "capacity": 15004,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Intrust_Bank_Arena"
+ },
+ {
+  "name": "Wells Fargo Arena",
+  "city": "Des Moines",
+  "state": "IA",
+  "lat": 41.5917,
+  "lon": -93.6213,
+  "capacity": 16980,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Wells_Fargo_Arena_(Des_Moines)"
+ },
+ {
+  "name": "United Center",
+  "city": "Chicago",
+  "state": "IL",
+  "lat": 41.8807,
+  "lon": -87.6742,
+  "capacity": 23500,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/United_Center"
+ },
+ {
+  "name": "Target Center",
+  "city": "Minneapolis",
+  "state": "MN",
+  "lat": 44.9795,
+  "lon": -93.2761,
+  "capacity": 19356,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Target_Center"
+ },
+ {
+  "name": "Xcel Energy Center",
+  "city": "St. Paul",
+  "state": "MN",
+  "lat": 44.9448,
+  "lon": -93.101,
+  "capacity": 18064,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Xcel_Energy_Center"
+ },
+ {
+  "name": "Simmons Bank Arena",
+  "city": "North Little Rock",
+  "state": "AR",
+  "lat": 34.7712,
+  "lon": -92.2656,
+  "capacity": 18000,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Simmons_Bank_Arena"
+ },
+ {
+  "name": "FedExForum",
+  "city": "Memphis",
+  "state": "TN",
+  "lat": 35.1381,
+  "lon": -90.0506,
+  "capacity": 18119,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/FedExForum"
+ },
+ {
+  "name": "Bridgestone Arena",
+  "city": "Nashville",
+  "state": "TN",
+  "lat": 36.1592,
+  "lon": -86.7785,
+  "capacity": 19891,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Bridgestone_Arena"
+ },
+ {
+  "name": "American Airlines Center",
+  "city": "Dallas",
+  "state": "TX",
+  "lat": 32.7905,
+  "lon": -96.8103,
+  "capacity": 20000,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/American_Airlines_Center"
+ },
+ {
+  "name": "Dickies Arena",
+  "city": "Fort Worth",
+  "state": "TX",
+  "lat": 32.747,
+  "lon": -97.369,
+  "capacity": 14000,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Dickies_Arena"
+ },
+ {
+  "name": "Fiserv Forum",
+  "city": "Milwaukee",
+  "state": "WI",
+  "lat": 43.0451,
+  "lon": -87.9172,
+  "capacity": 17500,
+  "tier": "arena",
+  "source": "https://en.wikipedia.org/wiki/Fiserv_Forum"
+ },
+ {
+  "name": "The Dome at America's Center",
+  "city": "St. Louis",
+  "state": "MO",
+  "lat": 38.6328,
+  "lon": -90.1885,
+  "capacity": 67277,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/The_Dome_at_America%27s_Center"
+ },
+ {
+  "name": "Busch Stadium",
+  "city": "St. Louis",
+  "state": "MO",
+  "lat": 38.6226,
+  "lon": -90.1928,
+  "capacity": 44383,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/Busch_Stadium"
+ },
+ {
+  "name": "Soldier Field",
+  "city": "Chicago",
+  "state": "IL",
+  "lat": 41.8623,
+  "lon": -87.6167,
+  "capacity": 61500,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/Soldier_Field"
+ },
+ {
+  "name": "Wrigley Field",
+  "city": "Chicago",
+  "state": "IL",
+  "lat": 41.9484,
+  "lon": -87.6553,
+  "capacity": 41649,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/Wrigley_Field"
+ },
+ {
+  "name": "U.S. Bank Stadium",
+  "city": "Minneapolis",
+  "state": "MN",
+  "lat": 44.9736,
+  "lon": -93.2575,
+  "capacity": 66655,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/U.S._Bank_Stadium"
+ },
+ {
+  "name": "AT&T Stadium",
+  "city": "Arlington",
+  "state": "TX",
+  "lat": 32.7473,
+  "lon": -97.0945,
+  "capacity": 80000,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/AT%26T_Stadium"
+ },
+ {
+  "name": "Nissan Stadium",
+  "city": "Nashville",
+  "state": "TN",
+  "lat": 36.1665,
+  "lon": -86.7713,
+  "capacity": 69143,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/Nissan_Stadium"
+ },
+ {
+  "name": "Memorial Stadium",
+  "city": "Lincoln",
+  "state": "NE",
+  "lat": 40.8206,
+  "lon": -96.7056,
+  "capacity": 85458,
+  "tier": "stadium",
+  "source": "https://en.wikipedia.org/wiki/Memorial_Stadium_(Lincoln)"
+ }
+]
