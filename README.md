@@ -1,6 +1,6 @@
-# venue-ops: show-night planner
+# venue-ops: a venue toolkit for show-night operations and booking
 
-**Live:** [jaydeemm.github.io/venue-ops](https://jaydeemm.github.io/venue-ops/)
+**Live:** [show-night planner](https://jaydeemm.github.io/venue-ops/) · [booking](https://jaydeemm.github.io/venue-ops/booking.html)
 
 > Unofficial demo built on public data. Not affiliated with the Kansas City Chiefs, GEHA Field at Arrowhead Stadium, T-Mobile Center or any team or venue.
 
@@ -20,6 +20,22 @@ It covers two venues that need different questions answered:
 - Pick a venue and see every upcoming show with a demand gauge, tier (Low, Normal, High, Peak) and price trend.
 - Open a show for its plan, a short brief, and a table showing exactly which inputs moved the score and by how much.
 - Use **What-if** to plan a date that isn't on the calendar yet (Arrowhead has nothing between the end of the season and the next schedule release). Change the opponent or act, temperature, rain or nearby events and the plan updates instantly.
+
+## Booking: routing-gap finder
+
+[`booking.html`](https://jaydeemm.github.io/venue-ops/booking.html) answers the booker's question: which touring acts could we land, and which of our open dates should we offer them? Each venue gets the view that fits how its shows are booked.
+
+- **T-Mobile Center: routing gaps.** Arena tours travel city to city with days off between shows. The page lists tours that play within 500 miles of KC and have 1 to 4 days off before their next stop, where routing through KC adds at most 300 miles (straight line). It shows the days in that gap when T-Mobile Center has nothing booked. Longer breaks are breaks between legs of the tour, so they're skipped.
+- **Arrowhead: stadium tours that skip KC.** Stadium tours book 12 to 18 months out, so the page lists every stadium tour in the next 18 months that plays the region but not KC. For each, it suggests up to 3 open Friday, Saturday or Sunday dates within 10 days of the nearest regional show. Nothing is suggested from September through January, because stadium concerts are rare during football season and the next Chiefs schedule comes out around May.
+
+Every row shows the room sizes the tour plays, so you can judge fit, plus a pitch note. The pitch note is written by Gemini behind the same number check as the briefs, with a template fallback. Tours with any date within 50 miles of KC are left out and only counted. A date after the last event in the KC calendar is never called open; it shows "calendar not available, confirm availability".
+
+**Where the data comes from.** Searching every music event nationwide would be far too much, so the job works in two steps:
+
+1. It reads [`regional-venues.json`](regional-venues.json), a list of 15 arenas and 8 stadiums within 500 miles, each with its capacity and a source. It finds the acts booked at those venues.
+2. It pulls each act's full tour from the Ticketmaster Discovery API.
+
+The job stops at 2,000 Ticketmaster calls a run, leaving room in the free 5,000-a-day limit for other projects. One limit: tours not sold on Ticketmaster don't appear.
 
 ## How it works
 
@@ -64,17 +80,18 @@ Staffing levels, lot and gate opening times, F&B levels and premium-area rules a
 Needs Node 22 or later. There are no dependencies.
 
 ```bash
-node --test                 # 40 tests
+node --test                 # 73 tests
 node snapshot.mjs           # price snapshot (needs SEATGEEK_CLIENT_ID; skips cleanly without it)
 node build.mjs              # writes data/briefs.json (GEMINI_API_KEY optional: template briefs without it)
+node booking.mjs            # writes data/booking.json (needs TICKETMASTER_KEY, free at developer.ticketmaster.com)
 python3 -m http.server 8766 # then open http://localhost:8766
 ```
 
-GitHub secrets: `SEATGEEK_CLIENT_ID` and `GEMINI_API_KEY`. The what-if "Ask AI" button needs the Worker in [`worker/`](worker/README.md).
+GitHub secrets: `SEATGEEK_CLIENT_ID`, `TICKETMASTER_KEY` and `GEMINI_API_KEY`. The what-if "Ask AI" button needs the Worker in [`worker/`](worker/README.md).
 
 ## What I'd do next
 
-- **Booking advisor:** a second page that scores open dates and what competes with them, for deciding which holds to confirm.
+- **Booking:** add each venue's holds and offers, so the page can say which open dates are really open, not just free on the public calendar.
 - More venues (Kauffman Stadium, Children's Mercy Park, Starlight). Adding one is a single entry in `venues.json`.
 - Replace the assumed venue figures with real staffing and scan-rate data, and fit the weights to it.
 
