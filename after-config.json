@@ -3,8 +3,6 @@
   "Parking and traffic": [
    "parking",
    "parked",
-   "lot",
-   "lots",
    "traffic",
    "tailgate",
    "shuttle",
@@ -12,7 +10,8 @@
    "lyft",
    "rideshare",
    "exit",
-   "exiting"
+   "exiting",
+   "parking lot"
   ],
   "Entry and lines": [
    "line",
