@@ -69,11 +69,25 @@ async function pages(client, params) {
 const range = (start, end) => ({ 'datetime_utc.gte': start, 'datetime_utc.lte': end, sort: 'datetime_utc.asc' });
 const headliner = (e) => e.performers?.find((p) => p.primary) ?? e.performers?.[0];
 
+// SeatGeek sometimes adds the city or state to a venue's name ("CHI Health Center Omaha", "Memorial Stadium Nebraska").
+const STATES = { AR: 'arkansas', IA: 'iowa', IL: 'illinois', KS: 'kansas', MN: 'minnesota', MO: 'missouri', NE: 'nebraska',
+  OK: 'oklahoma', TN: 'tennessee', TX: 'texas', WI: 'wisconsin' };
+
 export async function venueId(client, row) {
+  if (row.seatgeekId) return row.seatgeekId; // pinned in regional-venues.json when SeatGeek's name differs
+  const ours = row.name.toLowerCase();
+  const names = new Set([ours, `${ours} ${row.city ?? ''}`.trim().toLowerCase(), `${ours} ${STATES[row.state] ?? ''}`.trim()]);
   const j = await client.get('/2/venues', { q: row.name, state: row.state, per_page: 25 });
-  const id = (j.venues ?? []).find((v) => v.name?.toLowerCase() === row.name.toLowerCase())?.id ?? null;
-  if (!id) console.warn(`SeatGeek: no exact venue match for ${row.name}`); // null is retried next run
-  return id;
+  const id = (j.venues ?? []).find((v) => names.has(v.name?.toLowerCase()))?.id ?? null;
+  if (id || !Number.isFinite(row.lat)) {
+    if (!id) console.warn(`SeatGeek: no venue match for ${row.name}`);
+    return id; // null is retried next run
+  }
+  // Renamed venues don't match by name: list what SeatGeek has at that spot, so its id can be pinned.
+  const near = await client.get('/2/venues', { lat: row.lat, lon: row.lon, range: '1mi', per_page: 10 });
+  const list = (near.venues ?? []).map((v) => `${v.name} (${v.id})`).join(', ') || 'nothing';
+  console.warn(`SeatGeek: no venue match for ${row.name}; nearby: ${list}`);
+  return null;
 }
 
 // attractionId keeps the name routing and the page already use; it holds the SeatGeek performer id.
