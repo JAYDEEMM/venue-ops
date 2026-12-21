@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:32:03.353Z",
+ "updated": "2026-12-21T23:43:43.527Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -19,15 +19,6 @@
      "delivered": false
     },
     {
-     "id": "sg-18266836",
-     "title": "VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs",
-     "date": "2026-12-27",
-     "type": "nfl",
-     "tier": "Normal",
-     "broadcast": null,
-     "delivered": false
-    },
-    {
      "id": "sg-18014286",
      "title": "San Francisco 49ers at Kansas City Chiefs",
      "date": "2026-12-27",
@@ -40,15 +31,6 @@
      "id": "espn-401873178",
      "title": "Las Vegas Raiders at Kansas City Chiefs",
      "date": "2027-01-09",
-     "type": "nfl",
-     "tier": "Normal",
-     "broadcast": null,
-     "delivered": false
-    },
-    {
-     "id": "sg-18280591",
-     "title": "VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs",
-     "date": "2027-01-10",
      "type": "nfl",
      "tier": "Normal",
      "broadcast": null,
@@ -101,28 +83,28 @@
        "type": "led-ribbon",
        "label": "LED ribbon board",
        "perShow": 1,
-       "shows": 9,
-       "inVenue": 607965.696,
+       "shows": 7,
+       "inVenue": 473167.87200000003,
        "broadcast": 0,
-       "value": 15199.142399999999
+       "value": 11829.196800000002
       },
       {
        "type": "pa-read",
        "label": "PA read before the start",
        "perShow": 1,
-       "shows": 6,
-       "inVenue": 315598.07999999996,
+       "shows": 4,
+       "inVenue": 210755.32799999998,
        "broadcast": 0,
-       "value": 4733.9712
+       "value": 3161.3299199999997
       },
       {
        "type": "concourse-booth",
        "label": "Concourse booth",
        "perShow": 1,
-       "shows": 9,
-       "inVenue": 168879.36,
+       "shows": 7,
+       "inVenue": 131435.52,
        "broadcast": 0,
-       "value": 10132.7616
+       "value": 7886.1312
       }
      ],
      "delivered": {
@@ -132,20 +114,20 @@
       "value": 0
      },
      "projected": {
-      "shows": 9,
-      "inVenue": 1092443.136,
+      "shows": 7,
+      "inVenue": 815358.72,
       "broadcast": 0,
-      "value": 30065.875199999995
+      "value": 22876.65792
      },
-     "inVenue": 1092443.136,
+     "inVenue": 815358.72,
      "broadcast": 0,
-     "value": 30065.875199999995,
-     "counted": 9,
+     "value": 22876.65792,
+     "counted": 7,
      "typical": 10,
-     "ratio": 0.055677546666666654,
-     "coverage": "based on 9 of a typical 10 shows",
-     "note": "Sample Bank's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $30,000 in media value across 9 shows, from 1.09M in-venue and 0 broadcast impressions. LED ribbon board was the strongest asset ($15,000). Value per show runs 0.056× the fee per show, based on 9 of a typical 10 shows.",
-     "noteSource": "template"
+     "ratio": 0.05446823314285715,
+     "coverage": "based on 7 of a typical 10 shows",
+     "note": "As you review your partnership for Sample Bank at GEHA Field at Arrowhead Stadium, please note that these figures for the projected 7 shows are estimates. We anticipate a total media value of $23,000, keeping in mind that the value per show is 0.054× the fee per show (based on 7 of a typical 10 shows).",
+     "noteSource": "ai"
     },
     {
      "id": "sample-brewing",
@@ -156,19 +138,19 @@
        "type": "field-signage",
        "label": "Field-level signage",
        "perShow": 1,
-       "shows": 6,
-       "inVenue": 428311.6799999999,
+       "shows": 4,
+       "inVenue": 286025.08799999993,
        "broadcast": 0,
-       "value": 12849.350399999996
+       "value": 8580.752639999997
       },
       {
        "type": "concourse-booth",
        "label": "Concourse booth",
        "perShow": 2,
-       "shows": 9,
-       "inVenue": 337758.72,
+       "shows": 7,
+       "inVenue": 262871.04,
        "broadcast": 0,
-       "value": 20265.5232
+       "value": 15772.2624
       }
      ],
      "delivered": {
@@ -178,20 +160,20 @@
       "value": 0
      },
      "projected": {
-      "shows": 9,
-      "inVenue": 766070.3999999999,
+      "shows": 7,
+      "inVenue": 548896.1279999999,
       "broadcast": 0,
-      "value": 33114.87359999999
+      "value": 24353.01504
      },
-     "inVenue": 766070.3999999999,
+     "inVenue": 548896.1279999999,
      "broadcast": 0,
-     "value": 33114.87359999999,
-     "counted": 9,
+     "value": 24353.01504,
+     "counted": 7,
      "typical": 10,
-     "ratio": 0.05256329142857142,
-     "coverage": "based on 9 of a typical 10 shows",
-     "note": "Sample Brewing's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $33,000 in media value across 9 shows, from 766,000 in-venue and 0 broadcast impressions. Concourse booth was the strongest asset ($20,000). Value per show runs 0.053× the fee per show, based on 9 of a typical 10 shows.",
-     "noteSource": "template"
+     "ratio": 0.049700030693877545,
+     "coverage": "based on 7 of a typical 10 shows",
+     "note": "As a reminder, these are estimates for Sample Brewing at GEHA Field at Arrowhead Stadium. The estimated media value is $24,000 across 7 shows, featuring field-level signage valued at $8,600 and a concourse booth valued at $16,000. Additionally, the value per show is 0.05× the fee per show (based on 7 of a typical 10 shows).",
+     "noteSource": "ai"
     },
     {
      "id": "sample-motors",
@@ -202,19 +184,19 @@
        "type": "naming-zone",
        "label": "Named club or plaza",
        "perShow": 1,
-       "shows": 9,
-       "inVenue": 236431.10399999996,
+       "shows": 7,
+       "inVenue": 184009.72799999997,
        "broadcast": 0,
-       "value": 14185.86624
+       "value": 11040.583679999998
       },
       {
        "type": "run-of-show-mention",
        "label": "Guest services welcome mention",
        "perShow": 1,
-       "shows": 9,
-       "inVenue": 337758.72,
+       "shows": 7,
+       "inVenue": 262871.04,
        "broadcast": 0,
-       "value": 3377.5872
+       "value": 2628.7104
       }
      ],
      "delivered": {
@@ -224,19 +206,19 @@
       "value": 0
      },
      "projected": {
-      "shows": 9,
-      "inVenue": 574189.8239999999,
+      "shows": 7,
+      "inVenue": 446880.7679999999,
       "broadcast": 0,
-      "value": 17563.453439999997
+      "value": 13669.294079999998
      },
-     "inVenue": 574189.8239999999,
+     "inVenue": 446880.7679999999,
      "broadcast": 0,
-     "value": 17563.453439999997,
-     "counted": 9,
+     "value": 13669.294079999998,
+     "counted": 7,
      "typical": 10,
-     "ratio": 0.7805979306666665,
-     "coverage": "based on 9 of a typical 10 shows",
-     "note": "Sample Motors' partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $18,000 in media value across 9 shows, from 574,000 in-venue and 0 broadcast impressions. Named club or plaza was the strongest asset ($14,000). Value per show runs 0.78× the fee per show, based on 9 of a typical 10 shows.",
+     "ratio": 0.7811025188571427,
+     "coverage": "based on 7 of a typical 10 shows",
+     "note": "Sample Motors' partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $14,000 in media value across 7 shows, from 447,000 in-venue and 0 broadcast impressions. Named club or plaza was the strongest asset ($11,000). Value per show runs 0.78× the fee per show, based on 7 of a typical 10 shows.",
      "noteSource": "template"
     }
    ]
