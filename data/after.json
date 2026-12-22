@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:48:39.344Z",
+ "updated": "2026-12-22T18:01:48.103Z",
  "sources": {
   "reddit": false,
   "bluesky": true
@@ -14,5 +14,81 @@
    "name": "T-Mobile Center"
   }
  ],
- "shows": []
+ "shows": [
+  {
+   "id": "espn-401873139",
+   "slug": "arrowhead",
+   "title": "New England Patriots at Kansas City Chiefs",
+   "date": "2026-12-21",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
+   "plan": {
+    "staff": 2800,
+    "gatesOpen": "17:45",
+    "lotsOpen": "15:15",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "total": 4,
+   "complaints": 1,
+   "bySource": {
+    "reddit": 0,
+    "bluesky": 4
+   },
+   "labels": "ai",
+   "missing": [],
+   "topics": [
+    {
+     "topic": "Concessions",
+     "posts": 1,
+     "complaints": 1,
+     "praise": 0,
+     "planned": "standard F&B"
+    },
+    {
+     "topic": "Seats and sound",
+     "posts": 3,
+     "complaints": 0,
+     "praise": 0,
+     "planned": "—"
+    }
+   ],
+   "links": [],
+   "summary": "For the event on Mon, Dec 21, 2026, fans shared 4 posts about the venue that included 1 complaint regarding concessions, which compared to our planned standard F&B. The other 3 posts focused on seats and sound with 0 complaints. We should look at concessions next time to address that feedback.",
+   "summarySource": "ai"
+  },
+  {
+   "id": "sg-18014282",
+   "slug": "arrowhead",
+   "title": "New England Patriots at Kansas City Chiefs",
+   "date": "2026-12-21",
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-21-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014282",
+   "plan": {
+    "staff": 2800,
+    "gatesOpen": "17:45",
+    "lotsOpen": "15:15",
+    "fnbLevel": "standard",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "total": 0,
+   "complaints": 0,
+   "bySource": {
+    "reddit": 0,
+    "bluesky": 0
+   },
+   "labels": "keyword",
+   "missing": [],
+   "topics": [],
+   "links": [],
+   "summary": "New England Patriots at Kansas City Chiefs: no fan posts about the venue were found.",
+   "summarySource": "template"
+  }
+ ]
 }
