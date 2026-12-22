@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:43:43.523Z",
+ "updated": "2026-12-22T00:01:48.753Z",
  "shows": [
   {
    "id": "sg-18014282",
@@ -204,8 +204,8 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the New England Patriots at Kansas City Chiefs game on Mon, Dec 21, 2026. Gates open at 5:45 PM before the show begins at 7:15 PM. Please follow the posted venue policies as you enter.",
-    "safety": "For your safety, please locate the nearest exits upon finding your seats for the New England Patriots at Kansas City Chiefs on Mon, Dec 21, 2026. Please follow the posted venue policies throughout the venue during the event starting at 7:15 PM."
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the New England Patriots at Kansas City Chiefs game on Mon, Dec 21, 2026. Gates open at 5:45 PM before the 7:15 PM start. Please follow the posted venue policies.",
+    "safety": "For your safety, please locate the nearest exits upon entering GEHA Field at Arrowhead Stadium. Please follow the posted venue policies during the New England Patriots at Kansas City Chiefs event on Mon, Dec 21, 2026."
    },
    "scriptSource": "ai"
   },
@@ -424,10 +424,10 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the San Francisco 49ers at Kansas City Chiefs event on Sun, Dec 27, 2026. Gates open at 1:25 PM, and the show will begin at 3:25 PM. Please follow the posted venue policies.",
-    "safety": "For your safety at GEHA Field at Arrowhead Stadium during the San Francisco 49ers at Kansas City Chiefs show on Sun, Dec 27, 2026, please locate the nearest exits near your seats. Please follow the posted venue policies."
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for San Francisco 49ers at Kansas City Chiefs. Gates are now open. The show starts at 3:25 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy San Francisco 49ers at Kansas City Chiefs."
    },
-   "scriptSource": "ai"
+   "scriptSource": "template"
   },
   {
    "id": "sg-18573521",
@@ -632,10 +632,10 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra. Gates open at 2:00 PM for the event on Tue, Dec 29, 2026. The show will start at 3:00 PM.",
-    "safety": "Please locate the nearest exits for your safety. Please follow the posted venue policies. Enjoy the Trans-Siberian Orchestra show on Tue, Dec 29, 2026."
+    "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra. Gates are now open. The show starts at 3:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra."
    },
-   "scriptSource": "ai"
+   "scriptSource": "template"
   },
   {
    "id": "sg-18573526",
@@ -876,9 +876,9 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra on Tue, Dec 29, 2026. Gates open at 6:30 PM, and the show will begin at 7:30 PM. Please follow the posted venue policies.",
-    "safety": "For your safety, please locate the exits nearest to your seats upon arrival. Please follow the posted venue policies at all times during the event.",
-    "weather": "Current outside temperature is 38°F, and we have stocked extra hot drinks for your comfort."
+    "gates": "Welcome to T-Mobile Center for the Trans-Siberian Orchestra on Tue, Dec 29, 2026. Gates open at 6:30 PM. Please follow the posted venue policies.",
+    "safety": "Please locate the nearest exits for your safety at T-Mobile Center. Please follow the posted venue policies.",
+    "weather": "The weather is 38°F today. We have stocked extra hot drinks for your comfort."
    },
    "scriptSource": "ai"
   },

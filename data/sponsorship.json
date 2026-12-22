@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:43:43.527Z",
+ "updated": "2026-12-22T00:01:48.756Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -126,8 +126,8 @@
      "typical": 10,
      "ratio": 0.05446823314285715,
      "coverage": "based on 7 of a typical 10 shows",
-     "note": "As you review your partnership for Sample Bank at GEHA Field at Arrowhead Stadium, please note that these figures for the projected 7 shows are estimates. We anticipate a total media value of $23,000, keeping in mind that the value per show is 0.054× the fee per show (based on 7 of a typical 10 shows).",
-     "noteSource": "ai"
+     "note": "Sample Bank's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $23,000 in media value across 7 shows, from 815,000 in-venue and 0 broadcast impressions. LED ribbon board was the strongest asset ($12,000). Value per show runs 0.054× the fee per show, based on 7 of a typical 10 shows.",
+     "noteSource": "template"
     },
     {
      "id": "sample-brewing",
@@ -172,8 +172,8 @@
      "typical": 10,
      "ratio": 0.049700030693877545,
      "coverage": "based on 7 of a typical 10 shows",
-     "note": "As a reminder, these are estimates for Sample Brewing at GEHA Field at Arrowhead Stadium. The estimated media value is $24,000 across 7 shows, featuring field-level signage valued at $8,600 and a concourse booth valued at $16,000. Additionally, the value per show is 0.05× the fee per show (based on 7 of a typical 10 shows).",
-     "noteSource": "ai"
+     "note": "Sample Brewing's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $24,000 in media value across 7 shows, from 549,000 in-venue and 0 broadcast impressions. Concourse booth was the strongest asset ($16,000). Value per show runs 0.05× the fee per show, based on 7 of a typical 10 shows.",
+     "noteSource": "template"
     },
     {
      "id": "sample-motors",

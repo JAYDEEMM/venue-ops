@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:43:19.250Z",
+ "updated": "2026-12-22T00:01:23.265Z",
  "hasPrices": true,
  "venues": [
   {
@@ -86,7 +86,7 @@
      "assumption"
     ]
    },
-   "brief": "GEHA Field at Arrowhead Stadium hosts the New England Patriots at Kansas City Chiefs on 2026-12-21 with a staff of 2800 and normal demand at 41/100. Lots open at 3:15 PM, gates open at 5:45 PM, and the event starts at 7:15 PM. Food and beverage service will be standard and all premium areas are open. Weather conditions show 55°F with 0 mm rain or snow and 0 big events nearby within 3 hours.",
+   "brief": "GEHA Field at Arrowhead Stadium hosts the New England Patriots at Kansas City Chiefs on 2026-12-21 with normal demand of 41/100 and 2800 staff. Lots open at 3:15 PM, gates open at 5:45 PM, and the event starts at 7:15 PM. Food and beverage will be standard with premium areas open. Weather conditions feature 55°F with 0 mm rain or snow.",
    "briefSource": "ai"
   },
   {
@@ -161,7 +161,7 @@
      "assumption"
     ]
    },
-   "brief": "GEHA Field at Arrowhead Stadium hosts the San Francisco 49ers at Kansas City Chiefs on 2026-12-27, with lots open at 10:25 AM and gates open at 1:25 PM before the 3:25 PM start. Demand is high at 63/100, driven by competing events nearby and a draw of 56/100. Operations require 3200 staff, with heavy food and beverage service and premium areas open.",
+   "brief": "GEHA Field at Arrowhead Stadium hosts the San Francisco 49ers at Kansas City Chiefs on 2026-12-27, with lots open at 10:25 AM and gates open at 1:25 PM before the 3:25 PM start. Demand is high at 63/100, driven by competing events nearby and a favorable draw score. Operations require 3200 staff, with premium areas open and heavy food and beverage service.",
    "briefSource": "ai"
   },
   {
@@ -236,7 +236,7 @@
      "assumption"
     ]
    },
-   "brief": "For the Trans-Siberian Orchestra event at T-Mobile Center on 2026-12-29, parking lots open at 1:00 PM and gates open at 2:00 PM before the 3:00 PM start. Demand is normal at 45/100, influenced by one competing event nearby within 3 hours and 45°F weather with 0 mm rain or snow. Operations will feature a staff of 500, standard food and beverage service, and closed premium areas.",
+   "brief": "For the Trans-Siberian Orchestra event at T-Mobile Center on 2026-12-29, lots open at 1:00 PM and gates open at 2:00 PM before the 3:00 PM start. Demand is normal at 45/100, driven by standard food and beverage operations with premium areas closed. A staff of 500 will manage the venue alongside one competing event nearby within 3 hours.",
    "briefSource": "ai"
   },
   {
@@ -313,7 +313,7 @@
      "assumption"
     ]
    },
-   "brief": "For the Trans-Siberian Orchestra event at T-Mobile Center on 2026-12-29, demand is normal at 40/100 with 2 big events nearby within 3 hours. Parking lots open at 5:30 PM, gates open at 6:30 PM, and the show starts at 7:30 PM with a total staff of 500. Operations feature standard food and beverage service with instructions to stock extra hot drinks, while premium areas remain closed.",
+   "brief": "For the 2026-12-29 event featuring the Trans-Siberian Orchestra at T-Mobile Center, demand is normal at 40/100 with 500 staff scheduled. Lots open at 5:30 PM, gates open at 6:30 PM, and the show starts at 7:30 PM. Food and beverage operations are standard with instructions to stock extra hot drinks, while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -379,7 +379,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight brings the Las Vegas Raiders at Kansas City Chiefs at GEHA Field at Arrowhead Stadium on 2027-01-09 with the start time TBA. Operations will be managed by 2800 staff members while demand is normal at 56/100 and premium areas remain open. Food and beverage service is set to standard, and lots and gates open times are not set due to the start time TBA.",
+   "brief": "For the Las Vegas Raiders at Kansas City Chiefs event at GEHA Field at Arrowhead Stadium on 2027-01-09, demand is normal at 56 out of 100 with a start time of time TBA. Operations will be supported by 2800 staff members, with standard food and beverage service and premium areas open. Parking lots open and gates open are both not set due to the start time TBA.",
    "briefSource": "ai"
   },
   {
@@ -450,7 +450,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight GEHA Field at Arrowhead Stadium hosts the Las Vegas Raiders at Kansas City Chiefs event on 2027-01-10 with a start time TBA. Demand is normal at 56/100, and staffing is set at 2800 personnel. Premium areas are open while lots open, gates open, and food and beverage operations follow standard procedures.",
+   "brief": "Tonight's event is the Las Vegas Raiders at Kansas City Chiefs at GEHA Field at Arrowhead Stadium on 2027-01-10 with the start time TBA. Demand is normal at 56 out of 100, and staffing is set at 2800 personnel. Premium areas will be open while lots and gates open times are not set due to the start time being TBA. Food and beverage operations will run as standard.",
    "briefSource": "ai"
   },
   {
@@ -521,7 +521,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight T-Mobile Center hosts Monster Jam with lots opening at 5:00 PM and gates opening at 6:00 PM before the event starts at 7:00 PM. Operations will be supported by 500 staff members managing standard food and beverage service while premium areas remain closed. Demand is normal at 45/100, impacted by 4 big events nearby within 3 hours despite a +5 boost for Friday.",
+   "brief": "For the Monster Jam event at T-Mobile Center on 2027-01-15, lots open at 5:00 PM and gates open at 6:00 PM before the event starts at 7:00 PM. The event features a staff of 500 with standard food and beverage service, while premium areas remain closed. Demand is normal at 45/100, impacted by four big events nearby within three hours despite the Friday scheduling.",
    "briefSource": "ai"
   },
   {
@@ -592,7 +592,7 @@
      "assumption"
     ]
    },
-   "brief": "Monster Jam takes place at T-Mobile Center on 2027-01-16 with normal demand and a staff of 500. Lots open at 10:00 AM and gates open at 11:00 AM for the 12:00 PM start. Food and beverage service will be standard, and premium areas will remain closed.",
+   "brief": "For the event Monster Jam at T-Mobile Center on 2027-01-16, demand is normal at 45/100 with two big competing events nearby within three hours and a Saturday bonus. Lots open at 10:00 AM and gates open at 11:00 AM for the 12:00 PM start, requiring a staff of 500. Food and beverage service will be standard while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -663,7 +663,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight, T-Mobile Center hosts Monster Jam with normal demand and a staff of 500. Lots open at 4:00 PM and gates open at 5:00 PM for the 6:00 PM event. Food and beverage service will be standard while premium areas remain closed.",
+   "brief": "Monster Jam takes place at T-Mobile Center on 2027-01-16 with a normal demand score of 45 out of 100 and a staff of 500. Lots open at 4:00 PM and gates open at 5:00 PM for the 6:00 PM start time. Food and beverage operations will be standard while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -734,7 +734,7 @@
      "assumption"
     ]
    },
-   "brief": "For the upcoming Monster Jam event at T-Mobile Center on 2027-01-17, parking lots will open at 10:00 AM and gates will open at 11:00 AM before the show starts at 12:00 PM. Demand is rated as normal with a score of 45/100, influenced by one competing big event nearby within three hours. Operations will feature standard food and beverage service with premium areas closed, supported by a staff of 500.",
+   "brief": "Monster Jam takes place at T-Mobile Center on 2027-01-17 with a normal demand score of 45/100 and 500 staff members scheduled. Lots open at 10:00 AM, gates open at 11:00 AM, and the event starts at 12:00 PM. Food and beverage operations will be standard, and all premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -805,7 +805,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight's event is TBD at Kansas City Chiefs - AFC Wild Card at GEHA Field at Arrowhead Stadium on 2027-01-17, with the start time TBA. Demand is normal at 50/100, and standard food and beverage service will be provided while premium areas remain open. A total staff of 2800 is assigned, with parking lots and gates opening times currently not set due to the TBA start time.",
+   "brief": "Tonight's event is TBD at Kansas City Chiefs - AFC Wild Card at GEHA Field at Arrowhead Stadium on 2027-01-17 with a start time of time TBA. Demand is normal at 50/100, and the staff count is set at 2800 personnel. Lots open and gates open are both not set due to the start time TBA. Food and beverage service will be standard and premium areas remain open.",
    "briefSource": "ai"
   },
   {
@@ -871,7 +871,7 @@
      "assumption"
     ]
    },
-   "brief": "For the Winter Jam event at T-Mobile Center on 2027-01-23, lots open at 4:00 PM and gates open at 5:00 PM ahead of the 6:00 PM start time. The event features standard food and beverage service with premium areas closed and a staff of 500. Expected demand is normal at 45/100, impacted by eight competing big events nearby within three hours.",
+   "brief": "T-Mobile Center will host Winter Jam on 2027-01-23, with the event beginning at 6:00 PM. Lots open at 4:00 PM and gates open at 5:00 PM, operating with a staff of 500. Food and beverage service will be standard while premium areas are closed.",
    "briefSource": "ai"
   },
   {
@@ -942,7 +942,7 @@
      "assumption"
     ]
    },
-   "brief": "GEHA Field at Arrowhead Stadium will host TBD at Kansas City Chiefs - AFC Divisional Round on 2027-01-24 with a start time TBA and normal demand of 50/100. Staff operations will be supported by 2800 personnel while premium areas remain open and food and beverage service operates as standard. Because the start time is TBA, the lots open time, gates open time, weather score, and competing events score are currently not set.",
+   "brief": "GEHA Field at Arrowhead Stadium will host TBD at Kansas City Chiefs - AFC Divisional Round on 2027-01-24 with a start time TBA and normal demand of 50/100. Staffing is set at 2800 personnel, with lots open and gates open listed as not set due to the TBA start time. Food and beverage operations will be standard, and all premium areas will be open for the event.",
    "briefSource": "ai"
   },
   {
@@ -1013,7 +1013,7 @@
      "assumption"
     ]
    },
-   "brief": "GEHA Field at Arrowhead Stadium hosts the TBD at Kansas City Chiefs - AFC Championship on 2027-01-31 with the start time TBA. Demand is normal at 50/100, and staff is 2800. Food and beverage will be standard while premium areas are open. Lots open and gates open are not set (start time TBA).",
+   "brief": "Tonight is the Kansas City Chiefs AFC Championship event at GEHA Field at Arrowhead Stadium on 2027-01-31. Demand is normal at 50/100, and staffing is set at 2800 personnel. Premium areas are open with standard food and beverage service. Start time, lots open, and gates open are currently TBA and not set.",
    "briefSource": "ai"
   },
   {
@@ -1079,7 +1079,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center will host the WIN for KC - Women’s Sports Awards on 2027-02-03, with lots opening at 9:30 AM and gates opening at 10:30 AM before the 11:30 AM start. Operations require 500 staff members to support normal demand. Food and beverage service will be standard, and all premium areas will remain closed for the event.",
+   "brief": "T-Mobile Center will host the WIN for KC - Women’s Sports Awards on 2027-02-03, featuring standard food and beverage service with premium areas closed. Lots open at 9:30 AM and gates open at 10:30 AM for the 11:30 AM event. Operations will be supported by 500 staff members to accommodate normal demand with a 50/100 score.",
    "briefSource": "ai"
   },
   {
@@ -1150,7 +1150,7 @@
      "assumption"
     ]
    },
-   "brief": "For the LOVB All-Star Match at T-Mobile Center on 2027-02-13, demand is normal at 45/100 with staff numbering 500. Lots open at 3:00 PM and gates open at 4:00 PM ahead of the 5:00 PM start. Food and beverage service will be standard while premium areas remain closed.",
+   "brief": "For the LOVB All-Star Match at T-Mobile Center on 2027-02-13, demand is normal at 45/100 with staff numbering 500. Lots open at 3:00 PM and gates open at 4:00 PM ahead of the 5:00 PM start time. Food and beverage operations will be standard while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -1221,7 +1221,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center hosts Dancing with the Stars: Live! - 2027 Tour on 2027-02-24 with a start time TBA. Staff count is set at 500, with lots open and gates open listed as not set due to the start time TBA. Food and beverage operations will be standard, and premium areas are closed. Demand is normal at 50/100.",
+   "brief": "T-Mobile Center will host Dancing with the Stars: Live! - 2027 Tour on 2027-02-24 with the start time TBA. Demand is normal at 50/100, and the venue will utilize 500 staff. Food and beverage service will be standard while all premium areas are closed. Additionally, lots open and gates open are not set because of the start time TBA.",
    "briefSource": "ai"
   },
   {
@@ -1292,7 +1292,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight at T-Mobile Center, we are hosting Phoebe Bridgers with Paper Wings starting at 7:30 PM on 2027-02-26, with normal demand at 45/100 and a staff of 500. Lots open at 5:30 PM and gates open at 6:30 PM. Food and beverage service will be standard, and premium areas will remain closed.",
+   "brief": "Phoebe Bridgers with Paper Wings takes place at T-Mobile Center on 2027-02-26 with a start time of 7:30 PM and normal demand. Lots open at 5:30 PM followed by gates opening at 6:30 PM. Operations will feature 500 staff, standard food and beverage, and closed premium areas.",
    "briefSource": "ai"
   },
   {
@@ -1363,7 +1363,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight is the Big 12 Womens Basketball Tournament - Session 1 at T-Mobile Center on 2027-03-03, with demand at normal 50/100 and 500 staff. Lots open at 9:00 AM and gates open at 10:00 AM for the 11:00 AM start. Food and beverage service is standard, and all premium areas remain closed.",
+   "brief": "For the Big 12 Womens Basketball Tournament - Session 1 at T-Mobile Center on 2027-03-03, parking lots open at 9:00 AM and gates open at 10:00 AM before the event starts at 11:00 AM. Demand is normal at 50/100, supported by 500 staff members. Food and beverage service will be standard, and all premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -1434,7 +1434,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center hosts the Big 12 Womens Basketball Tournament - Session 2 on 2027-03-03, with lots open at 3:30 PM and gates open at 4:30 PM ahead of the 5:30 PM start. Demand is normal at 45/100, with 1 big event nearby within 3 hours affecting the score by -5. Operations will be supported by 500 staff, featuring standard food and beverage service while premium areas remain closed.",
+   "brief": "T-Mobile Center will host the Big 12 Womens Basketball Tournament - Session 2 on 2027-03-03, with the event starting at 5:30 PM. Lots open at 3:30 PM and gates open at 4:30 PM, supported by 500 staff for a normal demand of 45/100. Food and beverage service will be standard and premium areas will remain closed. Note that there is 1 big event nearby within 3 hours.",
    "briefSource": "ai"
   },
   {
@@ -1505,8 +1505,8 @@
      "assumption"
     ]
    },
-   "brief": "Big 12 Womens Basketball Tournament - All Sessions: Normal demand (50/100), with no strong signal either way. Start time TBA, so lot and gate times are not set yet; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
+   "brief": "For the Big 12 Womens Basketball Tournament - All Sessions at T-Mobile Center on 2027-03-03 with start time TBA, expected demand is normal at 50/100. Staffing is set at 500, with lots open and gates open listed as not set due to the start time TBA. Food and beverage operations will be standard while premium areas remain closed.",
+   "briefSource": "ai"
   },
   {
    "id": "sg-18738109",
@@ -1718,7 +1718,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight's event at T-Mobile Center is the Big 12 Womens Basketball Tournament - Session 5 on 2027-03-05, with demand noted as normal at 55/100 and a staff of 500. Lots open at 9:00 AM and gates open at 10:00 AM ahead of the 11:00 AM start time. Food and beverage operations will be standard, and premium areas will remain closed.",
+   "brief": "For the Big 12 Womens Basketball Tournament - Session 5 at T-Mobile Center on 2027-03-05, operations will be supported by 500 staff members with normal demand expected at 55/100. Lots open at 9:00 AM and gates open at 10:00 AM ahead of the 11:00 AM start time. Food and beverage service will be standard, and premium areas will remain closed.",
    "briefSource": "ai"
   },
   {
@@ -1789,7 +1789,7 @@
      "assumption"
     ]
    },
-   "brief": "For the Big 12 Womens Basketball Tournament - Session 6 at T-Mobile Center on 2027-03-05, parking lots open at 3:30 PM and gates open at 4:30 PM ahead of the 5:30 PM start. Operations will be supported by 500 staff members, utilizing standard food and beverage service with premium areas remaining closed. Demand is normal at 45/100, driven by Friday scheduling despite competition from 6 nearby events within 3 hours.",
+   "brief": "Tonight T-Mobile Center hosts the Big 12 Womens Basketball Tournament - Session 6 with normal demand of 45 out of 100. Lots open at 3:30 PM, gates open at 4:30 PM, and the event starts at 5:30 PM on 2027-03-05. Operations feature 500 staff members, standard food and beverage service, and closed premium areas. Note that there are 6 big events nearby within 3 hours impacting the score.",
    "briefSource": "ai"
   },
   {
@@ -1860,7 +1860,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight is the Big 12 Womens Basketball Tournament - Session 7 at T-Mobile Center on 2027-03-06 with a normal demand score of 55 out of 100. Lots open at 1:00 PM, gates open at 2:00 PM, and the event starts at 3:00 PM. Operations will be supported by 500 staff members utilizing standard food and beverage service while premium areas remain closed.",
+   "brief": "T-Mobile Center hosts the Big 12 Womens Basketball Tournament - Session 7 on 2027-03-06, operating with normal demand at 55 out of 100 and a staff of 500. Parking lots open at 1:00 PM and gates open at 2:00 PM before the event starts at 3:00 PM. Food and beverage service will be standard, and premium areas will remain closed for this session.",
    "briefSource": "ai"
   },
   {
@@ -1931,7 +1931,7 @@
      "assumption"
     ]
    },
-   "brief": "For the Big 12 Womens Basketball Tournament - Session 8 at T-Mobile Center on 2027-03-07, demand is normal at 40/100 with competing events negatively impacting the score. Parking lots open at 2:00 PM and gates open at 3:00 PM ahead of the 4:00 PM start time. Operations will be supported by 500 staff members, utilizing standard food and beverage service while premium areas remain closed.",
+   "brief": "Tonight is the Big 12 Womens Basketball Tournament - Session 8 at T-Mobile Center on 2027-03-07 with normal demand at 40/100 and 500 staff members. Parking lots open at 2:00 PM and gates open at 3:00 PM before the event starts at 4:00 PM. Food and beverage service is standard, while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -2002,7 +2002,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight is the Big 12 Mens Basketball Tournament - Session 2 at T-Mobile Center on 2027-03-09, with the start time TBA. Demand is normal at 50/100, and staffing is set at 500 personnel. Lots open and gates open are not set due to the start time TBA. Food and beverage service will be standard, and premium areas are closed.",
+   "brief": "Event: Big 12 Mens Basketball Tournament - Session 2 at T-Mobile Center on 2027-03-09 has a start time TBA and normal demand of 50/100. Staff is 500, with lots open and gates open listed as not set. Food and beverage is standard while premium areas are closed.",
    "briefSource": "ai"
   },
   {
@@ -2073,7 +2073,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center is hosting the Big 12 Mens Basketball Tournament - Session 1 on 2027-03-09 with the start time TBA. Demand is normal at 50/100, and operations will be supported by 500 staff members. Food and beverage service is standard, while premium areas are closed.",
+   "brief": "Tonight T-Mobile Center hosts the Big 12 Mens Basketball Tournament - Session 1 on 2027-03-09 with the start time TBA. Demand is normal at 50/100, and staffing is set at 500 personnel. Lots open and gates open are not set due to the start time TBA. Food and beverage operations are standard while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -2144,7 +2144,7 @@
      "assumption"
     ]
    },
-   "brief": "For the Big 12 Mens Basketball Tournament - All Sessions at T-Mobile Center on 2027-03-09, the start time is TBA and demand is normal with a score of 50/100. Staffing is set at 500 personnel, with standard food and beverage service and premium areas closed. Lots open and gates open are currently not set due to the start time being TBA.",
+   "brief": "For the T-Mobile Center event on 2027-03-09 featuring the Big 12 Mens Basketball Tournament - All Sessions, the start time is currently TBA. Demand is normal at 50/100, and premium areas are closed with standard food and beverage service. Staffing is set at 500, while lots open and gates open are not set due to the start time being TBA.",
    "briefSource": "ai"
   },
   {
@@ -2215,7 +2215,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight T-Mobile Center hosts Session 3 of the Big 12 Mens Basketball Tournament on 2027-03-10 with a start time TBA. Demand is normal at 50/100, and operations will be supported by 500 staff members. Food and beverage service is standard, while premium areas remain closed and lot and gate opening times are not yet set.",
+   "brief": "For the Big 12 Mens Basketball Tournament - Session 3 at T-Mobile Center on 2027-03-10, the start time is TBA. Demand is normal at 50/100, supported by 500 staff members. Food and beverage service will be standard, and premium areas remain closed with parking and gate times not set due to the TBA start time.",
    "briefSource": "ai"
   },
   {
@@ -2286,7 +2286,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center is hosting the Big 12 Mens Basketball Tournament - Session 4 on 2027-03-10 with a start time TBA. Expected demand is normal with a score of 50/100, and staffing is set at 500 personnel. Food and beverage operations will be standard, while premium areas remain closed. Lots open and gates open are currently not set due to the start time being TBA.",
+   "brief": "Tonight is the Big 12 Mens Basketball Tournament - Session 4 at T-Mobile Center on 2027-03-10, with the start time TBA. Demand is normal at 50/100, and staffing is set at 500 personnel. Lots open and gates open are currently not set due to the TBA start time. Food and beverage operations are standard, and premium areas will remain closed.",
    "briefSource": "ai"
   },
   {
@@ -2357,7 +2357,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center hosts the Big 12 Mens Basketball Tournament - Session 5 on 2027-03-11 with a normal demand of 50/100. The start time is time TBA, meaning lots open and gates open are not set (start time TBA). Operations require 500 staff, standard food and beverage, and closed premium areas.",
+   "brief": "For the Big 12 Mens Basketball Tournament - Session 5 at T-Mobile Center on 2027-03-11, demand is normal with a score of 50/100 and a start time of TBA. The operation will be supported by 500 staff members, utilizing standard food and beverage service while premium areas remain closed. Parking lots and gates open are currently not set due to the start time being TBA.",
    "briefSource": "ai"
   },
   {
@@ -2428,7 +2428,7 @@
      "assumption"
     ]
    },
-   "brief": "The T-Mobile Center is hosting the Big 12 Mens Basketball Tournament - Session 6 on 2027-03-11 with a start time TBA. Demand is normal at 50/100, and staffing is set at 500 personnel. Premium areas will remain closed, while food and beverage operations run standard service.",
+   "brief": "For the event Big 12 Mens Basketball Tournament - Session 6 at T-Mobile Center on 2027-03-11, the start time is TBA. Demand is normal at 50/100, and the staff requirement is 500. Lots open and gates open are not set because the start time is TBA, while food and beverage will be standard and premium areas are closed.",
    "briefSource": "ai"
   },
   {
@@ -2499,7 +2499,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight, T-Mobile Center hosts Session 7 of the Big 12 Mens Basketball Tournament with a normal demand score of 55 out of 100 and a Friday day score of plus 5. Operations require 500 staff members, while start time, lots open, and gates open are currently TBA. Food and beverage service is standard, and premium areas will remain closed.",
+   "brief": "T-Mobile Center will host the Big 12 Mens Basketball Tournament - Session 7 on 2027-03-12 with a start time TBA. Demand is normal at 55/100, and the venue will utilize 500 staff. Food and beverage will be standard, premium areas are closed, and lots open as well as gates open are not set.",
    "briefSource": "ai"
   },
   {
@@ -2570,7 +2570,7 @@
      "assumption"
     ]
    },
-   "brief": "Tonight, T-Mobile Center hosts Session 8 of the Big 12 Mens Basketball Tournament on 2027-03-13 with the start time TBA. Demand is normal at 55 out of 100, supported by a staff of 500 working the event. Food and beverage operations will be standard, and premium areas will remain closed.",
+   "brief": "T-Mobile Center hosts the Big 12 Mens Basketball Tournament - Session 8 on 2027-03-13 with normal demand of 55/100 and 500 staff members. The start time is time TBA, so lots open and gates open are not set. Food and beverage operations will be standard while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -2641,7 +2641,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center hosts Jhene Aiko with Swae Lee and Karri on 2027-03-15, with lots open at 5:30 PM and gates open at 6:30 PM before the 7:30 PM start. Demand is normal at 50/100 with a staff of 500. Food and beverage operations are standard and premium areas are closed. There are 0 big events nearby within 3 hours.",
+   "brief": "T-Mobile Center hosts Jhene Aiko with Swae Lee and Karri on 2027-03-15, with parking lots opening at 5:30 PM and gates opening at 6:30 PM before the event begins at 7:30 PM. Expected demand is normal with a score of 50/100, supported by a staff of 500 working the show. Food and beverage operations will run as standard, while all premium areas remain closed for the evening.",
    "briefSource": "ai"
   },
   {
@@ -2712,7 +2712,7 @@
      "assumption"
     ]
    },
-   "brief": "Hans Zimmer takes place at T-Mobile Center on 2027-03-19, with lots opening at 6:00 PM, gates opening at 7:00 PM, and the show starting at 8:00 PM. Operations will be supported by 500 staff, providing standard food and beverage while premium areas remain closed. Demand is normal at 45/100, though there are 4 big events nearby within 3 hours.",
+   "brief": "T-Mobile Center will host Hans Zimmer on 2027-03-19 with a normal demand of 45/100 and a staff of 500. Lots open at 6:00 PM and gates open at 7:00 PM before the show starts at 8:00 PM. Food and beverage service will be standard while premium areas remain closed. Operations should also account for 4 big competing events nearby within 3 hours.",
    "briefSource": "ai"
   },
   {
@@ -2783,7 +2783,7 @@
      "assumption"
     ]
    },
-   "brief": "The Harlem Globetrotters event takes place at T-Mobile Center on 2027-03-20 with a normal demand score of 50/100 and 500 staff members on duty. Lots open at 12:00 PM and gates open at 1:00 PM for the 2:00 PM start time. Food and beverage service will be standard and premium areas are closed.",
+   "brief": "For the Harlem Globetrotters event at T-Mobile Center on 2027-03-20, lots open at 12:00 PM and gates open at 1:00 PM ahead of the 2:00 PM start. Operations will be supported by 500 staff members managing standard food and beverage service while premium areas remain closed. Demand is normal at 50/100, influenced by Saturday scheduling and one competing nearby event.",
    "briefSource": "ai"
   },
   {
@@ -2854,7 +2854,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center hosts the NCAA Men's Basketball Tournament Midwest Regional - Session 1 on 2027-03-26, with the start time TBA. Demand is normal at 55/100, driven by a +5 score for Friday, while weather and competing events score 0 due to the TBA start time. Operations require 500 staff members, lots and gates open are not set, food and beverage will be standard, and premium areas are closed.",
+   "brief": "T-Mobile Center will host the NCAA Men's Basketball Tournament Midwest Regional - Session 1 on 2027-03-26, with a start time TBA. Fan demand is normal at 55 out of 100, supported by 500 staff members. Food and beverage operations will be standard, and premium areas will remain closed.",
    "briefSource": "ai"
   },
   {
@@ -2925,7 +2925,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center will host the NCAA Men's Basketball Tournament Midwest Regional - All Sessions (3/26 & 3/28) on 2027-03-26 with a start time TBA. Demand is normal at 55/100, and the event will be operated with 500 staff. Food and beverage service will be standard, and all premium areas are closed. Lots open and gates open are not set due to the start time TBA.",
+   "brief": "T-Mobile Center is hosting the NCAA Mens Basketball Tournament Midwest Regional All Sessions on 2027-03-26, with the start time TBA. Demand is normal at 55 out of 100, and staffing is set at 500 personnel. Lots open and gates open are currently not set due to the TBA start time. Food and beverage service will be standard, and premium areas will remain closed.",
    "briefSource": "ai"
   },
   {
@@ -2996,7 +2996,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center is hosting the NCAA Men's Basketball Tournament Midwest Regional - Session 2 on 2027-03-28 with the start time TBA. Staff requirements are 500 personnel, and food and beverage operations will be standard while premium areas remain closed. Demand is normal at 50/100, with lots open and gates open both listed as not set due to the TBA start time.",
+   "brief": "T-Mobile Center is hosting the NCAA Men's Basketball Tournament Midwest Regional - Session 2 on 2027-03-28 with a start time TBA. Demand is normal at 50/100, and the staff count is set at 500. Food and beverage operations will be standard, while premium areas remain closed. Lots open and gates open are both not set due to the start time being TBA.",
    "briefSource": "ai"
   },
   {
@@ -3067,7 +3067,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center will host Staind with Seether, Hoobastank and Hinder on 2027-04-10, with normal demand at 45/100 and 500 staff members on site. Lots open at 4:00 PM, gates open at 5:00 PM, and the event starts at 6:00 PM. Food and beverage service will be standard, while premium areas remain closed. Operations will also account for 9 big events nearby within 3 hours.",
+   "brief": "Tonight at T-Mobile Center, Staind with Seether, Hoobastank and Hinder takes place on 2027-04-10 with the start time of 6:00 PM. Lots open at 4:00 PM and gates open at 5:00 PM, supported by a staff of 500. Event demand is normal at 45/100, driven by 9 big events nearby within 3 hours and a Saturday date. Food and beverage service will be standard, and premium areas are closed.",
    "briefSource": "ai"
   },
   {
@@ -3138,7 +3138,7 @@
      "assumption"
     ]
    },
-   "brief": "For the Cody Johnson with Carly Pearce event at T-Mobile Center on 2027-04-17, lots open at 5:00 PM and gates open at 6:00 PM before the 7:00 PM start. Operations will be supported by 500 staff members, with standard food and beverage service and premium areas closed. Demand is normal at 45/100, impacted by competing events despite the Saturday date.",
+   "brief": "Cody Johnson with Carly Pearce performs at T-Mobile Center on 2027-04-17. Lots open at 5:00 PM, gates open at 6:00 PM, and the event starts at 7:00 PM with standard food and beverage and closed premium areas. Demand is normal at 45/100, impacted by competing events and a Saturday day score, supported by 500 staff.",
    "briefSource": "ai"
   },
   {
@@ -3209,7 +3209,7 @@
      "assumption"
     ]
    },
-   "brief": "Josiah Queen takes place at T-Mobile Center on 2027-04-25. Lots open at 5:00 PM, gates open at 6:00 PM, and the event starts at 7:00 PM with 500 staff. Demand is normal at 50/100, with standard food and beverage and premium areas closed.",
+   "brief": "Josiah Queen takes place at T-Mobile Center on 2027-04-25 with lots opening at 5:00 PM and gates open at 6:00 PM before the event starts at 7:00 PM. The event has normal demand at 50/100 and is supported by 500 staff members. Food and beverage service will be standard while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -3280,7 +3280,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center will host Def Leppard and Goo Goo Dolls with The Struts on 2027-04-26, with the show starting at 7:00 PM. Parking lots open at 5:00 PM and gates open at 6:00 PM for this event, which has normal demand at 45/100 and one competing event nearby within 3 hours. Operations will feature standard food and beverage service with premium areas closed and a total staff of 500.",
+   "brief": "T-Mobile Center is hosting Def Leppard and Goo Goo Dolls with The Struts on 2027-04-26, with normal demand at 45 out of 100 and one big competing event nearby within three hours. Lots open at 5:00 PM and gates open at 6:00 PM before the event starts at 7:00 PM. Operations will be supported by 500 staff members, utilizing standard food and beverage service while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -3351,7 +3351,7 @@
      "assumption"
     ]
    },
-   "brief": "GEHA Field at Arrowhead Stadium is hosting Luke Combs with Treaty Oak Revival and more on 2027-05-15. Lots open at 1:45 PM, gates open at 4:15 PM, and the event starts at 5:45 PM with a staff of 2800. Demand is normal at 55/100, and there is one big event nearby within 3 hours. Food and beverage operations are standard and premium areas are open.",
+   "brief": "GEHA Field at Arrowhead Stadium hosts Luke Combs with Treaty Oak Revival and more on 2027-05-15 with normal demand. Lots open at 1:45 PM, gates open at 4:15 PM, and the event starts at 5:45 PM. Operations will be supported by 2800 staff, with standard food and beverage service and premium areas open.",
    "briefSource": "ai"
   },
   {
@@ -3422,7 +3422,7 @@
      "assumption"
     ]
    },
-   "brief": "GEHA Field at Arrowhead Stadium will host Metallica with Limp Bizkit and Avatar on 2027-05-29 with normal demand of 50/100. Lots open at 2:00 PM and gates open at 4:30 PM, leading up to the start time of 6:00 PM. Operations will be supported by 2800 staff, with standard food and beverage service and open premium areas.",
+   "brief": "GEHA Field at Arrowhead Stadium will host Metallica with Limp Bizkit and Avatar on 2027-05-29 with a normal demand of 50/100 and a staff of 2800. Lots open at 2:00 PM and gates open at 4:30 PM before the event start at 6:00 PM. Food and beverage will be standard and premium areas will be open.",
    "briefSource": "ai"
   },
   {
@@ -3493,7 +3493,7 @@
      "assumption"
     ]
    },
-   "brief": "T-Mobile Center is hosting Greta Van Fleet with Portugal. The Man and Sun Room on 2027-07-13. Lots open at 5:00 PM and gates open at 6:00 PM before the event begins at 7:00 PM. Operations will run with 500 staff members, standard food and beverage service, and premium areas closed. Demand is normal at 45/100 due to one competing big event nearby within 3 hours.",
+   "brief": "T-Mobile Center is hosting Greta Van Fleet with Portugal. The Man and Sun Room on 2027-07-13, with lots open at 5:00 PM and gates open at 6:00 PM for the 7:00 PM start. Demand is normal at 45/100, impacted by one competing big event nearby within 3 hours. Operations will feature standard food and beverage service with 500 staff members, while premium areas remain closed.",
    "briefSource": "ai"
   },
   {
@@ -3564,7 +3564,7 @@
      "assumption"
     ]
    },
-   "brief": "Kenny Chesney with Eric Church, Sheryl Crow and Greylan James takes place at GEHA Field at Arrowhead Stadium on 2027-07-24, with lots open at 12:30 PM and gates open at 3:00 PM before the 4:30 PM start. Operations will be supported by 2800 staff members, managing standard food and beverage services along with open premium areas. Demand is normal at 50/100, driven by zero competing big events nearby within 3 hours on this Sat.",
+   "brief": "GEHA Field at Arrowhead Stadium hosts Kenny Chesney with Eric Church, Sheryl Crow and Greylan James on 2027-07-24. Lots open at 12:30 PM, gates open at 3:00 PM, and the event starts at 4:30 PM. The venue will operate with standard food and beverage, open premium areas, and a staff of 2800. Demand is normal at 50/100.",
    "briefSource": "ai"
   },
   {
@@ -3635,8 +3635,8 @@
      "assumption"
     ]
    },
-   "brief": "Hilary Duff with Tegan and Sara: Normal demand (50/100), with no strong signal either way. Open lots at 5:30 PM and gates at 6:30 PM; plan for 500 staff and standard food and beverage. Premium areas closed.",
-   "briefSource": "template"
+   "brief": "On 2027-11-15, T-Mobile Center hosts Hilary Duff with Tegan and Sara, operating with normal demand and a staff of 500. Parking lots open at 5:30 PM, gates open at 6:30 PM, and the event starts at 7:30 PM. Food and beverage service will be standard, and premium areas are closed.",
+   "briefSource": "ai"
   }
  ]
 }
