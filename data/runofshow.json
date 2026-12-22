@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T00:01:48.753Z",
+ "updated": "2026-12-22T00:13:13.988Z",
  "shows": [
   {
-   "id": "sg-18014282",
+   "id": "espn-401873139",
    "key": "arrowhead|2026-12-21|New England Patriots at Kansas City Chiefs|1",
    "slug": "arrowhead",
    "title": "New England Patriots at Kansas City Chiefs",
@@ -204,8 +204,8 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the New England Patriots at Kansas City Chiefs game on Mon, Dec 21, 2026. Gates open at 5:45 PM before the 7:15 PM start. Please follow the posted venue policies.",
-    "safety": "For your safety, please locate the nearest exits upon entering GEHA Field at Arrowhead Stadium. Please follow the posted venue policies during the New England Patriots at Kansas City Chiefs event on Mon, Dec 21, 2026."
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the New England Patriots at Kansas City Chiefs game on Mon, Dec 21, 2026. Gates open at 5:45 PM for tonight's show. Please follow the posted venue policies.",
+    "safety": "As you enjoy the New England Patriots at Kansas City Chiefs on Mon, Dec 21, 2026, please take note of the safety and exits around GEHA Field at Arrowhead Stadium. The show begins at 7:15 PM. Please follow the posted venue policies."
    },
    "scriptSource": "ai"
   },
@@ -632,10 +632,10 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra. Gates are now open. The show starts at 3:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Trans-Siberian Orchestra."
+    "gates": "Welcome to T-Mobile Center for the Trans-Siberian Orchestra on Tue, Dec 29, 2026. Gates open at 2:00 PM ahead of the show starting at 3:00 PM. Please head to the entrances now.",
+    "safety": "For your safety during the Trans-Siberian Orchestra at T-Mobile Center on Tue, Dec 29, 2026, please locate the nearest exits. Please follow the posted venue policies."
    },
-   "scriptSource": "template"
+   "scriptSource": "ai"
   },
   {
    "id": "sg-18573526",
@@ -876,9 +876,9 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for the Trans-Siberian Orchestra on Tue, Dec 29, 2026. Gates open at 6:30 PM. Please follow the posted venue policies.",
-    "safety": "Please locate the nearest exits for your safety at T-Mobile Center. Please follow the posted venue policies.",
-    "weather": "The weather is 38°F today. We have stocked extra hot drinks for your comfort."
+    "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra on Tue, Dec 29, 2026. Gates open at 6:30 PM, and the show will begin at 7:30 PM. Please follow the posted venue policies.",
+    "safety": "For your safety, please locate the exits nearest to your seats upon entry. Please follow the posted venue policies at all times.",
+    "weather": "Current outside temperature is 38°F, and we have stocked extra hot drinks for your comfort."
    },
    "scriptSource": "ai"
   },
@@ -2323,214 +2323,6 @@
    "scripts": {
     "gates": "Welcome to GEHA Field at Arrowhead Stadium for TBD at Kansas City Chiefs - AFC Wild Card. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
     "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy TBD at Kansas City Chiefs - AFC Wild Card."
-   },
-   "scriptSource": "template"
-  },
-  {
-   "id": "tmc-2172-2027-01-23-1800",
-   "key": "tmobile|2027-01-23|Winter Jam|1",
-   "slug": "tmobile",
-   "title": "Winter Jam",
-   "date": "2027-01-23",
-   "time": "18:00",
-   "type": "concert",
-   "rows": [
-    {
-     "key": "parking-staff",
-     "rel": -150,
-     "cue": "Parking staff in position",
-     "owner": "Parking",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "15:30",
-     "offset": null
-    },
-    {
-     "key": "lots",
-     "rel": -120,
-     "cue": "Lots open",
-     "owner": "Parking",
-     "source": "plan",
-     "reason": null,
-     "locked": true,
-     "script": null,
-     "time": "16:00",
-     "offset": null
-    },
-    {
-     "key": "briefing",
-     "rel": -105,
-     "cue": "All-staff briefing",
-     "owner": "Guest services",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "16:15",
-     "offset": null
-    },
-    {
-     "key": "screening",
-     "rel": -75,
-     "cue": "Screening lanes staffed and ready",
-     "owner": "Gates and security",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "16:45",
-     "offset": null
-    },
-    {
-     "key": "gates",
-     "rel": -60,
-     "cue": "Gates open; PA gate-opening announcement",
-     "owner": "Gates and security",
-     "source": "plan",
-     "reason": null,
-     "locked": true,
-     "script": "gates",
-     "time": "17:00",
-     "offset": null
-    },
-    {
-     "key": "sponsor-sample-insurance-welcome",
-     "cue": "Welcome mention: Sample Insurance (sample sponsor)",
-     "owner": "Guest services",
-     "rel": -60,
-     "source": "template",
-     "reason": "sample sponsor",
-     "locked": false,
-     "script": null,
-     "time": "17:00",
-     "offset": null
-    },
-    {
-     "key": "stands",
-     "rel": -60,
-     "cue": "Concession stands open",
-     "owner": "Concessions",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "17:00",
-     "offset": null
-    },
-    {
-     "key": "plan-premium",
-     "rel": -60,
-     "cue": "Premium areas stay closed",
-     "owner": "Guest services",
-     "source": "plan-added",
-     "reason": "Normal demand (plan)",
-     "locked": false,
-     "script": null,
-     "time": "17:00",
-     "offset": null
-    },
-    {
-     "key": "safety",
-     "rel": -15,
-     "cue": "PA: safety announcement",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": "safety",
-     "time": "17:45",
-     "offset": null
-    },
-    {
-     "key": "start",
-     "rel": 0,
-     "cue": "Show starts (opening act)",
-     "owner": "Production and PA",
-     "source": "plan",
-     "reason": null,
-     "locked": true,
-     "script": null,
-     "time": "18:00",
-     "offset": null
-    },
-    {
-     "key": "break",
-     "rel": 45,
-     "cue": "Changeover between sets",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "18:45",
-     "offset": null
-    },
-    {
-     "key": "headliner",
-     "rel": 75,
-     "cue": "Headliner on stage",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "19:15",
-     "offset": null
-    },
-    {
-     "key": "last-call",
-     "rel": 150,
-     "cue": "Last call for alcohol",
-     "owner": "Concessions",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "20:30",
-     "offset": null
-    },
-    {
-     "key": "egress",
-     "rel": 195,
-     "cue": "Egress plan in effect; lots exit lanes open",
-     "owner": "Parking",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "21:15",
-     "offset": null
-    },
-    {
-     "key": "guest",
-     "rel": 210,
-     "cue": "Lost and found staffed at guest services",
-     "owner": "Guest services",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "21:30",
-     "offset": null
-    },
-    {
-     "key": "close",
-     "rel": 240,
-     "cue": "Final sweep; gates closed",
-     "owner": "Gates and security",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "22:00",
-     "offset": null
-    }
-   ],
-   "scripts": {
-    "gates": "Welcome to T-Mobile Center for Winter Jam. Gates are now open. The show starts at 6:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Winter Jam."
    },
    "scriptSource": "template"
   },
