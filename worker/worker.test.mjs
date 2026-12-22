@@ -46,3 +46,12 @@ test('good input returns a brief, falling back to the template when Gemini fails
   assert.match(j.brief, /demand/);
   assert.ok(Number.isFinite(j.result.score));
 });
+
+test('the prompt and template name the event as a planned event, not "What-if"', async (t) => {
+  const spy = t.mock.method(globalThis, 'fetch', async () => new Response('busy', { status: 503 }));
+  const j = await (await worker.fetch(req(good), env)).json();
+  const prompt = JSON.stringify(JSON.parse(spy.mock.calls[0].arguments[1].body));
+  assert.doesNotMatch(prompt + j.brief, /What-if/);
+  assert.match(prompt, /Event: A planned event at /);
+  assert.match(j.brief, /^A planned event at /);
+});
