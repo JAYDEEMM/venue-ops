@@ -51,7 +51,7 @@ export default {
     if (typeof v === 'string') return json({ error: v }, 400, origin);
 
     const result = score(v.input, v.venue);
-    const event = { title: `What-if at ${v.venue.name}`, venue: v.venue.name, date: v.input.date, time: v.input.time };
+    const event = { title: `A planned event at ${v.venue.name}`, venue: v.venue.name, date: v.input.date, time: v.input.time };
     const recs = recommend(result, v.venue, event, v.input.weather);
     const ai = await geminiBrief(facts(event, result, recs), { key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL });
     return json({ brief: ai ?? templateBrief(event, result, recs), source: ai ? 'ai' : 'template', result, recs }, 200, origin);
