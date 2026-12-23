@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:55:30.029Z",
+ "updated": "2026-12-23T17:48:28.632Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -181,8 +181,8 @@
      "typical": 10,
      "ratio": 0.26559632914285713,
      "coverage": "based on 8 of a typical 10 shows",
-     "note": "Sample Brewing's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $150,000 in media value across 8 shows, from 657,000 in-venue and 20M broadcast impressions. Field-level signage was the strongest asset ($130,000). Value per show runs 0.27× the fee per show, based on 8 of a typical 10 shows.",
-     "noteSource": "template"
+     "note": "As Sample Brewing at GEHA Field at Arrowhead Stadium approaches renewal, please note that these are estimates for your partnership spanning 8 shows, with 2 delivered so far and 6 more projected. Your projected impact includes $150,000 in media value, 657,000 in-venue impressions, and 20M broadcast impressions. As a reminder, the value per show is 0.27× the fee per show (based on 8 of a typical 10 shows).",
+     "noteSource": "ai"
     },
     {
      "id": "sample-motors",

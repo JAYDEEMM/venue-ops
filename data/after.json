@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:01:48.103Z",
+ "updated": "2026-12-23T17:55:01.231Z",
  "sources": {
   "reddit": false,
   "bluesky": true
@@ -32,32 +32,46 @@
      "assumption"
     ]
    },
-   "total": 4,
-   "complaints": 1,
+   "total": 17,
+   "complaints": 0,
    "bySource": {
     "reddit": 0,
-    "bluesky": 4
+    "bluesky": 17
    },
-   "labels": "ai",
+   "labels": "keyword",
    "missing": [],
    "topics": [
     {
+     "topic": "Entry and lines",
+     "posts": 3,
+     "complaints": 0,
+     "praise": 0,
+     "planned": "Gates 5:45 PM · 2,800 staff"
+    },
+    {
      "topic": "Concessions",
-     "posts": 1,
-     "complaints": 1,
+     "posts": 6,
+     "complaints": 0,
      "praise": 0,
      "planned": "standard F&B"
     },
     {
+     "topic": "Staff and security",
+     "posts": 6,
+     "complaints": 0,
+     "praise": 0,
+     "planned": "2,800 staff"
+    },
+    {
      "topic": "Seats and sound",
-     "posts": 3,
+     "posts": 2,
      "complaints": 0,
      "praise": 0,
      "planned": "—"
     }
    ],
    "links": [],
-   "summary": "For the event on Mon, Dec 21, 2026, fans shared 4 posts about the venue that included 1 complaint regarding concessions, which compared to our planned standard F&B. The other 3 posts focused on seats and sound with 0 complaints. We should look at concessions next time to address that feedback.",
+   "summary": "For the event, fans shared 17 posts with 0 complaints and 0 praise about how the venue ran, compared with our plan for Gates 5:45 PM, standard F&B, and 2,800 staff. Next time, we should look at the activity across the 3 entry posts, 6 concessions posts, 6 staff and security posts, and 2 seats and sound posts.",
    "summarySource": "ai"
   },
   {
