@@ -1,0 +1,24 @@
+{
+ "id": "sg-18014286",
+ "slug": "arrowhead",
+ "title": "San Francisco 49ers at Kansas City Chiefs",
+ "venue": "GEHA Field at Arrowhead Stadium",
+ "date": "2026-12-27",
+ "time": "15:25",
+ "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-27-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014286",
+ "result": {
+  "score": 63,
+  "tier": "High"
+ },
+ "recs": {
+  "staff": 3200,
+  "gatesOpen": "13:25",
+  "lotsOpen": "10:25",
+  "fnbLevel": "heavy",
+  "fnbNotes": [],
+  "premiumOpen": true,
+  "sources": [
+   "assumption"
+  ]
+ }
+}

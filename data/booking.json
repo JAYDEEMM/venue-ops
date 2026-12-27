@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:54:54.676Z",
+ "updated": "2026-12-27T17:25:32.651Z",
  "partial": false,
  "calls": 93,
  "excludedKC": 18,
@@ -50,7 +50,7 @@
     18096,
     18203
    ],
-   "pitch": "We would like to offer The Red Clay Strays Sat, Jan 30, 2027, at T-Mobile Center, which fits neatly into the 1 day off between Saint Louis on Fri, Jan 29, 2027, and Omaha on Sun, Jan 31, 2027. Routing through Kansas City adds only 50 extra miles and aligns with your typical room size of 18096 to 18203 seats for our 18972 capacity venue.",
+   "pitch": "We would like to host The Red Clay Strays at T-Mobile Center on Sat, Jan 30, 2027. Routing through Kansas City adds only 50 extra miles between your Saint Louis stop on Fri, Jan 29, 2027, and your Omaha stop on Sun, Jan 31, 2027, using your 1 day off. Our 18972 capacity venue matches your 18096 to 18203 seat requirement.",
    "pitchSource": "ai"
   },
   {
@@ -90,7 +90,7 @@
     18096,
     18203
    ],
-   "pitch": "We would like to host The Red Clay Strays at T-Mobile Center, which has a 18972 capacity and fits your 18096 to 18203 seat range between Omaha on Sun, Jan 31, 2027 and Cleveland on Thu, Feb 4, 2027. Routing through Kansas City is only 126 extra miles during your 3 days off, and we can offer dates on Mon, Feb 1, 2027 or Tue, Feb 2, 2027.",
+   "pitch": "We see The Red Clay Strays play Omaha on Sun, Jan 31, 2027, and Cleveland on Thu, Feb 4, 2027, leaving 3 days off and just 126 extra miles to route through Kansas City. T-Mobile Center has a capacity of 18972, which fits your 18096 to 18203 seat range, and we can offer Mon, Feb 1, 2027, or Tue, Feb 2, 2027.",
    "pitchSource": "ai"
   },
   {
@@ -130,7 +130,7 @@
     20000,
     23500
    ],
-   "pitch": "We would love to host Karan Aujla at T-Mobile Center with our 18972 capacity, fitting right into your 20000 to 23500 seat room range between Dallas on Wednesday, February 3, 2027 and Washington on Saturday, February 6, 2027. Routing through Kansas City adds only 212 extra miles for the 2 days off, allowing us to offer open dates on Thursday, February 4, 2027 or Friday, February 5, 2027.",
+   "pitch": "We would love to host Karan Aujla at T-Mobile Center with our 18972 capacity, fitting right into your 20000 to 23500 seat room range between your Dallas date on Wednesday, February 3, 2027, and Washington date on Saturday, February 6, 2027. Routing through Kansas City adds only 212 extra miles, perfectly utilizing your 2 days off between those stops. We can offer you either Thursday, February 4, 2027, or Friday, February 5, 2027, for the show.",
    "pitchSource": "ai"
   },
   {
@@ -178,8 +178,8 @@
     23500,
     19891
    ],
-   "pitch": "Gracie Abrams has 4 days off between Austin (Moody Center ATX), Sat, Feb 6, 2027 and Chicago (United Center), Thu, Feb 11, 2027. Routing through Kansas City adds about 68 miles. T-Mobile Center can offer Sun, Feb 7, 2027, Mon, Feb 8, 2027, Tue, Feb 9, 2027, Wed, Feb 10, 2027.",
-   "pitchSource": "template"
+   "pitch": "We would like to host Gracie Abrams at T-Mobile Center with its 18972 capacity between her Austin stop on Sat, Feb 6, 2027 and her Chicago stop on Thu, Feb 11, 2027. Routing through Kansas City adds only 68 extra miles across your 4 days off, and we can offer Sun, Feb 7, 2027, Mon, Feb 8, 2027, Tue, Feb 9, 2027, or Wed, Feb 10, 2027.",
+   "pitchSource": "ai"
   },
   {
    "kind": "gap",
@@ -226,7 +226,7 @@
     19891,
     17839
    ],
-   "pitch": "Between your Grand Prairie stop on Sat, Feb 13, 2027, and Columbus on Thu, Feb 18, 2027, routing through Kansas City adds 155 miles for your 4 days off. T-Mobile Center has a capacity of 18972, fitting the 17839 to 19891 seat range you play, and we can offer Toby Mac dates on Sun, Feb 14, 2027, Mon, Feb 15, 2027, Tue, Feb 16, 2027, or Wed, Feb 17, 2027.",
+   "pitch": "We would like to pitch the T-Mobile Center for Toby Mac between his Grand Prairie stop on Saturday, February 13, 2027, and his Columbus stop on Thursday, February 18, 2027. Routing through Kansas City requires only 155 extra miles and leaves 4 days off to fit a show on February 14, 15, 16, or 17, 2027. Our venue capacity fits right into the 17839 to 19891 seat range your tour plays.",
    "pitchSource": "ai"
   },
   {
@@ -269,7 +269,7 @@
    "sizes": [
     19891
    ],
-   "pitch": "We would like to host Ricardo Arjona at T-Mobile Center, which has a capacity of 18972, matching the 19891 seats of the rooms the tour plays. Routing through Kansas City between Inglewood on Fri, Feb 26, 2027 and Rosemont on Tue, Mar 2, 2027 adds only 27 extra miles using the 3 days off between them. We can offer Sat, Feb 27, 2027; Sun, Feb 28, 2027; or Mon, Mar 1, 2027.",
+   "pitch": "We would like to host Ricardo Arjona at T-Mobile Center, with dates we could offer being Sat, Feb 27, 2027; Sun, Feb 28, 2027; and Mon, Mar 1, 2027. Routing through Kansas City between Inglewood on Fri, Feb 26, 2027 and Rosemont on Tue, Mar 2, 2027 requires only 27 extra miles during your 3 days off. Our 18972 capacity venue is a great fit for the 19891 seats rooms the tour plays.",
    "pitchSource": "ai"
   },
   {
@@ -313,8 +313,8 @@
     17500,
     19891
    ],
-   "pitch": "Flatland Cavalry has 4 days off between Davenport (Capitol Theatre - Davenport), Sat, Feb 27, 2027 and La Vista (The Astro Theater - La Vista), Thu, Mar 4, 2027. Routing through Kansas City adds about 148 miles. T-Mobile Center can offer Sun, Feb 28, 2027, Mon, Mar 1, 2027, Tue, Mar 2, 2027.",
-   "pitchSource": "template"
+   "pitch": "We would love to host Flatland Cavalry at T-Mobile Center on Sunday, Feb 28, 2027, Monday, Mar 1, 2027, or Tuesday, Mar 2, 2027. Your routing between Davenport on Feb 27 and La Vista on Mar 4 allows for 4 days off and only 148 extra miles to Kansas City. Our 18972 capacity venue fits right into your 17500 to 19891 seat room range.",
+   "pitchSource": "ai"
   },
   {
    "kind": "gap",
@@ -349,7 +349,7 @@
     17500,
     19891
    ],
-   "pitch": "We see Flatland Cavalry has 4 days off between Waukee on Sat, Mar 6, 2027 and Phoenix on Thu, Mar 11, 2027, requiring only 81 extra miles to route through our 18972 capacity T-Mobile Center. Because your tour plays 17500 to 19891 seats, we can offer Mon, Mar 8, 2027 for this date.",
+   "pitch": "We would like to host Flatland Cavalry at the 18972 capacity T-Mobile Center on Mon, Mar 8, 2027, which fits into the 4 days off between your Sat, Mar 6, 2027 Waukee stop and Thu, Mar 11, 2027 Phoenix show. Because your tour plays 17500 to 19891 seat rooms, routing through Kansas City adds only 81 extra miles.",
    "pitchSource": "ai"
   },
   {
@@ -385,7 +385,7 @@
     19891,
     17839
    ],
-   "pitch": "We would like to host Toby Mac at T-Mobile Center on Sun, Mar 14, 2027, fitting your routing between Lubbock on Sat, Mar 13, 2027, and Sioux Falls on Tue, Mar 16, 2027. This date uses the 2 days off and adds only 142 extra miles to route through Kansas City. Our 18972 capacity venue fits right into the 17839 to 19891 seat range your tour plays.",
+   "pitch": "We would love to host Toby Mac at T-Mobile Center on Sunday, March 14, 2027, perfectly fitting between their Lubbock show on Saturday, March 13, 2027, and Sioux Falls on Tuesday, March 16, 2027. Our 18972 capacity venue matches the 17839 to 19891 seat rooms the tour plays, requiring only 142 extra miles to route through Kansas City during their 2 days off.",
    "pitchSource": "ai"
   },
   {
@@ -430,7 +430,7 @@
     17500,
     19891
    ],
-   "pitch": "We would love to host Boosie BadAzz at the T-Mobile Center, which matches your 17500 to 20000 seat requirement with our 18972 capacity. Routing through Kansas City between Dallas on Sun, Mar 14, 2027 and Milwaukee on Fri, Mar 19, 2027 adds only 37 extra miles across your 4 days off. We can offer Tue, Mar 16, 2027, Wed, Mar 17, 2027, or Thu, Mar 18, 2027.",
+   "pitch": "We would like to host Boosie BadAzz at T-Mobile Center with our 18972 capacity, fitting your 17500 to 20000 seat preference for dates on Tue, Mar 16, 2027, Wed, Mar 17, 2027, or Thu, Mar 18, 2027. Routing through Kansas City between Dallas on Sun, Mar 14, 2027 and Milwaukee on Fri, Mar 19, 2027 requires just 37 extra miles during your 4 days off.",
    "pitchSource": "ai"
   },
   {
@@ -474,7 +474,7 @@
     23500,
     20000
    ],
-   "pitch": "T-Mobile Center would like to pitch routing FEID to our 18972 capacity venue between the Chicago stop on Fri, Mar 19, 2027, and the Dallas stop on Wed, Mar 24, 2027. With 4 days off between them, routing through Kansas City only adds 61 extra miles. We can offer dates on Sun, Mar 21, 2027; Mon, Mar 22, 2027; and Tue, Mar 23, 2027.",
+   "pitch": "We would love to host FEID at T-Mobile Center between their Chicago stop on Friday, March 19, 2027, and their Dallas stop on Wednesday, March 24, 2027. Routing through Kansas City requires only 61 extra miles and fits perfectly within the 4 days off between those dates, matching the 20000 to 23500 seat rooms the tour plays. We can offer Sunday, March 21, 2027, Monday, March 22, 2027, or Tuesday, March 23, 2027, for our 18972 capacity venue.",
    "pitchSource": "ai"
   },
   {
@@ -583,7 +583,7 @@
     80000,
     61500
    ],
-   "pitch": "Since there is no Kansas City date on the tour and your rooms are 61500 to 80000 seats, GEHA Field at Arrowhead Stadium is a great fit with a 76416 capacity. We can offer Sun, Apr 4, 2027, Sun, Apr 11, 2027, or Sun, Apr 18, 2027, to fit your routing around the Arlington dates.",
+   "pitch": "Since Harry Styles plays rooms from 61500 to 80000 seats and currently has no Kansas City date on the tour, GEHA Field at Arrowhead Stadium provides a 76416 capacity venue that fits your routing between Arlington and Chicago. We would like to offer Sun, Apr 11, 2027 for a performance.",
    "pitchSource": "ai"
   },
   {
@@ -626,7 +626,7 @@
    "sizes": [
     17839
    ],
-   "pitch": "Since MercyMe has 3 days off between Johnson City on Sun, Apr 11, 2027 and Grand Prairie on Thu, Apr 15, 2027, routing through Kansas City adds 285 extra miles. We can offer Mon, Apr 12, 2027, Tue, Apr 13, 2027, or Wed, Apr 14, 2027 at T-Mobile Center, which has a capacity of 18972.",
+   "pitch": "We would love to host MercyMe at T-Mobile Center with our 18972 capacity between their Johnson City stop on Sunday, April 11, 2027, and Grand Prairie stop on Thursday, April 15, 2027. Routing through Kansas City requires only 285 extra miles across your 3 days off and closely matches the 17839 seats your tour plays for an offer on Monday, April 12, 2027, Tuesday, April 13, 2027, or Wednesday, April 14, 2027.",
    "pitchSource": "ai"
   },
   {
@@ -663,7 +663,7 @@
     18000,
     18096
    ],
-   "pitch": "We would like to offer T-Mobile Center with a capacity of 18972 for Alex Warren on Mon, Apr 19, 2027, fitting right between the Sun, Apr 18, 2027 Saint Louis stop and the Tue, Apr 20, 2027 Des Moines stop. Routing through Kansas City adds just 144 extra miles using your 1 day off, matching the 18000 to 18203 seat rooms the tour plays.",
+   "pitch": "We would like to offer Alex Warren our venue, T-Mobile Center, for Mon, Apr 19, 2027, utilizing the 1 day off between Saint Louis and Des Moines with only 144 extra miles of routing. Since your tour plays 18000 to 18203 seats, our 18972 capacity fits your routing perfectly.",
    "pitchSource": "ai"
   },
   {
@@ -702,7 +702,7 @@
    "sizes": [
     18203
    ],
-   "pitch": "Since For King and Country plays 18203 seats and has 2 days off between Calgary on Mon, Apr 19, 2027, and Des Moines on Thu, Apr 22, 2027, routing through Kansas City only requires 264 extra miles. We can offer dates on Tue, Apr 20, 2027, or Wed, Apr 21, 2027, at the T-Mobile Center, which has an 18972 capacity.",
+   "pitch": "We would love to host For King and Country at T-Mobile Center on Tuesday, April 20, 2027, or Wednesday, April 21, 2027, neatly filling their two days off between Calgary and Des Moines with only 264 extra miles of routing. Our arena seats 18972, which closely matches the 18203-seat rooms they are playing on this run. Please let us know if either date works for the tour.",
    "pitchSource": "ai"
   },
   {
@@ -735,7 +735,7 @@
    ],
    "slug": "tmobile",
    "sizes": [],
-   "pitch": "We would like to host Leon Bridges at T-Mobile Center on Sat, Apr 24, 2027, fitting right between his Fort Worth stop on Fri, Apr 23, 2027 and Chesterfield on Sun, Apr 25, 2027. Routing through Kansas City adds just 124 extra miles and utilizes the 1 day off between those dates. Our venue capacity is 18972.",
+   "pitch": "T-Mobile Center has a capacity of 18972 and would like to host Leon Bridges on Sat, Apr 24, 2027. This date fits between your Fort Worth show on Fri, Apr 23, 2027, and your Chesterfield show on Sun, Apr 25, 2027, using your 1 day off with only 124 extra miles to route through Kansas City.",
    "pitchSource": "ai"
   },
   {
@@ -774,7 +774,7 @@
    "sizes": [
     18203
    ],
-   "pitch": "Between your Omaha stop on Sun, Apr 25, 2027 and Albany on Thu, Apr 29, 2027, you have 3 days off and routing through our 18972 capacity T-Mobile Center adds only 133 extra miles for For King & Country. Since the tour plays 18203 seats, we can offer either Tue, Apr 27, 2027 or Wed, Apr 28, 2027.",
+   "pitch": "T-Mobile Center would love to host For King and Country on Tuesday, April 27, 2027, or Wednesday, April 28, 2027, nicely fitting between your Omaha and Albany dates with only 133 extra miles of routing. Our venue holds 18972 capacity, closely matching the 18203 seats your tour plays.",
    "pitchSource": "ai"
   },
   {
@@ -813,7 +813,7 @@
    "sizes": [
     23500
    ],
-   "pitch": "We would like to host Calvin Harris at T-Mobile Center, which has an 18972 capacity, between the Austin stop on Sun, Apr 25, 2027 and the Saint Paul stop on Thu, Apr 29, 2027. Routing through Kansas City takes only 2 extra miles and utilizes your 3 days off while fitting the 23500 seats rooms the tour plays. We can offer dates on Tue, Apr 27, 2027 or Wed, Apr 28, 2027.",
+   "pitch": "We would like to book Calvin Harris at T-Mobile Center, which has an 18972 capacity, between your Austin stop on Sun, Apr 25, 2027, and your Saint Paul stop on Thu, Apr 29, 2027. Routing through Kansas City only adds 2 extra miles during your 3 days off, which fits the 23500 seats rooms you play. We can offer you either Tue, Apr 27, 2027, or Wed, Apr 28, 2027.",
    "pitchSource": "ai"
   },
   {
@@ -882,7 +882,7 @@
     66655,
     61500
    ],
-   "pitch": "Since Zach Bryan currently has no Kansas City date between the Minneapolis show on Wed, Apr 28, 2027 and the Indianapolis show on Sat, May 1, 2027, we would like to pitch GEHA Field at Arrowhead Stadium and its 76416 capacity. We can offer Fri, Apr 30, 2027, which fits the tour routing for rooms sized 61500 to 66655 seats.",
+   "pitch": "We noticed Zach Bryan has a gap in the tour between Minneapolis on Wednesday, April 28, 2027, and Indianapolis on Saturday, May 1, 2027, with no Kansas City date currently scheduled. GEHA Field at Arrowhead Stadium has a capacity of 76416, which fits the 61500 to 66655 seat rooms the tour plays, and we can offer dates on Friday, April 30, 2027; Sunday, April 25, 2027; or Saturday, April 24, 2027.",
    "pitchSource": "ai"
   },
   {
@@ -925,7 +925,7 @@
    "sizes": [
     15004
    ],
-   "pitch": "Third Day can play T-Mobile Center, which has an 18972 capacity, between their Sun, May 2, 2027 stop in Nampa and their Thu, May 6, 2027 stop in Cape Girardeau. Routing through Kansas City requires 0 extra miles for the 3 days off, fitting the 15004 seats rooms the tour plays. We can offer dates on Mon, May 3, 2027, Tue, May 4, 2027, or Wed, May 5, 2027.",
+   "pitch": "We would like to host Third Day at T-Mobile Center, which has an 18972 capacity, between their Sunday, May 2, 2027 stop in Nampa and Thursday, May 6, 2027 stop in Cape Girardeau. Since there are 3 days off and 0 extra miles to route through Kansas City, they could play on Monday, May 3, 2027, Tuesday, May 4, 2027, or Wednesday, May 5, 2027, matching the 15004 seats the tour plays.",
    "pitchSource": "ai"
   },
   {
@@ -964,7 +964,7 @@
    "sizes": [
     23500
    ],
-   "pitch": "We would like to host Calvin Harris at the T-Mobile Center, which has a 18972 capacity, on Mon, May 3, 2027 or Tue, May 4, 2027. Routing through Kansas City requires only 79 extra miles during the 2 days off between the Chicago stop on Sun, May 2, 2027 and the Salt Lake City stop on Wed, May 5, 2027.",
+   "pitch": "Between the Chicago United Center stop on Sun, May 2, 2027, and the Salt Lake City Delta Center show on Wed, May 5, 2027, routing through Kansas City adds only 79 extra miles for Calvin Harris. We can utilize the 2 days off to offer Mon, May 3, 2027, or Tue, May 4, 2027, at T-Mobile Center with an 18972 capacity to fit the 23500 seat rooms the tour plays.",
    "pitchSource": "ai"
   },
   {
@@ -1011,7 +1011,7 @@
    "sizes": [
     19891
    ],
-   "pitch": "T-Mobile Center would like to host A Perfect Circle between their Saturday, May 8, 2027 show in Grand Prairie and Thursday, May 13, 2027 stop in Columbus. Routing through Kansas City requires only 154 extra miles during the 4 days off, fitting well with the 19891 seats the tour plays and our 18972 capacity venue. We can offer Sun, May 9, 2027; Mon, May 10, 2027; Tue, May 11, 2027; and Wed, May 12, 2027.",
+   "pitch": "T-Mobile Center wants to host A Perfect Circle between their Grand Prairie stop on Saturday, May 8, 2027, and their Columbus stop on Thursday, May 13, 2027. Routing through our 18972 capacity venue requires only 154 extra miles and fits neatly into the tours 4 days off, with open dates available from Sunday, May 9, 2027, through Wednesday, May 12, 2027.",
    "pitchSource": "ai"
   },
   {
@@ -1044,7 +1044,7 @@
    ],
    "slug": "tmobile",
    "sizes": [],
-   "pitch": "We would like to offer Queens Of The Stone Age our T-Mobile Center with a capacity of 18972 for Thu, May 13, 2027. Routing through Kansas City between Morrison on Wed, May 12, 2027 and Saint Paul on Fri, May 14, 2027 requires 262 extra miles and utilizes the 1 day off between those shows.",
+   "pitch": "We would like to offer Queens Of The Stone Age a date at the T-Mobile Center with an 18972 capacity on Thursday, May 13, 2027. This fits between your Morrison show on Wednesday, May 12, 2027, and your Saint Paul show on Friday, May 14, 2027, taking only 262 extra miles to route through Kansas City for your 1 day off.",
    "pitchSource": "ai"
   },
   {
@@ -1087,7 +1087,7 @@
    "sizes": [
     19891
    ],
-   "pitch": "For A Perfect Circle routing between Shakopee on Sun, May 23, 2027 and Morrison on Thu, May 27, 2027, T-Mobile Center can offer Mon, May 24, 2027, Tue, May 25, 2027, or Wed, May 26, 2027. Utilizing our 18972 capacity venue during the 3 days off adds only 270 extra miles to route through Kansas City, closely matching the 19891 seats rooms the tour plays.",
+   "pitch": "T-Mobile Center has a capacity of 18972 and can offer A Perfect Circle dates on Mon, May 24, 2027, Tue, May 25, 2027, or Wed, May 26, 2027. Routing through Kansas City between Shakopee on Sun, May 23, 2027, and Morrison on Thu, May 27, 2027, requires 3 days off and 270 extra miles for rooms the tour plays of 19891 seats.",
    "pitchSource": "ai"
   },
   {
@@ -1140,7 +1140,7 @@
     80000,
     61500
    ],
-   "pitch": "Since Stray Kids has no Kansas City date on the tour and plays rooms of 61500 to 80000 seats, we would like to host the act at GEHA Field at Arrowhead Stadium, which has a capacity of 76416. Given their nearby tour date in Arlington on Thu, Jun 3, 2027, and Chicago dates on Fri, Jun 18, 2027, and Sat, Jun 19, 2027, we can offer Sun, May 30, 2027, Fri, Jun 4, 2027, or Sun, Jun 6, 2027.",
+   "pitch": "I am writing to pitch GEHA Field at Arrowhead Stadium, which has a 76416 capacity and fits the 61500 to 80000 seat rooms Stray Kids is playing, for an open date between your Arlington show on Thu, Jun 3, 2027 and your Chicago shows, as there is currently no Kansas City date on the tour. We can offer Fri, Jun 4, 2027, Sun, Jun 6, 2027, or Sun, May 30, 2027.",
    "pitchSource": "ai"
   },
   {
