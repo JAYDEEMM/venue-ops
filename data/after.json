@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:25:32.713Z",
+ "updated": "2026-12-28T21:28:54.679Z",
  "sources": {
   "reddit": false,
   "bluesky": true
@@ -15,6 +15,58 @@
   }
  ],
  "shows": [
+  {
+   "id": "sg-18014286",
+   "slug": "arrowhead",
+   "title": "San Francisco 49ers at Kansas City Chiefs",
+   "date": "2026-12-27",
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-27-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014286",
+   "plan": {
+    "staff": 3200,
+    "gatesOpen": "13:25",
+    "lotsOpen": "10:25",
+    "fnbLevel": "heavy",
+    "fnbNotes": [],
+    "premiumOpen": true,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "total": 7,
+   "complaints": 3,
+   "bySource": {
+    "reddit": 0,
+    "bluesky": 7
+   },
+   "labels": "ai",
+   "missing": [],
+   "topics": [
+    {
+     "topic": "Parking and traffic",
+     "posts": 3,
+     "complaints": 2,
+     "praise": 1,
+     "planned": "Lots 10:25 AM"
+    },
+    {
+     "topic": "Seats and sound",
+     "posts": 2,
+     "complaints": 0,
+     "praise": 0,
+     "planned": "—"
+    },
+    {
+     "topic": "Other venue",
+     "posts": 2,
+     "complaints": 1,
+     "praise": 0,
+     "planned": "—"
+    }
+   ],
+   "links": [],
+   "summary": "Out of 7 venue posts, fans registered 3 complaints regarding parking and traffic, which had been planned for lots at 10:25 AM. Because parking and traffic drew 2 complaints and 1 praise while other venue topics drew 1 complaint, these are the areas to look at next time.",
+   "summarySource": "ai"
+  },
   {
    "id": "espn-401873139",
    "slug": "arrowhead",

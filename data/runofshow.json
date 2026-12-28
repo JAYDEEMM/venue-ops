@@ -1,226 +1,6 @@
 {
- "updated": "2026-12-27T17:20:11.383Z",
+ "updated": "2026-12-28T21:24:00.299Z",
  "shows": [
-  {
-   "id": "sg-18014286",
-   "key": "arrowhead|2026-12-27|San Francisco 49ers at Kansas City Chiefs|1",
-   "slug": "arrowhead",
-   "title": "San Francisco 49ers at Kansas City Chiefs",
-   "date": "2026-12-27",
-   "time": "15:25",
-   "type": "nfl",
-   "rows": [
-    {
-     "key": "parking-staff",
-     "rel": -330,
-     "cue": "Parking staff in position",
-     "owner": "Parking",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "09:55",
-     "offset": null
-    },
-    {
-     "key": "lots",
-     "rel": -300,
-     "cue": "Lots open",
-     "owner": "Parking",
-     "source": "plan",
-     "reason": null,
-     "locked": true,
-     "script": null,
-     "time": "10:25",
-     "offset": null
-    },
-    {
-     "key": "plan-overflow",
-     "rel": -300,
-     "cue": "Open overflow lot",
-     "owner": "Parking",
-     "source": "plan-added",
-     "reason": "High demand (plan)",
-     "locked": false,
-     "script": null,
-     "time": "10:25",
-     "offset": null
-    },
-    {
-     "key": "briefing",
-     "rel": -165,
-     "cue": "All-staff briefing",
-     "owner": "Guest services",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "12:40",
-     "offset": null
-    },
-    {
-     "key": "screening",
-     "rel": -135,
-     "cue": "Screening lanes staffed and ready",
-     "owner": "Gates and security",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "13:10",
-     "offset": null
-    },
-    {
-     "key": "gates",
-     "rel": -120,
-     "cue": "Gates open; PA gate-opening announcement",
-     "owner": "Gates and security",
-     "source": "plan",
-     "reason": null,
-     "locked": true,
-     "script": "gates",
-     "time": "13:25",
-     "offset": null
-    },
-    {
-     "key": "sponsor-sample-motors-welcome",
-     "cue": "Welcome mention: Sample Motors (sample sponsor)",
-     "owner": "Guest services",
-     "rel": -120,
-     "source": "template",
-     "reason": "sample sponsor",
-     "locked": false,
-     "script": null,
-     "time": "13:25",
-     "offset": null
-    },
-    {
-     "key": "stands",
-     "rel": -120,
-     "cue": "Concession stands open",
-     "owner": "Concessions",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "13:25",
-     "offset": null
-    },
-    {
-     "key": "safety",
-     "rel": -30,
-     "cue": "PA: safety announcement",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": "safety",
-     "time": "14:55",
-     "offset": null
-    },
-    {
-     "key": "sponsor-sample-bank-pa",
-     "cue": "PA read: Sample Bank (sample sponsor)",
-     "owner": "Production and PA",
-     "rel": -20,
-     "source": "template",
-     "reason": "sample sponsor",
-     "locked": false,
-     "script": null,
-     "time": "15:05",
-     "offset": null
-    },
-    {
-     "key": "anthem",
-     "rel": -7,
-     "cue": "National anthem",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "15:18",
-     "offset": null
-    },
-    {
-     "key": "start",
-     "rel": 0,
-     "cue": "Kickoff",
-     "owner": "Production and PA",
-     "source": "plan",
-     "reason": null,
-     "locked": true,
-     "script": null,
-     "time": "15:25",
-     "offset": null
-    },
-    {
-     "key": "break",
-     "rel": 100,
-     "cue": "Halftime",
-     "owner": "Production and PA",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "17:05",
-     "offset": null
-    },
-    {
-     "key": "last-call",
-     "rel": 150,
-     "cue": "Last call for alcohol (end of 3rd quarter)",
-     "owner": "Concessions",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "17:55",
-     "offset": null
-    },
-    {
-     "key": "egress",
-     "rel": 195,
-     "cue": "Egress plan in effect; lots exit lanes open",
-     "owner": "Parking",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "18:40",
-     "offset": null
-    },
-    {
-     "key": "guest",
-     "rel": 210,
-     "cue": "Lost and found staffed at guest services",
-     "owner": "Guest services",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "18:55",
-     "offset": null
-    },
-    {
-     "key": "close",
-     "rel": 240,
-     "cue": "Final sweep; gates closed",
-     "owner": "Gates and security",
-     "source": "template",
-     "reason": null,
-     "locked": false,
-     "script": null,
-     "time": "19:25",
-     "offset": null
-    }
-   ],
-   "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the San Francisco 49ers at Kansas City Chiefs game on Sun, Dec 27, 2026. Gates open at 1:25 PM, and the show will start at 3:25 PM. Please enjoy your time at the stadium.",
-    "safety": "For your safety, please familiarize yourself with the exits located throughout the venue. Please follow the posted venue policies during the San Francisco 49ers at Kansas City Chiefs event on Sun, Dec 27, 2026. Have a safe and enjoyable visit."
-   },
-   "scriptSource": "ai"
-  },
   {
    "id": "sg-18573521",
    "key": "tmobile|2026-12-29|Trans-Siberian Orchestra|1",
@@ -547,6 +327,18 @@
      "offset": null
     },
     {
+     "key": "weather",
+     "rel": -30,
+     "cue": "PA: weather update",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "weather",
+     "time": "19:00",
+     "offset": null
+    },
+    {
      "key": "safety",
      "rel": -15,
      "cue": "PA: safety announcement",
@@ -577,6 +369,18 @@
      "owner": "Production and PA",
      "source": "template",
      "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "20:15",
+     "offset": null
+    },
+    {
+     "key": "plan-hot-drinks",
+     "rel": 45,
+     "cue": "Restock hot drinks",
+     "owner": "Concessions",
+     "source": "plan-added",
+     "reason": "cold night (plan)",
      "locked": false,
      "script": null,
      "time": "20:15",
@@ -644,8 +448,9 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to T-Mobile Center for Trans-Siberian Orchestra on Tue, Dec 29, 2026. Gates open at 6:30 PM, and the show will start at 7:30 PM.",
-    "safety": "Please locate your nearest exits for your safety while attending Trans-Siberian Orchestra at T-Mobile Center. Please follow the posted venue policies for this Tue, Dec 29, 2026 event."
+    "gates": "Welcome to T-Mobile Center for tonight's Trans-Siberian Orchestra show on Tue, Dec 29, 2026. Gates open at 6:30 PM, and the show will start at 7:30 PM. Please follow the posted venue policies.",
+    "safety": "For your safety, please locate the exits nearest to your seats upon arrival. Please follow the posted venue policies at all times.",
+    "weather": "The outside temperature is 33°F, so please plan accordingly. Stock extra hot drinks."
    },
    "scriptSource": "ai"
   },
@@ -852,8 +657,8 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the Las Vegas Raiders at Kansas City Chiefs game on Sat, Jan 9, 2027. Gates opening time is TBA. Please follow the posted venue policies.",
-    "safety": "For your safety, please locate the exits nearest to your seat. Please follow the posted venue policies while enjoying the Las Vegas Raiders at Kansas City Chiefs event on Sat, Jan 9, 2027."
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the Las Vegas Raiders at Kansas City Chiefs on Sat, Jan 9, 2027. Gates opening time is TBA. Please follow the posted venue policies.",
+    "safety": "For your safety, please locate the exits nearest to your seats. Please follow the posted venue policies during the Las Vegas Raiders at Kansas City Chiefs event on Sat, Jan 9, 2027 at GEHA Field at Arrowhead Stadium."
    },
    "scriptSource": "ai"
   },
@@ -1060,10 +865,10 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for Las Vegas Raiders at Kansas City Chiefs. Gates are now open. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Las Vegas Raiders at Kansas City Chiefs."
+    "gates": "Attention guests, welcome to GEHA Field at Arrowhead Stadium for the Las Vegas Raiders at Kansas City Chiefs game on Sun, Jan 10, 2027. Gates will open at time TBA for today's show. Please follow the posted venue policies as you enter the stadium.",
+    "safety": "For your safety, please locate the nearest exit relative to your seat. In the event of an emergency, staff members are available to assist you. Please follow the posted venue policies throughout the event."
    },
-   "scriptSource": "template"
+   "scriptSource": "ai"
   },
   {
    "id": "sg-18581852",

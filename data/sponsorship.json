@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:20:11.744Z",
+ "updated": "2026-12-28T21:24:00.644Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -34,7 +34,7 @@
      "type": "nfl",
      "tier": "High",
      "broadcast": null,
-     "delivered": false
+     "delivered": true
     },
     {
      "id": "espn-401873178",
@@ -117,16 +117,16 @@
       }
      ],
      "delivered": {
-      "shows": 2,
-      "inVenue": 277084.41599999997,
+      "shows": 3,
+      "inVenue": 418454.01599999995,
       "broadcast": 20000000,
-      "value": 87189.21728
+      "value": 90857.18527999999
      },
      "projected": {
-      "shows": 6,
-      "inVenue": 676816.512,
+      "shows": 5,
+      "inVenue": 535446.912,
       "broadcast": 0,
-      "value": 19282.04928
+      "value": 15614.081279999999
      },
      "inVenue": 953900.9279999998,
      "broadcast": 20000000,
@@ -163,16 +163,16 @@
       }
      ],
      "delivered": {
-      "shows": 2,
-      "inVenue": 217174.27199999997,
+      "shows": 3,
+      "inVenue": 327977.47199999995,
       "broadcast": 20000000,
-      "value": 128761.85856000001
+      "value": 133232.19456
      },
      "projected": {
-      "shows": 6,
-      "inVenue": 440308.99199999997,
+      "shows": 5,
+      "inVenue": 329505.79199999996,
       "broadcast": 0,
-      "value": 19972.085759999994
+      "value": 15501.749759999999
      },
      "inVenue": 657483.264,
      "broadcast": 20000000,
@@ -209,16 +209,16 @@
       }
      ],
      "delivered": {
-      "shows": 2,
-      "inVenue": 127309.05599999998,
+      "shows": 3,
+      "inVenue": 192262.656,
       "broadcast": 0,
-      "value": 3894.159359999999
+      "value": 5880.9753599999995
      },
      "projected": {
-      "shows": 6,
-      "inVenue": 383226.24,
+      "shows": 5,
+      "inVenue": 318272.63999999996,
       "broadcast": 0,
-      "value": 11722.2144
+      "value": 9735.398399999998
      },
      "inVenue": 510535.296,
      "broadcast": 0,
@@ -302,8 +302,8 @@
      "typical": 120,
      "ratio": null,
      "coverage": "based on 2 of a typical 120 shows",
-     "note": "Sample Health's partnership at T-Mobile Center is on track for an estimated $640 in media value across 2 shows, from 25,600 in-venue and 0 broadcast impressions. LED ribbon board was the strongest asset ($640). No value-to-fee comparison yet: not enough shows yet (2 of a typical 120).",
-     "noteSource": "template"
+     "note": "Here is the renewal note based strictly on the provided facts:\n\nAs estimates for your upcoming partnership renewal at T-Mobile Center, we project 2 more shows with 0 delivered so far out of a typical 120. The estimated LED ribbon board media value is $640 across these 2 shows, generating 25,600 in-venue impressions and 0 broadcast impressions. There is currently no value-to-fee comparison because there are not enough shows yet, with only 2 of a typical 120.",
+     "noteSource": "ai"
     },
     {
      "id": "sample-brewing",
