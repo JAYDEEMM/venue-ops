@@ -1,0 +1,26 @@
+{
+ "id": "sg-18573521",
+ "slug": "tmobile",
+ "title": "Trans-Siberian Orchestra",
+ "venue": "T-Mobile Center",
+ "date": "2026-12-29",
+ "time": "15:00",
+ "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-3-pm/concert/18573521",
+ "result": {
+  "score": 45,
+  "tier": "Normal"
+ },
+ "recs": {
+  "staff": 500,
+  "gatesOpen": "14:00",
+  "lotsOpen": "13:00",
+  "fnbLevel": "standard",
+  "fnbNotes": [
+   "Stock extra hot drinks"
+  ],
+  "premiumOpen": false,
+  "sources": [
+   "assumption"
+  ]
+ }
+}

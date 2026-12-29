@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:24:00.644Z",
+ "updated": "2026-12-29T18:38:09.257Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -302,8 +302,8 @@
      "typical": 120,
      "ratio": null,
      "coverage": "based on 2 of a typical 120 shows",
-     "note": "Here is the renewal note based strictly on the provided facts:\n\nAs estimates for your upcoming partnership renewal at T-Mobile Center, we project 2 more shows with 0 delivered so far out of a typical 120. The estimated LED ribbon board media value is $640 across these 2 shows, generating 25,600 in-venue impressions and 0 broadcast impressions. There is currently no value-to-fee comparison because there are not enough shows yet, with only 2 of a typical 120.",
-     "noteSource": "ai"
+     "note": "Sample Health's partnership at T-Mobile Center is on track for an estimated $640 in media value across 2 shows, from 25,600 in-venue and 0 broadcast impressions. LED ribbon board was the strongest asset ($640). No value-to-fee comparison yet: not enough shows yet (2 of a typical 120).",
+     "noteSource": "template"
     },
     {
      "id": "sample-brewing",

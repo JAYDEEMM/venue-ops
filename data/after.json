@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:28:54.679Z",
+ "updated": "2026-12-29T18:45:40.378Z",
  "sources": {
   "reddit": false,
   "bluesky": true
@@ -32,25 +32,32 @@
      "assumption"
     ]
    },
-   "total": 7,
+   "total": 6,
    "complaints": 3,
    "bySource": {
     "reddit": 0,
-    "bluesky": 7
+    "bluesky": 6
    },
    "labels": "ai",
    "missing": [],
    "topics": [
     {
      "topic": "Parking and traffic",
-     "posts": 3,
-     "complaints": 2,
+     "posts": 2,
+     "complaints": 1,
      "praise": 1,
      "planned": "Lots 10:25 AM"
     },
     {
+     "topic": "Staff and security",
+     "posts": 1,
+     "complaints": 1,
+     "praise": 0,
+     "planned": "3,200 staff"
+    },
+    {
      "topic": "Seats and sound",
-     "posts": 2,
+     "posts": 1,
      "complaints": 0,
      "praise": 0,
      "planned": "—"
@@ -64,7 +71,7 @@
     }
    ],
    "links": [],
-   "summary": "Out of 7 venue posts, fans registered 3 complaints regarding parking and traffic, which had been planned for lots at 10:25 AM. Because parking and traffic drew 2 complaints and 1 praise while other venue topics drew 1 complaint, these are the areas to look at next time.",
+   "summary": "Fans had mixed feedback about how the venue ran compared to our plan of opening lots at 10:25 AM and deploying 3,200 staff, with complaints regarding parking and traffic, staff and security, and other venue issues alongside one praise for parking and traffic. Next time, we need to look at parking and traffic, staff and security, and other venue areas.",
    "summarySource": "ai"
   },
   {
