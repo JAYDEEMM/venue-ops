@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:38:09.257Z",
+ "updated": "2026-12-30T18:18:55.268Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -135,8 +135,8 @@
      "typical": 10,
      "ratio": 0.22181513866666663,
      "coverage": "based on 8 of a typical 10 shows",
-     "note": "Sample Bank's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $110,000 in media value across 8 shows, from 954,000 in-venue and 20M broadcast impressions. LED ribbon board was the strongest asset ($94,000). Value per show runs 0.22× the fee per show, based on 8 of a typical 10 shows.",
-     "noteSource": "template"
+     "note": "Sample Bank, as you consider renewal at GEHA Field at Arrowhead Stadium, please note these are estimates for your partnership with 3 shows delivered so far and 5 more projected. Your estimated media value is $110,000 across 8 shows—yielding 954,000 in-venue impressions and 20M broadcast impressions—where the value per show is 0.22× the fee per show (based on 8 of a typical 10 shows).",
+     "noteSource": "ai"
     },
     {
      "id": "sample-brewing",
@@ -181,8 +181,8 @@
      "typical": 10,
      "ratio": 0.26559632914285713,
      "coverage": "based on 8 of a typical 10 shows",
-     "note": "Sample Brewing's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $150,000 in media value across 8 shows, from 657,000 in-venue and 20M broadcast impressions. Field-level signage was the strongest asset ($130,000). Value per show runs 0.27× the fee per show, based on 8 of a typical 10 shows.",
-     "noteSource": "template"
+     "note": "As we prepare for future renewals at GEHA Field at Arrowhead Stadium, please note that these are estimates for Sample Brewing. Based on 8 of a typical 10 shows, our records indicate the value per show is 0.27× the fee per show.",
+     "noteSource": "ai"
     },
     {
      "id": "sample-motors",
@@ -246,7 +246,7 @@
      "type": "concert",
      "tier": "Normal",
      "broadcast": null,
-     "delivered": false
+     "delivered": true
     },
     {
      "id": "sg-18573526",
@@ -255,7 +255,7 @@
      "type": "concert",
      "tier": "Normal",
      "broadcast": null,
-     "delivered": false
+     "delivered": true
     }
    ],
    "sponsors": [
@@ -284,16 +284,16 @@
       }
      ],
      "delivered": {
-      "shows": 0,
-      "inVenue": 0,
-      "broadcast": 0,
-      "value": 0
-     },
-     "projected": {
       "shows": 2,
       "inVenue": 25612.2,
       "broadcast": 0,
       "value": 640.3050000000001
+     },
+     "projected": {
+      "shows": 0,
+      "inVenue": 0,
+      "broadcast": 0,
+      "value": 0
      },
      "inVenue": 25612.2,
      "broadcast": 0,
@@ -321,16 +321,16 @@
       }
      ],
      "delivered": {
-      "shows": 0,
-      "inVenue": 0,
-      "broadcast": 0,
-      "value": 0
-     },
-     "projected": {
       "shows": 2,
       "inVenue": 14229,
       "broadcast": 0,
       "value": 853.74
+     },
+     "projected": {
+      "shows": 0,
+      "inVenue": 0,
+      "broadcast": 0,
+      "value": 0
      },
      "inVenue": 14229,
      "broadcast": 0,
@@ -367,16 +367,16 @@
       }
      ],
      "delivered": {
-      "shows": 0,
-      "inVenue": 0,
-      "broadcast": 0,
-      "value": 0
-     },
-     "projected": {
       "shows": 2,
       "inVenue": 24189.3,
       "broadcast": 0,
       "value": 739.908
+     },
+     "projected": {
+      "shows": 0,
+      "inVenue": 0,
+      "broadcast": 0,
+      "value": 0
      },
      "inVenue": 24189.3,
      "broadcast": 0,

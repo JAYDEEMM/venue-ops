@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:45:40.378Z",
+ "updated": "2026-12-30T18:24:55.544Z",
  "sources": {
   "reddit": false,
   "bluesky": true
@@ -15,6 +15,70 @@
   }
  ],
  "shows": [
+  {
+   "id": "sg-18573521",
+   "slug": "tmobile",
+   "title": "Trans-Siberian Orchestra",
+   "date": "2026-12-29",
+   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-3-pm/concert/18573521",
+   "plan": {
+    "staff": 500,
+    "gatesOpen": "14:00",
+    "lotsOpen": "13:00",
+    "fnbLevel": "standard",
+    "fnbNotes": [
+     "Stock extra hot drinks"
+    ],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "total": 0,
+   "complaints": 0,
+   "bySource": {
+    "reddit": 0,
+    "bluesky": 0
+   },
+   "labels": "keyword",
+   "missing": [],
+   "topics": [],
+   "links": [],
+   "summary": "Trans-Siberian Orchestra: no fan posts about the venue were found.",
+   "summarySource": "template"
+  },
+  {
+   "id": "sg-18573526",
+   "slug": "tmobile",
+   "title": "Trans-Siberian Orchestra",
+   "date": "2026-12-29",
+   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-7-30-pm/concert/18573526",
+   "plan": {
+    "staff": 500,
+    "gatesOpen": "18:30",
+    "lotsOpen": "17:30",
+    "fnbLevel": "standard",
+    "fnbNotes": [
+     "Stock extra hot drinks"
+    ],
+    "premiumOpen": false,
+    "sources": [
+     "assumption"
+    ]
+   },
+   "total": 0,
+   "complaints": 0,
+   "bySource": {
+    "reddit": 0,
+    "bluesky": 0
+   },
+   "labels": "keyword",
+   "missing": [],
+   "topics": [],
+   "links": [],
+   "summary": "Trans-Siberian Orchestra: no fan posts about the venue were found.",
+   "summarySource": "template"
+  },
   {
    "id": "sg-18014286",
    "slug": "arrowhead",
@@ -32,19 +96,19 @@
      "assumption"
     ]
    },
-   "total": 6,
-   "complaints": 3,
+   "total": 9,
+   "complaints": 4,
    "bySource": {
     "reddit": 0,
-    "bluesky": 6
+    "bluesky": 9
    },
    "labels": "ai",
    "missing": [],
    "topics": [
     {
      "topic": "Parking and traffic",
-     "posts": 2,
-     "complaints": 1,
+     "posts": 3,
+     "complaints": 2,
      "praise": 1,
      "planned": "Lots 10:25 AM"
     },
@@ -57,7 +121,7 @@
     },
     {
      "topic": "Seats and sound",
-     "posts": 1,
+     "posts": 3,
      "complaints": 0,
      "praise": 0,
      "planned": "—"
@@ -71,8 +135,8 @@
     }
    ],
    "links": [],
-   "summary": "Fans had mixed feedback about how the venue ran compared to our plan of opening lots at 10:25 AM and deploying 3,200 staff, with complaints regarding parking and traffic, staff and security, and other venue issues alongside one praise for parking and traffic. Next time, we need to look at parking and traffic, staff and security, and other venue areas.",
-   "summarySource": "ai"
+   "summary": "San Francisco 49ers at Kansas City Chiefs: 9 posts about the venue, 4 of them complaints. Most discussed: parking and traffic (3 posts, 2 complaints; planned: Lots 10:25 AM).",
+   "summarySource": "template"
   },
   {
    "id": "espn-401873139",
