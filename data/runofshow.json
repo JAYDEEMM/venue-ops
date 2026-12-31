@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:18:54.816Z",
+ "updated": "2026-12-31T18:26:38.000Z",
  "shows": [
   {
    "id": "espn-401873178",
@@ -204,8 +204,8 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the Las Vegas Raiders at Kansas City Chiefs game on Sat, Jan 9, 2027. The start time is time TBA. Please follow the posted venue policies.",
-    "safety": "For your safety, please locate the nearest exits. Please follow the posted venue policies during the event."
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the Las Vegas Raiders at Kansas City Chiefs on Sat, Jan 9, 2027. The start time is time TBA. Please follow the posted venue policies as you enter.",
+    "safety": "For your safety, please locate the exits nearest to your seat. Please follow the posted venue policies throughout the event."
    },
    "scriptSource": "ai"
   },
@@ -412,8 +412,8 @@
     }
    ],
    "scripts": {
-    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the Las Vegas Raiders at Kansas City Chiefs on Sun, Jan 10, 2027. Gates will soon open for this event with a start time TBA. Please follow the posted venue policies.",
-    "safety": "For your safety while attending the Las Vegas Raiders at Kansas City Chiefs on Sun, Jan 10, 2027, please locate the nearest exit. Please follow the posted venue policies."
+    "gates": "Welcome to GEHA Field at Arrowhead Stadium for the Las Vegas Raiders at Kansas City Chiefs game on Sun, Jan 10, 2027. Gates opening time is TBA. Please follow the posted venue policies.",
+    "safety": "For your safety, please locate the nearest exits upon arrival. Please follow the posted venue policies during the event. Enjoy the Las Vegas Raiders at Kansas City Chiefs matchup on Sun, Jan 10, 2027."
    },
    "scriptSource": "ai"
   },
@@ -523,6 +523,30 @@
      "offset": null
     },
     {
+     "key": "plan-rain",
+     "rel": -60,
+     "cue": "Watch concourse crowding; fans stay inside",
+     "owner": "Concessions",
+     "source": "plan-added",
+     "reason": "rain (plan)",
+     "locked": false,
+     "script": null,
+     "time": "18:00",
+     "offset": null
+    },
+    {
+     "key": "weather",
+     "rel": -30,
+     "cue": "PA: weather update",
+     "owner": "Production and PA",
+     "source": "template",
+     "reason": null,
+     "locked": false,
+     "script": "weather",
+     "time": "18:30",
+     "offset": null
+    },
+    {
      "key": "safety",
      "rel": -15,
      "cue": "PA: safety announcement",
@@ -553,6 +577,18 @@
      "owner": "Production and PA",
      "source": "template",
      "reason": null,
+     "locked": false,
+     "script": null,
+     "time": "19:45",
+     "offset": null
+    },
+    {
+     "key": "plan-hot-drinks",
+     "rel": 45,
+     "cue": "Restock hot drinks",
+     "owner": "Concessions",
+     "source": "plan-added",
+     "reason": "cold night (plan)",
      "locked": false,
      "script": null,
      "time": "19:45",
@@ -621,7 +657,8 @@
    ],
    "scripts": {
     "gates": "Welcome to T-Mobile Center for Monster Jam. Gates are now open. The show starts at 7:00 PM. Please have your tickets ready on your phone, and please follow the posted venue policies at screening.",
-    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Monster Jam."
+    "safety": "Your safety is our priority. Please take a moment to find the exit nearest your seat. If you see something that concerns you, tell any staff member or visit guest services. Please follow the posted venue policies throughout the event, and enjoy Monster Jam.",
+    "weather": "A note on today's weather: 35°F with rain or snow expected. Hot drinks are available at concession stands across the concourse. Please take care on wet surfaces."
    },
    "scriptSource": "template"
   },
