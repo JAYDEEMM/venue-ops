@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:26:38.418Z",
+ "updated": "2027-01-01T18:45:51.457Z",
  "trackingSince": "2026-12-21",
  "venues": {
   "arrowhead": {
@@ -135,8 +135,8 @@
      "typical": 10,
      "ratio": 0.22181513866666663,
      "coverage": "based on 8 of a typical 10 shows",
-     "note": "Hello Sample Bank, your venue partnerships team at GEHA Field at Arrowhead Stadium is pleased to share these estimated renewal projections. Value per show is 0.22× the fee per show (based on 8 of a typical 10 shows), with 3 shows delivered so far and 5 more projected. Please note that these are estimates, including a total media value of $110,000 across 8 shows, 954,000 in-venue impressions, and 20M broadcast impressions.",
-     "noteSource": "ai"
+     "note": "Sample Bank's partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $110,000 in media value across 8 shows, from 954,000 in-venue and 20M broadcast impressions. LED ribbon board was the strongest asset ($94,000). Value per show runs 0.22× the fee per show, based on 8 of a typical 10 shows.",
+     "noteSource": "template"
     },
     {
      "id": "sample-brewing",
@@ -227,35 +227,359 @@
      "typical": 10,
      "ratio": 0.780818688,
      "coverage": "based on 8 of a typical 10 shows",
-     "note": "Sample Motors' partnership at GEHA Field at Arrowhead Stadium is on track for an estimated $16,000 in media value across 8 shows, from 511,000 in-venue and 0 broadcast impressions. Named club or plaza was the strongest asset ($13,000). Value per show runs 0.78× the fee per show, based on 8 of a typical 10 shows.",
-     "noteSource": "template"
+     "note": "For your partnership with Sample Motors at GEHA Field at Arrowhead Stadium, we estimate delivering 3 shows so far with 5 more projected, resulting in 511,000 in-venue impressions and 0 broadcast impressions. Please note these are estimates, and the value per show is 0.78× the fee per show (based on 8 of a typical 10 shows), with a total media value of $16,000 across 8 shows.",
+     "noteSource": "ai"
     }
    ]
   },
   "tmobile": {
    "season": {
-    "start": "2026-01-01",
-    "end": "2026-12-31",
-    "label": "2026 season"
+    "start": "2027-01-01",
+    "end": "2027-12-31",
+    "label": "2027 season"
    },
    "shows": [
     {
-     "id": "sg-18573521",
-     "title": "Trans-Siberian Orchestra",
-     "date": "2026-12-29",
+     "id": "sg-18581852",
+     "title": "Monster Jam",
+     "date": "2027-01-15",
      "type": "concert",
      "tier": "Normal",
      "broadcast": null,
-     "delivered": true
+     "delivered": false
     },
     {
-     "id": "sg-18573526",
-     "title": "Trans-Siberian Orchestra",
-     "date": "2026-12-29",
+     "id": "sg-18581854",
+     "title": "Monster Jam",
+     "date": "2027-01-16",
      "type": "concert",
      "tier": "Normal",
      "broadcast": null,
-     "delivered": true
+     "delivered": false
+    },
+    {
+     "id": "sg-18581856",
+     "title": "Monster Jam",
+     "date": "2027-01-16",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18581857",
+     "title": "Monster Jam",
+     "date": "2027-01-17",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "tmc-2164-2027-02-03-1130",
+     "title": "WIN for KC - Women’s Sports Awards",
+     "date": "2027-02-03",
+     "type": "event",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-19037654",
+     "title": "LOVB All-Star Match",
+     "date": "2027-02-13",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "web-dancing-with-the-stars-live-2027-tour-2027-02-24",
+     "title": "Dancing with the Stars: Live! - 2027 Tour",
+     "date": "2027-02-24",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18760622",
+     "title": "Phoebe Bridgers with Paper Wings",
+     "date": "2027-02-26",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738105",
+     "title": "Big 12 Womens Basketball Tournament - Session 1",
+     "date": "2027-03-03",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738107",
+     "title": "Big 12 Womens Basketball Tournament - Session 2",
+     "date": "2027-03-03",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738103",
+     "title": "Big 12 Womens Basketball Tournament - All Sessions",
+     "date": "2027-03-03",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738109",
+     "title": "Big 12 Womens Basketball Tournament - Session 3",
+     "date": "2027-03-04",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738111",
+     "title": "Big 12 Womens Basketball Tournament - Session 4",
+     "date": "2027-03-04",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738113",
+     "title": "Big 12 Womens Basketball Tournament - Session 5",
+     "date": "2027-03-05",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738115",
+     "title": "Big 12 Womens Basketball Tournament - Session 6",
+     "date": "2027-03-05",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738117",
+     "title": "Big 12 Womens Basketball Tournament - Session 7",
+     "date": "2027-03-06",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18738119",
+     "title": "Big 12 Womens Basketball Tournament - Session 8",
+     "date": "2027-03-07",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18323947",
+     "title": "Big 12 Mens Basketball Tournament - All Sessions",
+     "date": "2027-03-09",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744747",
+     "title": "Big 12 Mens Basketball Tournament  - Session 1",
+     "date": "2027-03-09",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744749",
+     "title": "Big 12 Mens Basketball Tournament  - Session 2",
+     "date": "2027-03-09",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744753",
+     "title": "Big 12 Mens Basketball Tournament  - Session 4",
+     "date": "2027-03-10",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744751",
+     "title": "Big 12 Mens Basketball Tournament  - Session 3",
+     "date": "2027-03-10",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744757",
+     "title": "Big 12 Mens Basketball Tournament  - Session 6",
+     "date": "2027-03-11",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744755",
+     "title": "Big 12 Mens Basketball Tournament  - Session 5",
+     "date": "2027-03-11",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744759",
+     "title": "Big 12 Mens Basketball Tournament  - Session 7",
+     "date": "2027-03-12",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18744761",
+     "title": "Big 12 Mens Basketball Tournament  - Session 8",
+     "date": "2027-03-13",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18783859",
+     "title": "Jhene Aiko with Swae Lee and Karri",
+     "date": "2027-03-15",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18601968",
+     "title": "Hans Zimmer",
+     "date": "2027-03-19",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18627140",
+     "title": "Harlem Globetrotters",
+     "date": "2027-03-20",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18166799",
+     "title": "NCAA Men's Basketball Tournament Midwest Regional - All Sessions (3/26 & 3/28)",
+     "date": "2027-03-26",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18166800",
+     "title": "NCAA Men's Basketball Tournament Midwest Regional - Session 1",
+     "date": "2027-03-26",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18166801",
+     "title": "NCAA Men's Basketball Tournament Midwest Regional - Session 2",
+     "date": "2027-03-28",
+     "type": "arena-sports",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18654526",
+     "title": "Staind with Seether, Hoobastank and Hinder",
+     "date": "2027-04-10",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18773455",
+     "title": "Cody Johnson with Carly Pearce",
+     "date": "2027-04-17",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18574519",
+     "title": "Josiah Queen",
+     "date": "2027-04-25",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18662412",
+     "title": "Def Leppard and Goo Goo Dolls with The Struts",
+     "date": "2027-04-26",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18642008",
+     "title": "Greta Van Fleet with Portugal. The Man and Sun Room",
+     "date": "2027-07-13",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
+    },
+    {
+     "id": "sg-18613418",
+     "title": "Hilary Duff with Tegan and Sara",
+     "date": "2027-11-15",
+     "type": "concert",
+     "tier": "Normal",
+     "broadcast": null,
+     "delivered": false
     }
    ],
    "sponsors": [
@@ -268,41 +592,41 @@
        "type": "led-ribbon",
        "label": "LED ribbon board",
        "perShow": 1,
-       "shows": 2,
-       "inVenue": 25612.2,
+       "shows": 38,
+       "inVenue": 486631.7999999997,
        "broadcast": 0,
-       "value": 640.3050000000001
+       "value": 12165.794999999993
       },
       {
        "type": "pa-read",
        "label": "PA read before the start",
        "perShow": 1,
-       "shows": 0,
-       "inVenue": 0,
+       "shows": 22,
+       "inVenue": 219126.59999999992,
        "broadcast": 0,
-       "value": 0
+       "value": 3286.8989999999985
       }
      ],
      "delivered": {
-      "shows": 2,
-      "inVenue": 25612.2,
-      "broadcast": 0,
-      "value": 640.3050000000001
-     },
-     "projected": {
       "shows": 0,
       "inVenue": 0,
       "broadcast": 0,
       "value": 0
      },
-     "inVenue": 25612.2,
+     "projected": {
+      "shows": 38,
+      "inVenue": 705758.3999999997,
+      "broadcast": 0,
+      "value": 15452.693999999992
+     },
+     "inVenue": 705758.3999999997,
      "broadcast": 0,
-     "value": 640.3050000000001,
-     "counted": 2,
+     "value": 15452.693999999992,
+     "counted": 38,
      "typical": 120,
-     "ratio": null,
-     "coverage": "based on 2 of a typical 120 shows",
-     "note": "Sample Health's partnership at T-Mobile Center is on track for an estimated $640 in media value across 2 shows, from 25,600 in-venue and 0 broadcast impressions. LED ribbon board was the strongest asset ($640). No value-to-fee comparison yet: not enough shows yet (2 of a typical 120).",
+     "ratio": 0.8132996842105259,
+     "coverage": "based on 38 of a typical 120 shows",
+     "note": "Sample Health's partnership at T-Mobile Center is on track for an estimated $15,000 in media value across 38 shows, from 706,000 in-venue and 0 broadcast impressions. LED ribbon board was the strongest asset ($12,000). Value per show runs 0.81× the fee per show, based on 38 of a typical 120 shows.",
      "noteSource": "template"
     },
     {
@@ -314,32 +638,32 @@
        "type": "concourse-booth",
        "label": "Concourse booth",
        "perShow": 2,
-       "shows": 2,
-       "inVenue": 14229,
+       "shows": 38,
+       "inVenue": 270351,
        "broadcast": 0,
-       "value": 853.74
+       "value": 16221.06
       }
      ],
      "delivered": {
-      "shows": 2,
-      "inVenue": 14229,
-      "broadcast": 0,
-      "value": 853.74
-     },
-     "projected": {
       "shows": 0,
       "inVenue": 0,
       "broadcast": 0,
       "value": 0
      },
-     "inVenue": 14229,
+     "projected": {
+      "shows": 38,
+      "inVenue": 270351,
+      "broadcast": 0,
+      "value": 16221.06
+     },
+     "inVenue": 270351,
      "broadcast": 0,
-     "value": 853.74,
-     "counted": 2,
+     "value": 16221.06,
+     "counted": 38,
      "typical": 120,
-     "ratio": null,
-     "coverage": "based on 2 of a typical 120 shows",
-     "note": "Sample Brewing's partnership at T-Mobile Center is on track for an estimated $850 in media value across 2 shows, from 14,200 in-venue and 0 broadcast impressions. Concourse booth was the strongest asset ($850). No value-to-fee comparison yet: not enough shows yet (2 of a typical 120).",
+     "ratio": 1.28061,
+     "coverage": "based on 38 of a typical 120 shows",
+     "note": "Sample Brewing's partnership at T-Mobile Center is on track for an estimated $16,000 in media value across 38 shows, from 270,000 in-venue and 0 broadcast impressions. Concourse booth was the strongest asset ($16,000). Value per show runs 1.3× the fee per show, based on 38 of a typical 120 shows.",
      "noteSource": "template"
     },
     {
@@ -351,41 +675,41 @@
        "type": "naming-zone",
        "label": "Named club or plaza",
        "perShow": 1,
-       "shows": 2,
-       "inVenue": 9960.3,
+       "shows": 38,
+       "inVenue": 189245.69999999987,
        "broadcast": 0,
-       "value": 597.618
+       "value": 11354.741999999991
       },
       {
        "type": "run-of-show-mention",
        "label": "Guest services welcome mention",
        "perShow": 1,
-       "shows": 2,
-       "inVenue": 14229,
+       "shows": 38,
+       "inVenue": 270351,
        "broadcast": 0,
-       "value": 142.29
+       "value": 2703.51
       }
      ],
      "delivered": {
-      "shows": 2,
-      "inVenue": 24189.3,
-      "broadcast": 0,
-      "value": 739.908
-     },
-     "projected": {
       "shows": 0,
       "inVenue": 0,
       "broadcast": 0,
       "value": 0
      },
-     "inVenue": 24189.3,
+     "projected": {
+      "shows": 38,
+      "inVenue": 459596.69999999984,
+      "broadcast": 0,
+      "value": 14058.251999999991
+     },
+     "inVenue": 459596.69999999984,
      "broadcast": 0,
-     "value": 739.908,
-     "counted": 2,
+     "value": 14058.251999999991,
+     "counted": 38,
      "typical": 120,
-     "ratio": null,
-     "coverage": "based on 2 of a typical 120 shows",
-     "note": "Sample Insurance's partnership at T-Mobile Center is on track for an estimated $740 in media value across 2 shows, from 24,200 in-venue and 0 broadcast impressions. Named club or plaza was the strongest asset ($600). No value-to-fee comparison yet: not enough shows yet (2 of a typical 120).",
+     "ratio": 0.8878895999999994,
+     "coverage": "based on 38 of a typical 120 shows",
+     "note": "Sample Insurance's partnership at T-Mobile Center is on track for an estimated $14,000 in media value across 38 shows, from 460,000 in-venue and 0 broadcast impressions. Named club or plaza was the strongest asset ($11,000). Value per show runs 0.89× the fee per show, based on 38 of a typical 120 shows.",
      "noteSource": "template"
     }
    ]
